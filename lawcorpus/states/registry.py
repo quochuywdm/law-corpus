@@ -14,6 +14,8 @@ UNAVAILABLE = {
     "nm": "NMOneSource belongs to the Compilation Commission, terms not checked",
     # oh.py is kept for the day this changes.
     "oh": "codes.ohio.gov's robots.txt is Disallow: / for every crawler",
+    "ok": "oscn.net's and oklegislature.gov's robots.txt are Disallow: / for every crawler",
+    "ks": "kslegislature.gov prints a Revisor of Statutes copyright notice under each statute, and ksrevisor.gov answers with a bot check",
 }
 
 
