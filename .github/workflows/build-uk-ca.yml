@@ -1,0 +1,49 @@
+name: Build UK and Canada
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["lawcorpus/fmt.py", "lawcorpus/uk.py", "lawcorpus/ca.py", "build.py", "publish.sh", ".github/workflows/build-uk-ca.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  uk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch primary legislation from legalize-uk
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/legalize-dev/legalize-uk.git src
+          cd src
+          git sparse-checkout set --no-cone 'uk/ukpga-*' 'uk-sct/asp-*' 'uk-wls/asc-*' 'uk-wls/anaw-*' 'uk-wls/mwa-*' 'uk-nir/nia-*'
+          du -sh .
+      - name: Build and check
+        run: python3 build.py uk src out
+      - name: Publish data/uk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./publish.sh data/uk out
+
+  ca-federal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the consolidated Acts from Justice Canada
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/justicecanada/laws-lois-xml.git src
+          cd src
+          git sparse-checkout set eng/acts
+          du -sh .
+      - name: Build and check
+        run: python3 build.py ca-federal src out
+      - name: Publish data/ca-federal
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./publish.sh data/ca-federal out

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Statute xml:lang="en" xmlns:lims="http://justice.gc.ca/lims" lims:current-date="2099-01-01">
+  <Identification>
+    <LongTitle>An Act respecting examples</LongTitle>
+    <ShortTitle status="official">Example Act</ShortTitle>
+    <Chapter><ConsolidatedNumber official="yes">X-1</ConsolidatedNumber></Chapter>
+  </Identification>
+  <Body>
+    <Heading level="1"><TitleText>Short Title</TitleText></Heading>
+    <Section><MarginalNote>Short title</MarginalNote><Label>1</Label><Text>This Act may be cited as the <XRefExternal>Example Act</XRefExternal>.</Text></Section>
+    <Heading level="1"><TitleText>Leave</TitleText></Heading>
+    <Section><MarginalNote>Entitlement to leave</MarginalNote><Label>2</Label>
+      <Subsection><Label>(1)</Label><Text>Every employee is entitled to a medical leave of absence as a result of</Text>
+        <Paragraph><Label>(a)</Label><Text>personal illness or injury; or</Text></Paragraph>
+        <Paragraph><Label>(b)</Label><Text>quarantine.</Text></Paragraph>
+      </Subsection>
+      <HistoricalNote><HistoricalNoteSubItem>R.S.C., 1985, c. X-1, s. 2</HistoricalNoteSubItem></HistoricalNote>
+    </Section>
+  </Body>
+</Statute>
