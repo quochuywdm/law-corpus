@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="Description" content="Chapter 1 - Construction of Statutes"/>
+<meta name="Number" content="1"/>
+<title>Chapter 1 - Construction of Statutes</title>
+<style type="text/css" media="screen"><!--
+/* High-level style defs for page */
+html {
+background-color: #ffffff;
+color: #000000;
+}
+body {
+padding: 0em 0.5em;
+font-family : "Times New Roman", Times, serif;
+font-size: medium;
+}
+/* HEADINGS */
+h1, h2, h3, h4, h5, h6 {
+color : #000000;
+font-style : normal;
+font-variant : normal;
+font-weight : normal;
+line-height : 1.1;
+margin : 0em 0em;
+text-align : center;
+text-decoration : none;
+text-indent : 0em;
+}
+h1, h2, h3 {
+font-weight : bold;
+}
+h5, h6 {
+margin-top: 2em;
+}
+h1.title-no, h1.title-name {
+color: #800000;
+}
+h2.chap-no, h2.chap-name {
+/* nothing special */
+}
+h3.part-name {
+margin-top: 0.5em;
+}
+h3.part-no {
+margin-top: 2em;
+}
+h4.chap_toc_hd {
+font-weight: bold;
+margin: 1.5em 0em 1em 0em;
+text-align: left;
+}
+h4.subpart-name {
+font-weight: bold;
+margin-top: 0.5em;
+}
+h4.subpart-no {
+font-weight: bold;
+margin-top: 2em;
+}
+/* HORIZONTAL RULES */
+hr.titles_pg_bar {
+background-color: #a0a0a0;
+border-width: 0;
+color: #a0a0a0;
+height: .5em;
+margin: 1em 0em;
+width: 100%;
+}
+hr.chaps_pg_bar {
+background-color: #8b0000;
+border-width: 0;
+color: #8b0000;
+height: .8em;
+margin: .5em 0em;
+width: 100%;
+}
+hr.titles_toc_spcr {
+background-color: #ffcc00;
+border-width: 0;
+color: #ffcc00;
+height: 1em;
+margin: 0.1em .5em;
+text-align: left;
+vertical-align: top;
+width: 150px;
+}
+/* IMAGES */
+img.center {
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+/* PARAGRAPHS */
+p {
+font-size : 1em;
+font-style : normal;
+font-variant : normal;
+font-weight : normal;
+line-height : 1.2;
+margin : 1em 0em 0em 0em;
+text-align : justify;
+text-justify:distribute;
+text-decoration : none;
+text-indent: 1em;
+}
+p.annotation, p.annotation-first {
+color: #ff3333;
+}
+p.cross-ref, p.cross-ref-first {
+color: #009900;
+}
+p.front-note, p.front-note-first {
+color : #ff6600;
+}
+p.history, p.history-first {
+color : #9900FF;
+}
+p.source, p.source-first {
+color : #996600;
+}
+p.Form-center, p.Text-center, p.Form-head, p.lesser-head {
+text-align : center;
+text-indent: 0em;
+}
+p.Form-head, p.lesser-head {
+margin-top: 2em;
+}
+p.Form-left, p.Text-left {
+text-align : justify;
+text-indent: 0em;
+}
+p.Text-left1 {
+text-align : justify;
+text-indent: 0em;
+margin-top: 0em;
+}
+p.Form-right {
+text-align : right;
+text-indent: 0em;
+}
+p.tb, p.tb-left, p.tb-left1, p.tb-left2, p.tb-center, p.tb-right {
+text-align : justify;
+text-indent : 0em;
+margin : 0.5em 0em 0em 0em;
+}
+p.tb, p.tb-left1 {
+margin-left: 1em;
+}
+p.tb-left2 {
+margin-left: 2em;
+}
+p.tb-center {
+text-align : center;
+}
+p.tb-right {
+text-align : right;
+}
+p.nolead {
+margin-top: 0em;
+}
+p.flush {
+text-align : left;
+text-indent : 0em;
+}
+/* TABLES */
+table {
+/* consider border-collapse : collapse; */
+border-style: none;
+font-size: 1em;
+text-align: left;
+vertical-align: top;
+margin: 1em 0em 1em 0em;
+}
+tbody, thead, tfoot, tr, td, th {
+text-indent: 0em;
+vertical-align: top;
+}
+table.center {
+margin-left: auto;
+margin-right: auto;
+}
+table.nav_tbl {
+border: 0;
+width: 50%;
+padding: 2px;
+border-spacing: 2px;
+text-align: center;
+margin: 1em 0em 2em 0em;
+}
+table.ttl_toc_vol_hd {
+border: 0;
+padding: 0px;
+border-right: 15px;
+vertical-align: middle;
+margin-top: 2em;
+}
+td.bottom {
+vertical-align: bottom;
+}
+td.left_25pct {
+width: 25%;
+}
+td.left_38pct {
+width: 38%;
+}
+td.left_40pct {
+width: 40%;
+}
+/* SPANS */
+span.inline_hd {
+font-weight : bold;
+}
+span.catchln {
+color: #8b0000;
+font-weight : bold;
+}
+span.toc_vol_no {
+font-size: 1.2em;
+font-style : normal;
+font-weight : bold;
+}
+span.toc_ttl_desig, span.toc_ttl_name {
+font-size: 1.1em;
+font-weight: bold;
+color: #003399;
+}
+span.toc_rng_chaps {
+font-size: 1.1em;
+font-weight: bold;
+color: #cc0033;
+}
+/* etc. */
+.titles_main_hd {
+color: #ff0000;
+}
+.toc_rng_secs {
+color: #cc0033;
+font-weight: bold;
+}
+.toc_catchln {
+color: #8b0000;
+margin : .1em 0em 0em 2em;
+max-width: 90%;
+text-indent: -2em;
+}
+.toc_catchln * {
+color: #8b0000;
+}
+.toc_ch_link {
+display: inline-block;
+color: #0000ff;
+font-size: 1.1em;
+font-weight: normal;
+}
+.nav_link {
+color: #0000ff;
+}
+.full-width {
+width: 100%;
+}
+.half-width {
+width: 50%;
+}
+.third-width {
+width: 33%;
+}
+--></style>
+</head>
+<body>
+<div id="chap_001.htm" lang="en-US">
+<h2 class="chap-no">CHAPTER 1</h2>
+<h2 class="chap-name">CONSTRUCTION OF STATUTES</h2>
+<h4 class="chap_toc_hd" id="TOC">Table of Contents</h4>
+<br/><h4>
+<a target="_blank" href ="/2026/sup/titles.htm">Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.</a>
+<h4/>
+<br/>
+<p class="toc_catchln"><a href="#sec_1-1">Sec. 1-1. Words and phrases. Construction of statutes.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1a">Sec. 1-1a. Terms relating to security in personal property.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1b">Sec. 1-1b. Payment by bank treasurer&#x0027;s or cashier&#x0027;s check in lieu of certified check.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1c">Sec. 1-1c. &#x201C;Elector&#x201D; defined. &#x201C;Special election warned and held or called for that purpose&#x201D;, means &#x201C;referendum&#x201D;, when.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1d">Sec. 1-1d. &#x201C;Minor&#x201D;, &#x201C;infant&#x201D;, &#x201C;infancy&#x201D;, &#x201C;age of majority&#x201D;, defined.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1e">Sec. 1-1e. Savings clause.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1f">Sec. 1-1f. &#x201C;Blind&#x201D;, &#x201C;physically disabled&#x201D;, defined.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1g">Sec. 1-1g. &#x201C;Intellectual disability&#x201D; defined.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1h">Sec. 1-1h. Identity cards.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1i">Sec. 1-1i. Use of fees collected from issuance of identity cards.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1j">Sec. 1-1j. Methods of payment for licenses, fees, costs or fines.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1k">Sec. 1-1k. &#x201C;Victim of crime&#x201D;, &#x201C;crime victim&#x201D;, defined.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1l">Sec. 1-1<i>l</i>. Holocaust victims&#x0027; settlement payments excluded from income for purposes of needs-based programs.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1m">Sec. 1-1m. Applicability of marriage terms.</a></p>
+<p class="toc_catchln"><a href="#sec_1-1n">Sec. 1-1n. &#x201C;Gender identity or expression&#x201D; defined.</a></p>
+<p class="toc_catchln"><a href="#secs_1-1o_to_1-1s">Secs. 1-1o to 1-1s.</a> <b>Reserved</b></p>
+<p class="toc_catchln"><a href="#sec_1-1t">Sec. 1-1t. Method of payment of fees and delivery of correspondence or communications to agency or quasi-public agency. Advertisement of legal notices.</a></p>
+<p class="toc_catchln"><a href="#sec_1-2">Sec. 1-2. Legal notices.</a></p>
+<p class="toc_catchln"><a href="#sec_1-2a">Sec. 1-2a. Construction of term &#x201C;postmark&#x201D;.</a></p>
+<p class="toc_catchln"><a href="#sec_1-2b">Sec. 1-2b. Construction of term &#x201C;certified mail, return receipt requested&#x201D;.</a></p>
+<p class="toc_catchln"><a href="#sec_1-2c">Sec. 1-2c. Construction of term &#x201C;electronic mail&#x201D;.</a></p>
+<p class="toc_catchln"><a href="#secs_1-2d_to_1-2y">Secs. 1-2d to 1-2y.</a> <b>Reserved</b></p>
+<p class="toc_catchln"><a href="#sec_1-2z">Sec. 1-2z. Plain meaning rule.</a></p>
+<p class="toc_catchln"><a href="#sec_1-3">Sec. 1-3. Validity of separate provisions of acts.</a></p>
+<p class="toc_catchln"><a href="#sec_1-3a">Sec. 1-3a. License or permit fee due on Saturday, Sunday or holiday.</a></p>
+<p class="toc_catchln"><a href="#sec_1-3b">Sec. 1-3b. Enforcement of subpoena powers.</a></p>
+<hr class="chaps_pg_bar"/>
+<p><span class="catchln" id="sec_1-1">Sec. 1-1. Words and phrases. Construction of statutes.</span> (a) In the construction of the statutes, words and phrases shall be construed according to the commonly approved usage of the language; and technical words and phrases, and such as have acquired a peculiar and appropriate meaning in the law, shall be construed and understood accordingly.</p>
+<p>(b) The phrase &#x201C;railroad company&#x201D; shall be construed to mean and include all corporations, trustees, receivers or other persons, that lay out, construct, maintain or operate a railroad, unless such meaning would be repugnant to the context or to the manifest intention of the General Assembly.</p>
+<p>(c) The term &#x201C;banks&#x201D; shall include all incorporated banks.</p>
+<p>(d) The term &#x201C;savings banks&#x201D; shall include savings banks, societies for savings and savings societies.</p>
+<p>(e) The term &#x201C;public buildings&#x201D; shall include a statehouse, courthouse, townhouse, arsenal, magazine, prison, community correctional center, almshouse, market or other building belonging to the state, or to any town, city or borough in the state, and any church, chapel, meetinghouse or other building generally used for religious worship, and any college, academy, schoolhouse or other building generally used for literary instruction.</p>
+<p>(f) Words importing the singular number may extend and be applied to several persons or things, and words importing the plural number may include the singular.</p>
+<p>(g) Words importing the masculine gender may be applied to females and words importing the feminine gender may be applied to males.</p>
+<p>(h) Words purporting to give a joint authority to several persons shall be construed as giving authority to a majority of them.</p>
+<p>(i) The word &#x201C;month&#x201D; means a calendar month, and the word &#x201C;year&#x201D; means a calendar year, unless otherwise expressed.</p>
+<p>(j) The word &#x201C;oath&#x201D; shall include affirmations in cases where by law an affirmation may be used for an oath, and, in like cases, the word &#x201C;swear&#x201D; shall include the word &#x201C;affirm&#x201D;.</p>
+<p>(k) The words &#x201C;person&#x201D; and &#x201C;another&#x201D; may extend and be applied to communities, companies, corporations, public or private, limited liability companies, societies and associations.</p>
+<p>(l) The words &#x201C;preceding&#x201D;, &#x201C;following&#x201D; and &#x201C;succeeding&#x201D;, when used by way of reference to any section or sections, mean the section or sections next preceding, next following or next succeeding, unless some other section is expressly designated in such reference.</p>
+<p>(m) Except as provided in section <a href ="chap_113.htm#sec_7-452">7-452</a>, &#x201C;legislative body&#x201D; means: (1) As applied to unconsolidated towns, the town meeting; (2) as applied to cities and consolidated towns and cities, the board of aldermen, council or other body charged with the duty of making annual appropriations; (3) as applied to boroughs and consolidated towns and boroughs, the board of burgesses; and (4) as applied to all other districts and associations, the district committee or association committee or other body charged with the duty of making annual appropriations.</p>
+<p>(n) &#x201C;Ordinance&#x201D; means an enactment under the provisions of section <a href ="chap_098.htm#sec_7-157">7-157</a>.</p>
+<p>(o) &#x201C;Voters&#x201D; means those persons qualified to vote under the provisions of section <a href ="chap_090.htm#sec_7-6">7-6</a>.</p>
+<p>(p) Repealed by P.A. 76-186.</p>
+<p>(q) Except as otherwise specifically defined, the words &#x201C;agriculture&#x201D; and &#x201C;farming&#x201D; include cultivation of the soil, dairying, forestry, raising or harvesting any agricultural or horticultural commodity, including the raising, shearing, feeding, caring for, training and management of livestock, including horses, bees, the production of honey, poultry, fur-bearing animals and wildlife, and the raising or harvesting of oysters, clams, mussels, other molluscan shellfish or fish; the operation, management, conservation, improvement or maintenance of a farm and its buildings, tools and equipment, or salvaging timber or cleared land of brush or other debris left by a storm, as an incident to such farming operations; the production or harvesting of maple syrup or maple sugar, or any agricultural commodity, including lumber, as an incident to ordinary farming operations or the harvesting of mushrooms, the hatching of poultry, or the construction, operation or maintenance of ditches, canals, reservoirs or waterways used exclusively for farming purposes; handling, planting, drying, packing, packaging, processing, freezing, grading, storing or delivering to storage or to market, or to a carrier for transportation to market, or for direct sale any agricultural or horticultural commodity as an incident to ordinary farming operations, or, in the case of fruits and vegetables, as an incident to the preparation of such fruits or vegetables for market or for direct sale. The term &#x201C;farm&#x201D; includes farm buildings, and accessory buildings thereto, nurseries, orchards, ranges, greenhouses, hoophouses and other temporary structures or other structures used primarily for the raising and, as an incident to ordinary farming operations, the sale of agricultural or horticultural commodities. The terms &#x201C;agriculture&#x201D; and &#x201C;farming&#x201D; do not include the cultivation of cannabis, as defined in section <a href ="chap_420h.htm#sec_21a-420">21a-420</a>. The term &#x201C;aquaculture&#x201D; means the farming of the waters of the state and tidal wetlands and the production of protein food, including fish, oysters, clams, mussels and other molluscan shellfish, on leased, franchised and public underwater farm lands. Nothing herein shall restrict the power of a local zoning authority under chapter 124.</p>
+<p>(r) Definition of felony and misdemeanor repealed by 1969, P.A. 828, S. 214.</p>
+<p>(s) When a statute repealing another is afterwards repealed, the first shall not be revived without express words to that effect.</p>
+<p>(t) The repeal of an act shall not affect any punishment, penalty or forfeiture incurred before the repeal takes effect, or any suit, or prosecution, or proceeding pending at the time of the repeal, for an offense committed, or for the recovery of a penalty or forfeiture incurred under the act repealed.</p>
+<p>(u) The passage or repeal of an act shall not affect any action then pending.</p>
+<p>(v) All provisions of the statutes relating to annual town meetings or elections shall be applicable to biennial meetings or elections unless a contrary intent appears.</p>
+<p>(w) &#x201C;Correctional institution&#x201D;, &#x201C;state prison&#x201D;, &#x201C;community correctional center&#x201D; or &#x201C;jail&#x201D; means a correctional facility administered by the Commissioner of Correction.</p>
+<p>(x) Whenever a title which denotes gender is applied to an individual the title shall suit the gender of the individual.</p>
+<p>(y) &#x201C;Deposit account&#x201D; includes a share account of a savings and loan association.</p>
+<p>(z) If a statute refers to another statute of this state, the reference includes any amendments to the referenced statute unless a contrary intent is clearly expressed.</p>
+<p class="source-first">(1949 Rev., S. 3639, 8873, 8890; 1955, S. 1700d, 1701d; 1957, P.A. 13, S. 1; 1959, P.A. 28, S. 78; 152, S. 1; 1961, P.A. 130, S. 1; 1963, P.A. 642, S. 1; 1967, P.A. 152, S. 9, 10; 1969, P.A. 297; 828, S. 214; 1971, P.A. 154, S. 1; P.A. 73-436; P.A. 74-127; P.A. 75-366; P.A. 76-186; P.A. 78-121, S. 87, 113; P.A. 81-269; P.A. 86-186, S. 1; P.A. 87-282, S. 1; P.A. 90-24; P.A. 92-26; P.A. 95-79, S. 1, 189; P.A. 96-77, S. 15, 17; P.A. 01-20, S. 1; P.A. 09-57, S. 2; P.A. 14-122, S. 61, 62; P.A. 19-18, S. 3; June Sp. Sess. P.A. 21-1, S. 143.)</p>
+<p class="history-first">History: 1959 acts repealed definition of municipal courts and eliminated &#x201C;county&#x201D; from the definition of public buildings; 1961 act added definitions of &#x201C;penal institutions&#x201D; and &#x201C;correctional institutions&#x201D;; 1963 act eliminated &#x201C;work house&#x201D; from the definition of public buildings; 1967 act redefined &#x201C;penal institutions&#x201D; and &#x201C;correctional institutions&#x201D;; 1969 P.A. 297 redefined &#x201C;correctional institutions&#x201D; and P.A. 828 repealed the definition of &#x201C;felonies&#x201D; and &#x201C;misdemeanors,&#x201D; effective October 1, 1971; 1971 act redefined &#x201C;correction institutions&#x201D;; P.A. 73-436 added Subsec. (x); P.A. 74-127 amended Subsec. (g) to provide that words which imply feminine gender also apply to males; P.A. 75-366 expanded and clarified the definitions of &#x201C;agriculture&#x201D; and &#x201C;farming&#x201D;; P.A. 76-186 repealed Subsec. (p) defining &#x201C;page&#x201D;; P.A. 78-121 added definition of &#x201C;deposit account&#x201D;; P.A. 81-269 amended Subsec. (q) by expanding the definition of agriculture to include the raising or harvesting of shellfish and by defining aquaculture; P.A. 86-186 amended Subsec. (w) to reflect restructuring of Connecticut Correctional Institution, Enfield as Connecticut Correctional Institution, Enfield-Medium, and Connecticut Correctional Institution, Enfield-Minimum, to add the Connecticut Correctional Center, Cheshire and to change the name of the Connecticut Correctional Institution, Cheshire to the John R. Manson Youth Institution, Cheshire; P.A. 87-282 amended Subsec. (w) to change the name of the Connecticut Correctional Institution, Enfield-Minimum to the Carl Robinson Correctional Institution, Enfield; P.A. 90-24 redefined &#x201C;correctional institutions&#x201D; in Subsec. (w) by deleting reference to &#x201C;Connecticut Correctional Camp, Portland&#x201D; and by adding reference to the Eddy/DWI Correctional Unit, Middletown; the Hartell/DWI Correctional Unit, Windsor Locks; the J.B. Gates Correctional Unit, Niantic; the Jennings Road Detention Center, Hartford; the Morgan Street Detention Center, Hartford; the Union Avenue Detention Center, New Haven; the Western Substance Abuse Treatment Unit, Newtown, and made certain other technical changes; P.A. 92-26 redefined &#x201C;agriculture&#x201D; and &#x201C;aquaculture&#x201D; to include the raising or harvesting of fish and expanded the definition of &#x201C;farm&#x201D; to include hoophouses and other temporary structures; P.A. 95-79 redefined &#x201C;person&#x201D; and &#x201C;another&#x201D; to include limited liability companies, effective May 31, 1995; P.A. 96-77 amended Subsec. (k) to reposition &#x201C;limited liability companies&#x201D;; P.A. 01-20 amended Subsec. (w) to replace provisions defining &#x201C;correctional institutions&#x201D; and listing by name the correctional institutions, youth institutions, correctional centers, community correctional centers, detention centers, correctional units and substance abuse treatment units included within that definition and provisions construing &#x201C;State Prison&#x201D;, &#x201C;State Prison for Women&#x201D;, &#x201C;jail&#x201D; or &#x201C;jails&#x201D;, &#x201C;Connecticut Reformatory&#x201D; and &#x201C;The Connecticut State Farm for Women&#x201D; with provision that &#x201C;correctional institution&#x201D;, &#x201C;state prison&#x201D;, &#x201C;community correctional center&#x201D; or &#x201C;jail&#x201D; means a correctional facility administered by the Commissioner of Correction; P.A. 09-57 added Subsec. (z) re construction of statutory references, effective May 20, 2009; P.A. 14-122 made technical changes in Subsecs. (i) and (l) to (o); P.A. 19-18 redefined &#x201C;agriculture&#x201D; and &#x201C;farming&#x201D; in Subsec. (q) to include the production of honey; June Sp. Sess. P.A. 21-1 redefined &#x201C;agriculture&#x201D; and &#x201C;farming&#x201D; in Subsec. (q) to exclude the cultivation of cannabis and to make a technical change, effective July 1, 2021.</p>
+<p class="annotation-first">Section does not limit power of the legislature. 81 C. 213. If the intent is clear, there is no room for construction. 75 C. 69; Id., 608; 81 C. 598; 86 C. 425; 89 C. 196; 100 C. 322; 125 C. 210; 155 C. 502; 156 C. 276. A statute must be construed to carry out intent of the legislature and when language is doubtful meaning is ascertained by all its provisions, object of passage, title, preexisting legislation on the subject and other relevant circumstances. 72 C. 148; 89 C. 196; Id., 293; 100 C. 322; 154 C. 162. Meaning of statute enacted in 1672 must be that of legal language then and since Connecticut never adopted the common law such meaning was to be found in orders of the General Court and the word of God, then the law of the land. 72 C. 148. Change in language of a statute shows intent to change the law. 144 C. 241. When two statutes appear to be repugnant, it is duty of court to construe them so that both are operative if that is reasonably possible. 145 C. 53. Interpretation of statute by commissioner who must enforce it is entitled to great weight. Id., 490. Courts must apply statutes as they find them, whether or not they think that statutes might be improved by inclusion of other or additional provisions. 148 C. 33. Construction of statute depends upon its expressed intent when it is taken as a whole. Id., 87. When court may consider legislative history of statute as an aid in interpreting such statute. Id., 341. Legislative intent is not to be found in isolated sentence but enactment must be examined in its entirety and its parts reconciled and made operative so far as possible. Id., 376. Statutes should be construed retrospectively only when mandate of legislature is imperative. Id., 447. Cited. Id., 481. Courts must assume that legislature intended a reasonable and rational result and must, when possible, construe statutes accordingly. Id., 551. Cited. 149 C. 248. A penal statute is to be strictly construed. 101 U.S. 188; 67 C. 286; 79 C. 338; 82 C. 1; Id., 539; 83 C. 300; 84 C. 47; 85 C. 23; Id., 481; 87 C. 253; 112 C. 39; 121 C. 160. However, technicality does not avoid intent. 146 C. 605. What constitutes a penal statute. 74 C. 132; 86 C. 191; 87 C. 253; Id., 461. Statutory remedy of double or treble damages penal in nature. 84 C. 47. Statute in derogation of private rights should be strictly construed. 68 C. 113; 74 C. 321; 75 C. 423; 143 C. 358. Constitutional provisions or statutes in derogation of common law to be treated in same manner. 79 C. 163; 81 C. 632. Franchise in derogation of public rights to be treated in same manner. 71 C. 657; 87 C. 183. Statute enacting settled public policy of charitable tax exemptions to be construed reasonably. 71 C. 316. Cited. 162 C. 102, 406; 165 C. 396; Id., 466; Id., 559; 166 C. 642; 167 C. 499. Commonly approved meaning of &#x201C;security&#x201D; taken from dictionaries. 168 C. 112. Cited. 169 C. 502; overruled with respect to holding an uninsured motorist coverage, see 219 C. 371; 170 C. 387; 172 C. 263; Id., 416; overruled with respect to holding an uninsured motorist coverage, see 219 C. 371; 179 C. 269; Id., 415; 183 C. 520; Id., 566; 186 C. 198; Id., 757; 191 C. 336; 192 C. 732; 194 C. 139; Id., 279; 196 C. 53; Id., 91; 201 C. 125; 202 C. 292; Id., 300; Id., 629; 211 C. 116; 213 C. 220; 224 C. 693; 226 C. 191; 228 C. 758; 242 C. 211. By its own terms, section does not apply to Department of Mental Retardation&#x0027;s decisions regarding eligibility for services. 277 C. 594.</p>
+<p class="annotation">Cited. 2 CA 196; 3 CA 1; Id., 240; 4 CA 168; 8 CA 581; 10 CA 18; 15 CA 323; 35 CA 464; 40 CA 359; 43 CA 801. Section not intended to limit legislative power or to affect statutory construction when intent is clear. 47 CA 68.</p>
+<p class="annotation">Cited. 20 CS 84. Statutory construction involves consideration of terms of act as a whole and circumstances and conditions existing at the time which may have affected its intent and motivated its adoption. Id., 428; 26 CS 329. What is meant by &#x201C;statutory construction&#x201D;. 21 CS 144. Cited. 22 CS 10, 155, 440; 24 CS 149; 29 CS 344, 397. Library of a law office held to be a &#x201C;private library&#x201D; within Sec. 12-81(32) as the word &#x201C;private&#x201D; must be accorded its common meaning taken from the dictionary. 31 CS 359. Cited. 35 CS 555; Id., 617; 36 CS 141; Id., 578; Id., 583; 38 CS 689; 39 CS 195; 43 CS 46; 44 CS 34.</p>
+<p class="annotation">When language is plain and unambiguous it need not be construed. 3 Conn. Cir. Ct. 181; 4 Conn. Cir. Ct. 368. Cited. 3 Conn. Cir. Ct. 367. Penal statute to be strictly construed. Id., 674. Cited. 6 Conn. Cir. Ct. 678.</p>
+<p class="annotation">Subsec. (a):</p>
+<p class="annotation">Usual and natural meaning of words ordinarily followed. 61 C. 12; 63 C. 388; 82 C. 232; 84 C. 306; 85 C. 484; 90 C. 367; 92 C. 254; 99 C. 118; 133 C. 290; 144 C. 516; 152 C. 312; 153 C. 209; 154 C. 162; Id., 237; 155 C. 531; Id., 573; 156 C. 33. &#x201C;May&#x201D; may be construed to mean &#x201C;shall&#x201D;; 65 C. 487; 74 C. 60; 94 C. 292; 103 C. 607; or &#x201C;must&#x201D;; 84 C. 650; and &#x201C;shall&#x201D; may permit discretion. 75 C. 509; 76 C. 405. &#x201C;Passage of act&#x201D; means when it goes into effect. 68 C. 426. Meaning of &#x201C;personal representatives&#x201D; depends on context. 71 C. 290. Letter may yield to intent; 72 C. 148; comma may be disregarded; 93 C. 515; 95 C. 723; or its omission; 97 C. 601; Id., 735; 107 C. 605; or be departed from to avoid injustice. 87 C. 446. The technical meaning of words will not be permitted to defeat intent. 74 C. 60; 77 C. 31; 83 C. 141; 93 C. 515; 100 C. 324. Penalty of &#x201C;fine and imprisonment&#x201D; permits either. 75 C. 350. Words having technical meaning at common law are given the same in a statute. 79 C. 546; Id., 562; 80 C. 658. &#x201C;Brother&#x201D; may include half-brother. 79 C. 562. Exceptions may be implied. 81 C. 320; Id., 632. General words do not include state. 82 C. 392. General words may be limited by subject matter. 89 C. 583. Effect of title. 89 C. 196; 91 C. 135; Id., 472. Where general words follow an enumeration, they apply only to persons or those of same general class as those enumerated. 126 C. 430, 431. Technical terms of trade or business have meaning they have to informed practitioners thereof. 144 C. 346; 153 C. 465. Practice of law construed. 154 C. 129. Cited. 158 C. 452. Words used in statute are to be given their commonly approved usage. Id., 461; their plain ordinary meaning. 159 C. 544. Definition of &#x201C;farming&#x201D; and &#x201C;agriculture&#x201D; includes nurseries. 160 C. 71. Cited re tax statutes. 164 C. 178. Cited. Id., 360. &#x201C;Commence&#x201D; defined. 165 C. 687. Webster&#x0027;s Third New International Dictionary cited to define &#x201C;government&#x201D;, &#x201C;policy&#x201D; and &#x201C;direct&#x201D;. Id., 757. Cited. 166 C. 337; Id., 405; 170 C. 567; 175 C. 49; Id., 349; 179 C. 277; 181 C. 1; Id., 114; 183 C. 183; 185 C. 118; 186 C. 623; 187 C. 363; Id., 386; 188 C. 542; 189 C. 321; 190 C. 143; 191 C. 636; 192 C. 571; 194 C. 129; Id., 165; 196 C. 53; 198 C. 185; 200 C. 713; 203 C. 45; 205 C. 386; 206 C. 337; 208 C. 267; Id., 709; 209 C. 429; 211 C. 339; 212 C. 100; Id., 661; 213 C. 66; Id., 354; 214 C. 209; Id., 321; 216 C. 40; Id., 402; 219 C. 314; Id., 520; 221 C. 751; 222 C. 361; 223 C. 573; 224 C. 44; 225 C. 297; Id., 566; 226 C. 191; 227 C. 505; 228 C. 158; Id., 795; 230 C. 24; 234 C. 301; Id., 401; Id., 783; 235 C. 778; Id., 850; 237 C. 490; 238 C. 784; 240 C. 317; Id., 590; 242 C. 17. Term &#x201C;hearing&#x201D; leaves room for flexibility as required for due process. 247 C. 732. &#x201C;Access&#x201D; defined; to ascertain the commonly approved usage of a word, it is appropriate to look to its dictionary definition. 250 C. 188. Common meaning rule applied to Workers&#x0027; Compensation Act provisions. 285 C. 348.</p>
+<p class="annotation">Cited. 1 CA 22; 2 CA 49; 3 CA 16; Id., 230; Id., 343; 4 CA 111; Id., 200; Id., 307; 8 CA 528; Id., 607; Id., 673; 12 CA 138; Id., 196; 14 CA 322; 15 CA 205; 17 CA 344; 20 CA 302; 26 CA 490; 27 CA 800; 31 CA 47; 34 CA 352; 35 CA 173; Id., 714; 36 CA 98; 37 CA 72; Id., 619; Id., 764; 38 CA 360; Id., 815; 39 CA 441; 40 CA 705; judgment reversed, see 240 C. 590; 44 CA 162; 46 CA 661.</p>
+<p class="annotation">Cited. 31 CS 216; 36 CS 59; Id., 586; 37 CS 506; Id., 596; Id., 654; 38 CS 54; 39 CS 449; 40 CS 77; Id., 194; 45 CS 33.</p>
+<p class="annotation">Cited. 4 Conn. Cir. Ct. 600; 6 Conn. Cir. Ct. 372.</p>
+<p class="annotation">Subsec. (b):</p>
+<p class="annotation">&#x201C;Railroad&#x201D; held to include street railway; 78 C. 295; to exclude it. 80 C. 40.</p>
+<p class="annotation">Subsec. (c):</p>
+<p class="annotation">&#x201C;Banks&#x201D; held to include industrial bank. 125 C. 319.</p>
+<p class="annotation">Subsec. (f):</p>
+<p class="annotation">Cited. 57 C. 57; 150 C. 241; 166 C. 325. Statute cannot be logically invoked for words importing plural to include the singular to make &#x201C;employees&#x201D; singular as it appears after the words &#x201C;to insure a clear and identifiable community of interest among ...&#x201D; in Sec. 7-471(3). Statute is directory but not mandatory. 175 C. 349. Cited. Id.; 187 C. 386; 214 C. 407; 218 C. 438; 223 C. 610; 239 C. 708.</p>
+<p class="annotation">Cited. 35 CS 587.</p>
+<p class="annotation">Subsec. (g):</p>
+<p class="annotation">Cited. 57 C. 57. &#x201C;Widow&#x201D; will not be construed to include widower. 91 C. 77. Cited. 212 C. 661; 226 C. 618.</p>
+<p class="annotation">Subsec. (h):</p>
+<p class="annotation">Cited. 211 C. 508; 220 C. 584.</p>
+<p class="annotation">Cited. 15 CA 205.</p>
+<p class="annotation">Subsec. (i):</p>
+<p class="annotation">Cited. 157 C. 126.</p>
+<p class="annotation">Cited. 29 CA 465; 40 CA 483; 42 CA 480. &#x201C;Month&#x201D; and &#x201C;year&#x201D; not construed to change intent of statutory rape legislation. 47 CA 68.</p>
+<p class="annotation">Subsec. (k):</p>
+<p class="annotation">Cited. 81 C. 149. Not construed to make state suable without its consent. 82 C. 392; 133 C. 64; 150 C. 308. Cited. 168 C. 26; 212 C. 661.</p>
+<p class="annotation">Applied to corporations. 18 CS 272.</p>
+<p class="annotation">Subsec. (m):</p>
+<p class="annotation">Cited. 175 C. 545; Id., 576; 200 C. 38.</p>
+<p class="annotation">Subsec. (q):</p>
+<p class="annotation">Regular, commercially-operated slaughtering of animals unrelated to the farm itself is not included within definition of farming. 188 C. 724. Cited. 199 C. 294; 239 C. 124.</p>
+<p class="annotation">Cited. 3 CA 53; 24 CA 163.</p>
+<p class="annotation">&#x201C;Farm land&#x201D; defined for tax purposes. 26 CS 160.</p>
+<p class="annotation">Subsec. (s):</p>
+<p class="annotation">Applies only to a valid repeal. 11 CS 489.</p>
+<p class="annotation">Subsec. (t):</p>
+<p class="annotation">Cited. 67 C. 289; 68 C. 515; 78 C. 425; 97 C. 14; 121 C. 199; 152 C. 85. When a saving provision exists, a crime committed prior to the effective date of the repealing act remains punishable under the terms of the prior statute. 169 C. 13. Cited. 171 C. 278. Repeal of act shall not affect any suit, prosecution or proceeding pending at time of repeal for offense committed under repealed act. 172 C. 242. Cited. 237 C. 364. Court declines to overrule <i>State v. Kalil</i>, 314 C. 529, and adopt the amelioration doctrine as it relates to section. 337 C. 739.</p>
+<p class="annotation">There is no express language in P.A. 11-71 or any indication in the legislative history that the legislature clearly and unequivocally intended P.A. 11-71 to apply retroactively and thus the savings statutes apply and the law in effect at the time of defendant&#x0027;s offense for possession of marijuana and use of drug paraphernalia controls. 147 CA 232; judgment reversed in part on alternate grounds, see 315 C. 861.</p>
+<p class="annotation">Rule of construction. 3 CS 12. Applied. 16 CS 446.</p>
+<p class="annotation">Subsec. (u):</p>
+<p class="annotation">Cited. 59 C. 367; 67 C. 48; Id., 469; 70 C. 565. Intent to affect pending action, clearly shown, will be given effect; 75 C. 447; 86 C. 425; 127 C. 420; also, where an act concerning procedure is made general in its terms. 89 C. 46. Cited. 134 C. 342. Passage of an act does not affect pending action for divorce on ground of habitual intemperance. 136 C. 191. Cited. 137 C. 343; 142 C. 29, 329. Amendment to dram shop act limiting liability did not affect pending action. 149 C. 396. &#x201C;Long-arm&#x201D; statute is procedural and applies to action on rights matured before its passage. 157 C. 92. Court session date changes did not affect pending action. Id., 434. Cited. 174 C. 366. Statutes should be construed retroactively only when the mandate of the legislature is imperative. 177 C. 93. Cited. 187 C. 451; 201 C. 16; 202 C. 541; 203 C. 34; Id., 455; Id., 484; 204 C. 17; 217 C. 612; 235 C. 850; 237 C. 364; 239 C. 676; 247 C. 638.</p>
+<p class="annotation">Cited. 6 CA 194; 9 CA 327.</p>
+<p class="annotation">Unless intent is plain that public act or general statute repeals a special act, latter will continue in effect. 26 CS 260. Cited. 34 CS 31; 38 CS 689; 44 CS 34; Id., 297.</p>
+<p class="annotation">Subsec. (w):</p>
+<p class="annotation">Cited. 166 C. 178; 185 C. 517; 196 C. 309; 240 C. 97.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1a">Sec. 1-1a. Terms relating to security in personal property.</span> Unless the context of any statute requires a different interpretation, all words and terms appearing in any statute and relating to security in personal property shall be construed to mean their counterparts in subdivision (35) of subsection (b) of section <a href ="art_001.htm#sec_42a-1-201">42a-1-201</a> and chapter 748. In particular &#x201C;chattel mortgage&#x201D;, &#x201C;conditional sale contract&#x201D; or &#x201C;lien&#x201D; on personal property, except a lien of the type to which chapter 748 does not apply under subdivision (2) of subsection (d) of section <a href ="art_009.htm#sec_42a-9-109">42a-9-109</a>, shall be construed to mean &#x201C;security interest&#x201D;; &#x201C;mortgagor&#x201D; and &#x201C;conditional vendee&#x201D; shall be construed to mean &#x201C;debtor&#x201D;; &#x201C;mortgagee&#x201D; and &#x201C;conditional vendor&#x201D; shall be construed to mean &#x201C;secured party&#x201D;.</p>
+<p class="source-first">(1959, P.A. 574, S. 9; P.A. 01-132, S. 152; P.A. 05-109, S. 40.)</p>
+<p class="history-first">History: P.A. 01-132 replaced reference to Sec. 42a-9-104(c) with Sec. 42a-9-109(d)(2); P.A. 05-109 replaced reference to Sec. 42a-1-201(37) with reference to Sec. 42a-1-201(b)(35).</p>
+<p class="annotation-first">Cited. 182 C. 40; 189 C. 690; 213 C. 184.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1b">Sec. 1-1b. Payment by bank treasurer&#x0027;s or cashier&#x0027;s check in lieu of certified check.</span> (a) Any payment which is required by any state statute or municipal ordinance or by any regulation of any state, municipal or other public authority to be made by certified check may be made by bank treasurer&#x0027;s or cashier&#x0027;s check with the same effect as though a certified check had been used.</p>
+<p>(b) When the terms of any contract entered into in this state require payment by certified check, unless the contrary is expressly stated, &#x201C;certified check&#x201D; shall be construed to include any bank treasurer&#x0027;s or cashier&#x0027;s check.</p>
+<p class="source-first">(February, 1965, P.A. 103, S. 1, 2.)</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1c">Sec. 1-1c. &#x201C;Elector&#x201D; defined. &#x201C;Special election warned and held or called for that purpose&#x201D;, means &#x201C;referendum&#x201D;, when.</span> (a) Whenever the term &#x201C;elector&#x201D; or &#x201C;electors&#x201D; occurs in the general statutes or in any special act, it shall be construed to mean an elector or electors who have attained the age of twenty-one years, except where said term is used with reference to admission to, or exercise of, the privilege of voting in an election, or in a primary or caucus of a political party and except where said term is used as a qualification for elective or appointive municipal office.</p>
+<p>(b) Whenever the term &#x201C;special election warned and held or called for that purpose&#x201D;, or words of similar import, is used in the general statutes, unless the context clearly indicates otherwise, it means a referendum, as defined in subdivision (2) of subsection (n) of section <a href ="chap_141.htm#sec_9-1">9-1</a>.</p>
+<p class="source-first">(1969, P.A. 675; 1972, P.A. 263, S. 1; P.A. 77-68, S. 1, 2.)</p>
+<p class="history-first">History: 1972 act excludes from definition of &#x201C;elector&#x201D; use of term as qualification for municipal office; P.A. 77-68 added Subsec. (b) defining &#x201C;special election&#x201D;.</p>
+<p class="annotation-first">Cited. 31 CS 454; 43 CS 297.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1d">Sec. 1-1d. &#x201C;Minor&#x201D;, &#x201C;infant&#x201D;, &#x201C;infancy&#x201D;, &#x201C;age of majority&#x201D;, defined.</span> Except as otherwise provided by statute, on and after October 1, 1972, the terms &#x201C;minor&#x201D;, &#x201C;infant&#x201D; and &#x201C;infancy&#x201D; shall be deemed to refer to a person under the age of eighteen years and any person eighteen years of age or over shall be an adult for all purposes whatsoever and have the same legal capacity, rights, powers, privileges, duties, liabilities and responsibilities as persons heretofore had at twenty-one years of age, and &#x201C;age of majority&#x201D; shall be deemed to be eighteen years.</p>
+<p class="source-first">(1972, P.A. 127, S. 1.)</p>
+<p class="annotation-first">Cited. 165 C. 251. Court ordered support for a minor child terminates when child reaches eighteen. 168 C. 144. Cited. 171 C. 23. In contempt action for support it is law set forth in statutes rather than contract which imposes obligations for support; no statutory authority to grant support for person over eighteen. 177 C. 47. Cited. Id., 327; 180 C. 252; 184 C. 36; Id., 121; 185 C. 156; 187 C. 6; 190 C. 141. Establishment of age of majority is read to have prospective effect only. 279 C. 207.</p>
+<p class="annotation">Cited. 1 CA 578; 8 CA 76; Id., 607; 10 CA 147; 19 CA 146.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1e">Sec. 1-1e. Savings clause.</span> Nothing in sections <a href ="chap_001.htm#sec_1-1d">1-1d</a>, <a href ="chap_033.htm#sec_3-94b">3-94b</a> to <a href ="chap_033.htm#sec_3-94e">3-94e</a>, inclusive, <a href ="chap_090.htm#sec_7-6">7-6</a>, <a href ="chap_093.htm#sec_7-51">7-51</a>, <a href ="chap_093.htm#sec_7-53">7-53</a>, <a href ="chap_093.htm#sec_7-54">7-54</a>, <a href ="chap_098.htm#sec_7-172">7-172</a>, <a href ="chap_143.htm#sec_9-12">9-12</a>, <a href ="chap_187a.htm#sec_10a-207">10a-207</a>, <a href ="chap_246.htm#sec_14-14">14-14</a>, <a href ="chap_246.htm#sec_14-36">14-36</a>, <a href ="chap_246.htm#sec_14-40a">14-40a</a>, <a href ="chap_246.htm#sec_14-41">14-41</a>, <a href ="chap_246.htm#sec_14-44">14-44</a>, <a href ="chap_246.htm#sec_14-61">14-61</a>, <a href ="chap_246.htm#sec_14-73">14-73</a>, <a href ="chap_248.htm#sec_14-214">14-214</a>, <a href ="chap_248.htm#sec_14-276">14-276</a>, <a href ="chap_319.htm#sec_17a-1">17a-1</a>, <a href ="chap_319a.htm#sec_17a-152">17a-152</a>, <a href ="chap_319s.htm#sec_17b-75">17b-75</a>, <a href ="chap_319s.htm#sec_17b-81">17b-81</a>, <a href ="chap_319v.htm#sec_17b-223">17b-223</a>, <a href ="chap_319rr.htm#sec_17b-745">17b-745</a>, <a href ="chap_324.htm#sec_18-73">18-73</a>, <a href ="chap_325.htm#sec_18-87">18-87</a>, <a href ="chap_368v.htm#sec_19a-512">19a-512</a>, <a href ="chap_370.htm#sec_20-10">20-10</a>, <a href ="chap_380.htm#sec_20-130">20-130</a>, <a href ="chap_381.htm#sec_20-146">20-146</a>, <a href ="chap_383.htm#sec_20-188">20-188</a>, <a href ="chap_385.htm#sec_20-213">20-213</a>, <a href ="chap_385.htm#sec_20-217">20-217</a>, <a href ="chap_386.htm#sec_20-236">20-236</a>, <a href ="chap_387.htm#sec_20-250">20-250</a>, <a href ="chap_387.htm#sec_20-252">20-252</a>, <a href ="chap_388.htm#sec_20-270">20-270</a>, <a href ="chap_390.htm#sec_20-291">20-291</a>, <a href ="chap_392.htm#sec_20-316">20-316</a>, <a href ="chap_395.htm#sec_20-361">20-361</a>, <a href ="chap_400j.htm#sec_20-590">20-590</a>, <a href ="chap_400j.htm#sec_20-592">20-592</a>, <a href ="chap_490.htm#sec_26-38">26-38</a>, <a href ="chap_534.htm#sec_29-156a">29-156a</a>, <a href ="chap_545.htm#sec_30-1">30-1</a>, <a href ="chap_545.htm#sec_30-45">30-45</a>, <a href ="chap_545.htm#sec_30-86a">30-86a</a>, <a href ="chap_567.htm#sec_31-222">31-222</a>, <a href ="chap_700c.htm#sec_38a-482">38a-482</a>, <a href ="chap_700d.htm#sec_38a-609">38a-609</a>, <a href ="chap_700d.htm#sec_38a-633">38a-633</a>, <a href ="chap_702.htm#sec_38a-786">38a-786</a>, <a href ="chap_802a.htm#sec_45a-263">45a-263</a>, <a href ="chap_802c.htm#sec_45a-502">45a-502</a>, <a href ="chap_802c.htm#sec_45a-504">45a-504</a>, <a href ="chap_802h.htm#sec_45a-606">45a-606</a>, <a href ="chap_803.htm#sec_45a-754">45a-754</a>, <a href ="chap_815t.htm#sec_46b-129">46b-129</a>, <a href ="chap_816.htm#sec_46b-215">46b-215</a>, <a href ="chap_925.htm#sec_52-572">52-572</a>, <a href ="chap_946.htm#sec_53-304">53-304</a>, <a href ="chap_946.htm#sec_53-330">53-330</a>, <a href ="chap_952.htm#sec_53a-70">53a-70</a> or <a href ="chap_952.htm#sec_53a-87">53a-87</a> shall impair or affect any act done, offense committed or right accruing, accrued or acquired, or an obligation, liability, penalty, forfeiture or punishment incurred prior to October 1, 1972, and the same may be enjoyed, asserted and enforced, as fully and to the same extent and in the same manner as they might under the laws existing prior to said date, and all matters civil or criminal pending on said date or instituted thereafter for any act done, offense committed, right accruing, accrued or acquired, or obligation, liability, penalty, forfeiture or punishment incurred prior to said date may be continued or instituted under and in accordance with the provisions of the law in force at the time of the commission of such act done, offense committed, right accruing, accrued or acquired, or obligation, liability, penalty, forfeiture or punishment incurred.</p>
+<p class="source-first">(1972, P.A. 127, S. 83; P.A. 81-472, S. 113, 159; P.A. 85-613, S. 1, 154; P.A. 87-421, S. 8, 13; P.A. 90-154, S. 20; P.A. 92-212, S. 19; P.A. 93-181, S. 2, 4; P.A. 95-264, S. 45; P.A. 99-102, S. 51; P.A. 01-163, S. 1; P.A. 02-89, S. 1; P.A. 04-257, S. 1.)</p>
+<p class="history-first">History: P.A. 81-472 deleted reference to Sec. 30-88; P.A. 85-613 made technical changes, deleting references to Secs. 7-147<i>l</i>, 31-20, 46-5g and 53a-77; P.A. 87-421 deleted reference to Sec. 17-295a which was repealed by the same act; P.A. 90-154 deleted reference to Sec. 3-91 and added reference to Secs. 3-94b to 3-94e, inclusive; P.A. 92-212 deleted reference to repealed Sec. 20-283; (Revisor&#x0027;s note: In 1993 obsolete references to repealed Secs. 20-282 and 53a-74 were deleted editorially by the Revisors); P.A. 93-181 deleted reference to Sec. 14-38 which was repealed by the same act, effective June 23, 1993; P.A. 95-264 added reference to Sec. 20-592 (Revisor&#x0027;s note: References to Secs. 45a-546, 45a-549, 45a-552 and 45a-555, repealed by P.A. 95-117, were deleted editorially by the Revisors); P.A. 99-102 repealed Sec. 20-17 and authorized deletion of reference to said section in this section; P.A. 01-163 deleted reference to Sec. 7-56 which was repealed by the same act; P.A. 02-89 deleted reference to Sec. 27-140g which was repealed by the same public act; P.A. 04-257 made technical changes, effective June 14, 2004.</p>
+<p class="annotation-first">Court ordered support for a minor child terminates when child reaches eighteen. 168 C. 144. Cited. 177 C. 47.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1f">Sec. 1-1f. &#x201C;Blind&#x201D;, &#x201C;physically disabled&#x201D;, defined.</span> For purposes of sections <a href ="chap_031.htm#sec_3-10e">3-10e</a>, <a href ="chap_058.htm#sec_4a-60">4a-60</a>, subdivision (12) of section <a href ="chap_704.htm#sec_38a-816">38a-816</a> and sections <a href ="chap_814c.htm#sec_46a-58">46a-58</a>, <a href ="chap_814c.htm#sec_46a-60">46a-60</a>, <a href ="chap_814c.htm#sec_46a-64">46a-64</a>, <a href ="chap_814c.htm#sec_46a-70">46a-70</a> to <a href ="chap_814c.htm#sec_46a-73">46a-73</a>, inclusive, <a href ="chap_814c.htm#sec_46a-75">46a-75</a>, <a href ="chap_814c.htm#sec_46a-76">46a-76</a> and <a href ="chap_899.htm#sec_52-175a">52-175a</a>:</p>
+<p>(a) An individual is blind if his central visual acuity does not exceed 20/200 in the better eye with correcting lenses, or if his visual acuity is greater than 20/200 but is accompanied by a limitation in the fields of vision such that the widest diameter of the visual field subtends an angle no greater than twenty degrees;</p>
+<p>(b) An individual is physically disabled if he has any chronic physical handicap, infirmity or impairment, whether congenital or resulting from bodily injury, organic processes or changes or from illness, including, but not limited to, epilepsy, deafness or hearing impairment or reliance on a wheelchair or other remedial appliance or device.</p>
+<p class="source-first">(P.A. 73-279, S. 1; P.A. 74-346; P.A. 75-346; P.A. 79-631, S. 41, 111; P.A. 80-259, S. 2.)</p>
+<p class="history-first">History: P.A. 74-346 added Subsec. (b) defining &#x201C;physically disabled&#x201D;; P.A. 75-346 clarified definition of &#x201C;physically disabled&#x201D;; P.A. 79-631 deleted reference to Sec. 53-34a, substituting Sec. 53-34 (later transferred to Sec. 46a-58); P.A. 80-259 added reference to Sec. 38-61(12).</p>
+<p class="annotation-first">Subsec. (b): The term &#x201C;physical disability&#x201D; has a readily ascertainable meaning as it refers to any recurring bodily condition that detrimentally affects one&#x0027;s ability to carry out life&#x0027;s activities, regardless of whether it is congenital, the result of bodily injury, organic processes, or the result of illness. 190 CA 353; judgment reversed, see 340 C. 463.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1g">Sec. 1-1g. &#x201C;Intellectual disability&#x201D; defined.</span> (a) Except as otherwise provided by statute, &#x201C;intellectual disability&#x201D; means a significant limitation in intellectual functioning existing concurrently with deficits in adaptive behavior that originated during the developmental period before eighteen years of age.</p>
+<p>(b) As used in subsection (a) of this section, &#x201C;significant limitation in intellectual functioning&#x201D; means an intelligence quotient more than two standard deviations below the mean as measured by tests of general intellectual functioning that are individualized, standardized and clinically and culturally appropriate to the individual; and &#x201C;adaptive behavior&#x201D; means the effectiveness or degree with which an individual meets the standards of personal independence and social responsibility expected for the individual&#x0027;s age and cultural group as measured by tests that are individualized, standardized and clinically and culturally appropriate to the individual.</p>
+<p class="source-first">(P.A. 78-148, S. 1; P.A. 80-259, S. 3; P.A. 82-51, S. 1; P.A. 83-587, S. 1, 96; P.A. 99-122, S. 5; P.A. 05-288, S. 1; P.A. 11-16, S. 1; 11-129, S. 2; P.A. 12-136, S. 1; 12-143, S. 4; P.A. 15-54, S. 1.)</p>
+<p class="history-first">History: P.A. 80-259 added reference to Sec. 38-61(12); P.A. 82-51 clarified terms used in the statutory definition in new Subsec. (b) and updated list of applicable sections in prior provisions, now Subsec. (a); P.A. 83-587 made a technical amendment; P.A. 99-122 amended Subsec. (a) to make definition applicable to Secs. 53a-59a, 53a-60b, 53a-60c and 53a-61a; (Revisor&#x0027;s note: In 2005, a reference to Sec. &#x201C;45a-668&#x201D; was changed editorially by the Revisors to Sec. &#x201C;45a-669&#x201D; since Sec. 45a-668 was repealed by P.A. 04-54); P.A. 05-288 made a technical change in Subsec. (b), effective July 13, 2005; P.A. 11-16 amended Subsec. (a) by making definition applicable to Secs. 17a-210b, 17a-580, 46a-11a to 46a-11g, 46a-64b, 46b-84, 53a-46a, 53a-320 and 54-56d and by removing references to Secs. 17a-274 and 17a-281, added new Subsec. (b) defining &#x201C;intellectual disability&#x201D; and setting forth sections to which the definition applies and redesignated existing Subsec. (b) as Subsec. (c), effective May 24, 2011; P.A. 11-129 deleted references to Secs. 46a-11a to 46a-11g in Subsec. (a), transferred various section references from Subsec. (a) to Subsec. (b) and added section references in Subsec. (b); P.A. 12-136 amended Subsec. (a) by redefining &#x201C;mental retardation&#x201D; and amended Subsec. (c) by deleting definitions of &#x201C;general intellectual functioning&#x201D;, &#x201C;significantly subaverage&#x201D; and &#x201C;developmental period&#x201D;, adding definition of &#x201C;significant limitation in intellectual functioning&#x201D; and redefining &#x201C;adaptive behavior&#x201D;; P.A. 12-143 amended Subsec. (b) to delete reference to Sec. 2c-2b and to make a technical change, effective July 1, 2012; P.A. 15-54 amended Subsec. (a) by replacing reference to Secs. 17a-210b and 38a-816 with &#x201C;Except as otherwise provided by statute&#x201D;, replacing &#x201C;mental retardation&#x201D; with &#x201C;intellectual disability&#x201D; and adding &#x201C;existing concurrently with&#x201D;, deleted former Subsec. (b) re meaning of intellectual disability for purposes of listed sections and redesignated existing Subsec. (c) as Subsec. (b), effective June 19, 2015.</p>
+<p class="annotation-first">Interpreting section to allow consideration of all intelligence tests that meet the statutory criteria best furthers legislature&#x0027;s intent to clarify and narrow definition of mental retardation to ensure that persons with borderline normal intelligence are not classified as mentally retarded, to prevent inappropriate commitment of such persons to mental retardation facilities and to assure that limited administrative resources are devoted to those most in need. 277 C. 594.</p>
+<p class="annotation"><i>Christopher R. v. Commissioner of Mental Retardation</i>, 277 C. 594, remains good law after 2012 amendment to section and controls the meaning of section, and 2012 amendment does not preclude the commissioner from considering more than one intelligence test. 208 CA 423.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1h">Sec. 1-1h. Identity cards.</span> (a) Any person who does not possess a valid motor vehicle operator&#x0027;s license may apply to the Department of Motor Vehicles for an identity card. The application for an identity card shall be accompanied by the birth certificate of the applicant or a certificate of identification of the applicant issued and authorized for such use by the Department of Correction and a fee of twenty-eight dollars. Such application shall include: (1) The applicant&#x0027;s name; (2) the applicant&#x0027;s address; (3) whether the address is permanent or temporary; (4) the applicant&#x0027;s date of birth; (5) notice to the applicant that false statements on such application are punishable under section <a href ="chap_952.htm#sec_53a-157b">53a-157b</a>; and (6) such other pertinent information as the Commissioner of Motor Vehicles deems necessary. The applicant shall sign the application in the presence of an official of the Department of Motor Vehicles. The commissioner may waive the fee for any applicant (A) who has voluntarily surrendered such applicant&#x0027;s motor vehicle operator&#x0027;s license, (B) whose license has been refused by the commissioner pursuant to subdivision (4) of subsection (e) of section <a href ="chap_246.htm#sec_14-36">14-36</a>, (C) who is both a veteran, as defined in subsection (a) of section <a href ="chap_506.htm#sec_27-103">27-103</a>, and blind, as defined in subsection (a) of section <a href ="chap_001.htm#sec_1-1f">1-1f</a>, or (D) who is a resident of a homeless shelter or other facility for homeless persons or a certified homeless youth or certified homeless young adult. The commissioner shall adopt regulations, in accordance with the provisions of chapter 54, to establish the procedure and qualifications for the issuance of an identity card to any such homeless applicant. For the purposes of this subsection, &#x201C;certified homeless youth&#x201D; and &#x201C;certified homeless young adult&#x201D; have the same meanings as provided in section <a href ="chap_093.htm#sec_7-36">7-36</a>.</p>
+<p>(b) (1) An identity card shall indicate its date of expiration, contain a picture of the applicant and specify the applicant&#x0027;s height, sex and eye color.</p>
+<p>(2) An original identity card shall expire within a period not exceeding seven years following the date of the applicant&#x0027;s next birthday. Any person who holds an identity card may be notified by the commissioner before its expiration and may renew such card in such manner as the commissioner shall prescribe. Upon renewal of an identity card, the commissioner may issue an identity card for a period to be determined by the commissioner, provided such period does not exceed eight years. The fee for the renewal of an identity card that expires eight years from the date of issuance shall be thirty-two dollars. The commissioner shall charge a prorated amount of such fee for an identity card that expires less than eight years from the date of issuance. The commissioner shall not provide notification by mail to the holder of an identity card if the United States Postal Service has determined that mail is undeliverable to such person at the address for such person that is in the records of the department.</p>
+<p>(c) A distinctive identity card shall be issued to any applicant less than twenty-one years of age. The identity card shall contain a statement that it is issued subject to the same verification of the applicant&#x0027;s identity as required for the issuance of a motor vehicle operator&#x0027;s license. The card may thereafter be exhibited to establish the age and identity of the person to whom it was issued.</p>
+<p>(d) The Commissioner of Motor Vehicles, in consultation with the Liquor Control Commission, shall adopt regulations in accordance with the provisions of chapter 54 to carry out the purposes of this section and section <a href ="chap_545.htm#sec_30-86">30-86</a>.</p>
+<p>(e) Any person who misrepresents his or her age or practices any other deceit in the procurement of an identity card, or uses or exhibits an identity card belonging to any other person, shall be guilty of a class D misdemeanor and shall have such identity card revoked by the commissioner.</p>
+<p class="source-first">(P.A. 84-478, S. 1, 5; P.A. 85-613, S. 2, 154; P.A. 87-479, S. 1, 3; P.A. 91-215, S. 3; P.A. 95-260, S. 1; P.A. 99-181, S. 36; 99-268, S. 9; P.A. 00-169, S. 22; P.A. 01-63; June 30 Sp. Sess. P.A. 03-4, S. 27; P.A. 05-218, S. 1; P.A. 08-150, S. 30; P.A. 11-197, S. 1; 11-213, S. 1; P.A. 12-80, S. 51; P.A. 19-165, S. 1; P.A. 21-106, S. 1; 21-121, S. 72.)</p>
+<p class="history-first">History: P.A. 84-478, S. 1, effective July 1, 1985; P.A. 85-613 made technical changes; P.A. 87-479 permitted persons who are 16 to 20 years of age, inclusive, to apply for an identity card and required the issuance of a distinctive identity card to applicants under 21; P.A. 91-215 deleted requirement that photographs submitted along with applications for identity cards be validated by the office of vital statistics of the town where the applicant resides, increased the fee for such application from $4 to $10, required that such cards specify the holder&#x0027;s height, sex and eye color and required that such card contain a statement re verification of holders&#x0027; identity; P.A. 95-260 divided section into Subsecs., permitted any person who does not have a valid operator&#x0027;s license, regardless of age, to apply for an identity card, eliminated requirement that application be accompanied by a photograph of applicant, made technical changes in Subsec. (a) and inserted as Subsec. (b) a requirement that identity card expire not later than 4 years from its date of issuance and that each card indicate its expiration date and provisions re renewal of card; (Revisor&#x0027;s note: In 1997 references throughout the general statutes to &#x201C;Motor Vehicle(s) Commissioner&#x201D; and &#x201C;Motor Vehicle(s) Department&#x201D; were replaced editorially by the Revisors with &#x201C;Commissioner of Motor Vehicles&#x201D; or &#x201C;Department of Motor Vehicles&#x201D;, as the case may be, for consistency with customary statutory usage); P.A. 99-181 amended Subsec. (a) by allowing an application for an identity card to be accompanied by a certificate of identification issued by the Department of Correction and by making technical changes re gender neutrality; P.A. 99-268 amended Subsec. (a) by adding a provision allowing for the commissioner to waive $10 fee for an applicant who has voluntarily surrendered such operator&#x0027;s license or whose license has been refused pursuant to Sec. 14-36(e)(4), making a technical change and making changes re gender neutrality; P.A. 00-169 revised effective date of P.A. 99-268 but without affecting this section; P.A. 01-63 amended Subsec. (a) to provide that a certificate of identification issued by the Department of Correction may be used to obtain an identity card if it is &#x201C;authorized for such use&#x201D; by said department; June 30 Sp. Sess. P.A. 03-4 amended Subsecs. (a) and (b) to increase fee for issuance and renewal of identity card to $15, effective January 1, 2005; P.A. 05-218 amended Subsec. (b) by adding &#x201C;shall be notified by the commissioner before its expiration and&#x201D;, effective July 1, 2005; P.A. 08-150 amended Subsec. (a) to replace &#x201C;birthdate&#x201D; with &#x201C;date of birth&#x201D;, increase issuance fee from $15 to $22.50 and add provision authorizing commissioner to waive fee for applicant who is a homeless person and requiring commissioner to adopt regulations re procedure and qualifications for issuance of card to homeless applicant and amended Subsec. (b) to increase maximum expiration period from 4 to 6 years from date of issuance of card and increase renewal fee from $15 to $22.50, effective January 1, 2009; P.A. 11-197 amended Subsec. (a) by inserting Subpara. (A), (B) and (D) designators in existing provisions re fee waivers and adding Subpara. (C) re fee waiver for blind veterans; P.A. 11-213 amended Subsec. (b) to change &#x201C;shall&#x201D; to &#x201C;may&#x201D; re notification and prohibit notification by mail if determined to be undeliverable, effective July 1, 2011; P.A. 12-80 amended Subsec. (e) to replace penalty of a fine of not more than $50 or imprisonment of not more than 30 days or both with a class D misdemeanor; P.A. 19-165 amended Subsec. (a) to increase fee from $22.50 to $28, delete provision re contents of identity card and make a technical change, and amended Subsec. (b) to designate existing provision re indication of expiration date on identity card as Subdiv. (1) and amended same to add provision re contents of identity card, designate existing provision re renewal as Subdiv. (2) and amended same to increase maximum expiration from 6 years to 7 years from date of issuance of original card and add provisions re commissioner to determine period of validity upon renewal and renewal fee, effective January 1, 2020; P.A. 21-106 amended Subsec. (e) to add provision re revocation and make a technical change, effective July 1, 2021; P.A. 21-121 amended Subsec. (a) by adding references to certified homeless youth and certified homeless young adult in Subdiv. (6)(D) and adding definitions for &#x201C;certified homeless youth&#x201D; and &#x201C;homeless young adult&#x201D;, effective July 1, 2021.</p>
+<p class="cross-ref-first">See Sec. 14-36h re contents and features of identity card.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1i">Sec. 1-1i. Use of fees collected from issuance of identity cards.</span> The fees payable to the Commissioner of Motor Vehicles upon the issuance of certain identity cards in accordance with section <a href ="chap_001.htm#sec_1-1h">1-1h</a> shall be deposited to the credit of the General Fund and in the fiscal year commencing July 1, 1985, such fees, in an amount not exceeding a total of sixty thousand dollars, shall be deemed to be appropriated for use by said commissioner for purposes of implementing the program in said section <a href ="chap_001.htm#sec_1-1h">1-1h</a>.</p>
+<p class="source-first">(P.A. 85-413, S. 7, 8.)</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1j">Sec. 1-1j. Methods of payment for licenses, fees, costs or fines.</span> (a) Each state agency, as defined in section <a href ="chap_054.htm#sec_4-166">4-166</a>, shall accept payment in cash or by check, draft or money order for any license issued by such agency pursuant to the provisions of the general statutes.</p>
+<p>(b) Except as provided by any other provision of the general statutes, the Secretary of the Office of Policy and Management may authorize any state agency to accept payment of any fee, cost or fine payable to such agency by means of a credit card, charge card or debit card or an electronic payment service, provided each state agency that accepts payment by means of a credit card, charge card or debit card shall charge the payor using such card a service fee, except that such service fee may be waived by such state agency for a category of fee, cost or fine, if such waiver has been approved by said secretary.</p>
+<p>(c) (1) Any service fee imposed pursuant to subsection (b) of this section shall (A) be for the purpose of defraying the cost of service, (B) not exceed any charge by the credit card, charge card or debit card issuer or processor, including any discount rate, and (C) be applied only when allowed by the operating rules and regulations of the credit card, charge card or debit card issuer or processor involved or when authorized in writing by such issuer or processor.</p>
+<p>(2) Each state agency that charges a service fee pursuant to this section or any other provision of the general statutes shall disclose such service fee to a payor prior to the imposition of such service fee. Such disclosure shall be made in accordance with any requirements for disclosure set forth by the card issuer or processor.</p>
+<p>(d) Payments by credit card, charge card, debit card or an electronic payment service shall be made at such times and under such conditions as the secretary may prescribe in regulations adopted in accordance with the provisions of chapter 54.</p>
+<p>(e) Payment of a fee, cost or fine, and any applicable service fee, by credit card, charge card, debit card or an electronic payment service shall constitute full payment of such fee, cost, fine or service fee, regardless of any discount applied by a credit card company.</p>
+<p class="source-first">(May Sp. Sess. P.A. 92-6, S. 86, 117; June Sp. Sess. P.A. 99-1, S. 2, 51; Sept. Sp. Sess. P.A. 09-7, S. 55; June Sp. Sess. P.A. 21-2, S. 438.)</p>
+<p class="history-first">History: June Sp. Sess. P.A. 99-1 added provisions concerning payment of license fees with a credit card, charge card or debit card, effective July 1, 1999; Sept. Sp. Sess. P.A. 09-7 designated existing provisions as Subsecs. (a) and (b) and amended Subsec. (b) to authorize state agencies to accept payment of any fee, cost or fine by credit card, charge card, debit card or electronic payment service, effective October 5, 2009; June Sp. Sess. P.A. 21-2 amended Subsec. (b) to add provisions re charging a service fee and waiver approval, redesignated existing provision re service fee as Subsec. (c)(1), amending same to add provision re service fee to be for purpose of defraying cost of service and to not exceed certain charges, added Subsec. (c)(2) re disclosure of service fee, redesignated existing provision re regulations as Subsec. (d), redesignated existing provision re full payment as Subsec. (e) and made conforming and technical changes, effective July 1, 2022.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1k">Sec. 1-1k. &#x201C;Victim of crime&#x201D;, &#x201C;crime victim&#x201D;, defined.</span> Except as otherwise provided by the general statutes, &#x201C;victim of crime&#x201D; or &#x201C;crime victim&#x201D; means an individual who suffers direct or threatened physical, emotional or financial harm as a result of a crime and includes immediate family members of a minor, incompetent individual or homicide victim and a person designated by a homicide victim in accordance with section <a href ="chap_007c.htm#sec_1-56r">1-56r</a>.</p>
+<p class="source-first">(P.A. 97-257, S. 6, 13; P.A. 02-105, S. 11.)</p>
+<p class="history-first">History: P.A. 97-257 effective July 1, 1997; P.A. 02-105 added a person designated by a homicide victim to definition.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1l">Sec. 1-1<i>l</i>. Holocaust victims&#x0027; settlement payments excluded from income for purposes of needs-based programs.</span> Any Holocaust victims&#x0027; settlement payment, as defined in subdivision (35) of section <a href ="chap_229.htm#sec_12-701">12-701</a>, to a Holocaust victim, as defined in subdivision (36) of section <a href ="chap_229.htm#sec_12-701">12-701</a>, shall be excluded from any calculation of income for purposes of determining the eligibility for, or the benefit level of, such individual in any needs-based program under the general statutes or determining the ability of such individual to repay benefits to the state as a legally liable relative of a recipient of assistance under such program.</p>
+<p class="source-first">(P.A. 00-82, S. 5, 6.)</p>
+<p class="history-first">History: P.A. 00-82 effective May 26, 2000, and applicable to applications for state assistance pending on or after said date.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1m">Sec. 1-1m. Applicability of marriage terms.</span> Wherever in the general statutes or the public acts the term &#x201C;husband&#x201D;, &#x201C;wife&#x201D;, &#x201C;groom&#x201D;, &#x201C;bride&#x201D;, &#x201C;widower&#x201D; or &#x201C;widow&#x201D; is used, such term shall be deemed to include one party to a marriage between two persons of the same sex.</p>
+<p class="source-first">(P.A. 09-13, S. 8.)</p>
+<p class="history-first">History: P.A. 09-13 effective April 23, 2009.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1n">Sec. 1-1n. &#x201C;Gender identity or expression&#x201D; defined.</span> As used in sections <a href ="chap_058.htm#sec_4a-60">4a-60</a>, <a href ="chap_130.htm#sec_8-169s">8-169s</a>, <a href ="chap_134.htm#sec_8-265c">8-265c</a>, <a href ="chap_137.htm#sec_8-294">8-294</a>, <a href ="chap_137a.htm#sec_8-315">8-315</a>, <a href ="chap_164.htm#sec_10-15c">10-15c</a>, <a href ="chap_166.htm#sec_10-153">10-153</a>, <a href ="chap_185.htm#sec_10a-6">10a-6</a>, <a href ="chap_190.htm#sec_11-24b">11-24b</a>, <a href ="chap_283.htm#sec_16-245r">16-245r</a>, <a href ="chap_283.htm#sec_16-247r">16-247r</a>, <a href ="chap_517.htm#sec_28-15">28-15</a>, <a href ="chap_557.htm#sec_31-22p">31-22p</a>, <a href ="chap_557.htm#sec_31-57e">31-57e</a>, <a href ="chap_588n.htm#sec_32-277">32-277</a>, <a href ="chap_700.htm#sec_38a-358">38a-358</a>, <a href ="chap_738a.htm#sec_42-125a">42-125a</a>, <a href ="chap_738a.htm#sec_42-125b">42-125b</a>, <a href ="chap_814c.htm#sec_46a-81aa">46a-81aa</a>, <a href ="chap_925.htm#sec_52-571d">52-571d</a> and <a href ="chap_939.htm#sec_53-37a">53-37a</a>, &#x201C;gender identity or expression&#x201D; means a person&#x0027;s gender-related identity, appearance or behavior, whether or not that gender-related identity, appearance or behavior is different from that traditionally associated with the person&#x0027;s physiology or assigned sex at birth, which gender-related identity can be shown by providing evidence including, but not limited to, medical history, care or treatment of the gender-related identity, consistent and uniform assertion of the gender-related identity or any other evidence that the gender-related identity is sincerely held, part of a person&#x0027;s core identity or not being asserted for an improper purpose.</p>
+<p class="source-first">(P.A. 11-55, S. 2; P.A. 13-299, S. 1.)</p>
+<p class="history-first">History: P.A. 13-299 deleted reference to repealed Sec. 32-204, effective July 1, 2013.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="secs_1-1o_to_1-1s">Secs. 1-1o to 1-1s.</span> Reserved for future use.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-1t">Sec. 1-1t. Method of payment of fees and delivery of correspondence or communications to agency or quasi-public agency. Advertisement of legal notices.</span> (a) As used in this section, &#x201C;agency&#x201D; means each state board, authority, commission, department, office, institution, council or other agency of the state including, but not limited to, each constituent unit and each public institution of higher education, and &#x201C;quasi-public agency&#x201D; has the same meaning as provided in section <a href ="chap_012.htm#sec_1-120">1-120</a>. Notwithstanding any provision of the general statutes or public or special act, but subject to the provisions of chapter 15, any payment of fees due to an agency or quasi-public agency may be made by any means of electronic funds transfer adopted by such agency or quasi-public agency.</p>
+<p>(b) Notwithstanding any provision of the general statutes or public or special act, but subject to the provisions of chapter 15, any correspondence or communication required to be delivered to an agency or quasi-public agency by registered or certified mail, return receipt requested, may be delivered by electronic means with proof of a delivery receipt, in accordance with the provisions of chapter 15.</p>
+<p>(c) Notwithstanding any provision of the general statutes or public or special act, but subject to the provisions of chapter 15, any correspondence or communication required to be delivered to an agency or quasi-public agency by United States mail or facsimile may be delivered by electronic means, provided such agency or quasi-public agency has determined such electronic delivery is appropriate for such correspondence or communication.</p>
+<p>(d) Notwithstanding any provision of the general statutes or public or special act, but subject to the provisions of chapter 15, any requirement that an agency or quasi-public agency insert an advertisement of a legal notice in a newspaper shall include posting such notice on the agency&#x0027;s or quasi-public agency&#x0027;s Internet web site or other electronic portal of the agency which is available to the general public.</p>
+<p class="source-first">(P.A. 21-76, S. 17.)</p>
+<p class="history-first">History: P.A. 21-76 effective July 1, 2021.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-2">Sec. 1-2. Legal notices.</span> Each provision of the general statutes, the special acts or the charter of any town, city or borough which requires the insertion of an advertisement of a legal notice in a daily newspaper shall be construed to permit such advertisement to be inserted in a weekly newspaper; but this section shall not be construed to reduce or otherwise affect the time required by law for giving such notice. Whenever notice of any action or other proceeding is required to be given by publication in a newspaper, either by statute or order of court, the newspaper selected for that purpose, unless otherwise expressly prescribed, shall be one having a substantial circulation in the town in which at least one of the parties, for whose benefit such notice is given, resides.</p>
+<p class="source-first">(1949 Rev., S. 8890, 8892; P.A. 79-375.)</p>
+<p class="history-first">History: P.A. 79-375 rephrased provisions but made no substantive changes.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-2a">Sec. 1-2a. Construction of term &#x201C;postmark&#x201D;.</span> (a) For purposes of sections <a href ="chap_014.htm#sec_1-206">1-206</a>, <a href ="chap_053.htm#sec_4-147">4-147</a>, <a href ="chap_143.htm#sec_9-23g">9-23g</a>, <a href ="chap_145.htm#sec_9-153b">9-153b</a>, <a href ="chap_148.htm#sec_9-311">9-311</a>, <a href ="chap_155.htm#sec_9-608">9-608</a>, <a href ="chap_167a.htm#sec_10-183g">10-183g</a>, <a href ="chap_204.htm#sec_12-146">12-146</a>, <a href ="chap_400.htm#sec_20-429">20-429</a>, <a href ="chap_567.htm#sec_31-241">31-241</a>, <a href ="chap_567.htm#sec_31-248">31-248</a>, <a href ="chap_567.htm#sec_31-249a">31-249a</a>, <a href ="chap_601.htm#sec_33-603">33-603</a>, <a href ="chap_601.htm#sec_33-663">33-663</a>, <a href ="chap_601.htm#sec_33-929">33-929</a>, <a href ="chap_602.htm#sec_33-1003">33-1003</a>, <a href ="chap_602.htm#sec_33-1053">33-1053</a>, <a href ="chap_602.htm#sec_33-1219">33-1219</a>, <a href ="chap_701a.htm#sec_38a-716">38a-716</a> and <a href ="chap_743i.htm#sec_42-243">42-243</a> (1) any reference to the United States mail or a postmark shall be treated as including a reference to any delivery service designated by the Secretary of the Treasury of the United States pursuant to Section 7502 of the Internal Revenue Code of 1986, or any subsequent corresponding internal revenue code of the United States, as from time to time amended, (2) any reference to a postmark made by the United States Postal Service shall be treated as including a reference to any date recorded or marked in the manner described in said Section 7502 of said Internal Revenue Code by a designated delivery service, and (3) any equivalent of registered or certified mail designated by the Secretary of the Treasury of the United States pursuant to said Section 7502 of said Internal Revenue Code shall be included within the meaning of registered or certified mail.</p>
+<p>(b) The Legislative Commissioners&#x0027; Office shall, in codifying the provisions of this section, make such technical, grammatical and punctuation changes and statutory placements and classifications, including, but not limited to, the addition of newly enacted material to the sections listed in subsection (a) of this section as are necessary to carry out the purposes of this section.</p>
+<p class="source-first">(P.A. 99-121, S. 27, 28; P.A. 14-182, S. 1; P.A. 24-151, S. 107.)</p>
+<p class="history-first">History: P.A. 99-121 effective June 3, 1999; P.A. 14-182 deleted references to Secs. 3-114e, 3-114f and 9-65 in Subsec. (a), effective June 12, 2014; P.A. 24-151 deleted reference to Sec. 3-114i in Subsec. (a), effective June 6, 2024.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-2b">Sec. 1-2b. Construction of term &#x201C;certified mail, return receipt requested&#x201D;.</span> (a) For purposes of sections <a href ="chap_010.htm#sec_1-100oo">1-100oo</a>, <a href ="chap_014.htm#sec_1-206">1-206</a>, <a href ="chap_018a.htm#sec_2-71r">2-71r</a>, <a href ="chap_054.htm#sec_4-176">4-176</a>, <a href ="chap_054.htm#sec_4-180">4-180</a>, <a href ="chap_054.htm#sec_4-183">4-183</a>, <a href ="chap_058.htm#sec_4a-52a">4a-52a</a>, <a href ="chap_058.htm#sec_4a-60q">4a-60q</a>, <a href ="chap_058.htm#sec_4a-63">4a-63</a>, <a href ="chap_058a.htm#sec_4a-100">4a-100</a>, <a href ="chap_062.htm#sec_4e-34">4e-34</a>, <a href ="chap_062.htm#sec_4e-35">4e-35</a>, <a href ="chap_093.htm#sec_7-65">7-65</a>, <a href ="chap_098.htm#sec_7-148w">7-148w</a>, <a href ="chap_103.htm#sec_7-247a">7-247a</a>, <a href ="chap_113.htm#sec_7-473c">7-473c</a>, <a href ="chap_113.htm#sec_7-478e">7-478e</a>, <a href ="chap_124.htm#sec_8-3b">8-3b</a>, <a href ="chap_124.htm#sec_8-3i">8-3i</a>, <a href ="chap_124.htm#sec_8-7d">8-7d</a>, <a href ="chap_126.htm#sec_8-26b">8-26b</a>, <a href ="chap_130.htm#sec_8-169r">8-169r</a>, <a href ="chap_137.htm#sec_8-293">8-293</a>, <a href ="chap_153.htm#sec_9-388">9-388</a>, <a href ="chap_155.htm#sec_9-608">9-608</a>, <a href ="chap_155.htm#sec_9-623">9-623</a>, <a href ="chap_185.htm#sec_10a-22c">10a-22c</a>, <a href ="chap_185.htm#sec_10a-22i">10a-22i</a>, <a href ="chap_185.htm#sec_10a-34a">10a-34a</a>, <a href ="chap_185b.htm#sec_10a-109n">10a-109n</a>, <a href ="chap_202.htm#sec_12-35">12-35</a>, <a href ="chap_204.htm#sec_12-157">12-157</a>, <a href ="chap_208b.htm#sec_12-242ii">12-242ii</a>, <a href ="chap_208b.htm#sec_12-242jj">12-242jj</a>, <a href ="chap_238.htm#sec_13a-80">13a-80</a>, <a href ="chap_238.htm#sec_13a-123">13a-123</a>, <a href ="chap_263.htm#sec_15-11a">15-11a</a>, <a href ="chap_277.htm#sec_16-41">16-41</a>, <a href ="chap_277.htm#sec_16-50c">16-50c</a>, <a href ="chap_277.htm#sec_16-50d">16-50d</a>, <a href ="chap_319a.htm#sec_17a-103b">17a-103b</a>, <a href ="chap_368a.htm#sec_19a-87">19a-87</a>, <a href ="chap_368a.htm#sec_19a-87c">19a-87c</a>, <a href ="chap_368e.htm#sec_19a-209c">19a-209c</a>, <a href ="chap_368l.htm#sec_19a-332e">19a-332e</a>, <a href ="chap_368m.htm#sec_19a-343a">19a-343a</a>, <a href ="chap_368v.htm#sec_19a-486a">19a-486a</a>, <a href ="chap_368v.htm#sec_19a-486c">19a-486c</a>, <a href ="chap_368v.htm#sec_19a-486d">19a-486d</a>, <a href ="chap_368v.htm#sec_19a-497">19a-497</a>, <a href ="chap_368v.htm#sec_19a-507b">19a-507b</a>, <a href ="chap_384.htm#sec_20-205a">20-205a</a>, <a href ="chap_392.htm#sec_20-325a">20-325a</a>, <a href ="chap_411.htm#sec_21-63">21-63</a>, <a href ="chap_412.htm#sec_21-80">21-80</a>, <a href ="chap_422.htm#sec_22-7">22-7</a>, <a href ="chap_439.htm#sec_22a-6b">22a-6b</a>, <a href ="chap_439.htm#sec_22a-6u">22a-6u</a>, <a href ="chap_440.htm#sec_22a-30">22a-30</a>, <a href ="chap_440.htm#sec_22a-42d">22a-42d</a>, <a href ="chap_440.htm#sec_22a-42f">22a-42f</a>, <a href ="chap_441.htm#sec_22a-66d">22a-66d</a>, <a href ="chap_446.htm#sec_22a-137">22a-137</a>, <a href ="chap_446c.htm#sec_22a-178">22a-178</a>, <a href ="chap_446d.htm#sec_22a-225">22a-225</a>, <a href ="chap_446d.htm#sec_22a-228">22a-228</a>, <a href ="chap_446d.htm#sec_22a-250">22a-250</a>, <a href ="chap_446i.htm#sec_22a-354p">22a-354p</a>, <a href ="chap_446i.htm#sec_22a-354s">22a-354s</a>, <a href ="chap_446i.htm#sec_22a-354t">22a-354t</a>, <a href ="chap_446i.htm#sec_22a-361">22a-361</a>, <a href ="chap_446i.htm#sec_22a-371">22a-371</a>, <a href ="chap_446j.htm#sec_22a-401">22a-401</a>, <a href ="chap_446j.htm#sec_22a-403">22a-403</a>, <a href ="chap_446k.htm#sec_22a-433">22a-433</a>, <a href ="chap_446k.htm#sec_22a-436">22a-436</a>, <a href ="chap_446k.htm#sec_22a-449f">22a-449f</a>, <a href ="chap_446k.htm#sec_22a-449l">22a-449<i>l</i></a>, <a href ="chap_446k.htm#sec_22a-449n">22a-449n</a>, <a href ="chap_446k.htm#sec_22a-504">22a-504</a>, <a href ="chap_446m.htm#sec_22a-626">22a-626</a>, <a href ="chap_449.htm#sec_23-46">23-46</a>, <a href ="chap_451a.htm#sec_23-65j">23-65j</a>, <a href ="chap_454.htm#sec_23-651">23-651</a>, <a href ="chap_451a.htm#sec_23-65p">23-65p</a>, <a href ="chap_474.htm#sec_25-32">25-32</a>, <a href ="chap_474.htm#sec_25-32e">25-32e</a>, <a href ="chap_485.htm#sec_25-331">25-331</a>, <a href ="chap_474.htm#sec_25-34">25-34</a>, <a href ="chap_484.htm#sec_25-204">25-204</a>, <a href ="chap_485.htm#sec_25-234">25-234</a>, <a href ="chap_530a.htm#sec_29-108d">29-108d</a>, <a href ="chap_557.htm#sec_31-57c">31-57c</a>, <a href ="chap_557.htm#sec_31-57d">31-57d</a>, <a href ="chap_568.htm#sec_31-355">31-355</a>, <a href ="chap_588x.htm#sec_32-613">32-613</a>, <a href ="chap_601.htm#sec_33-663">33-663</a>, <a href ="chap_601.htm#sec_33-929">33-929</a>, <a href ="chap_602.htm#sec_33-1053">33-1053</a>, <a href ="chap_602.htm#sec_33-1219">33-1219</a>, <a href ="chap_615.htm#sec_34-521">34-521</a>, <a href ="chap_624.htm#sec_35-42">35-42</a>, <a href ="chap_664a.htm#sec_36a-50">36a-50</a>, <a href ="chap_664a.htm#sec_36a-51">36a-51</a>, <a href ="chap_664a.htm#sec_36a-52">36a-52</a>, <a href ="chap_664a.htm#sec_36a-53">36a-53</a>, <a href ="chap_664b.htm#sec_36a-82">36a-82</a>, <a href ="chap_664c.htm#sec_36a-184">36a-184</a>, <a href ="chap_668.htm#sec_36a-493">36a-493</a>, <a href ="chap_672c.htm#sec_36b-62">36b-62</a>, <a href ="chap_672c.htm#sec_36b-72">36b-72</a>, <a href ="chap_674-696.htm#sec_38-323a">38-323a</a>, <a href ="chap_700.htm#sec_38a-344">38a-344</a>, <a href ="chap_701.htm#sec_38a-676">38a-676</a>, <a href ="chap_701b.htm#sec_38a-724">38a-724</a>, <a href ="chap_702.htm#sec_38a-788">38a-788</a>, <a href ="chap_742b.htm#sec_42-158j">42-158j</a>, <a href ="chap_743b.htm#sec_42-181">42-181</a>, <a href ="chap_743b.htm#sec_42-182">42-182</a>, <a href ="chap_743b.htm#sec_42-186">42-186</a>, <a href ="chap_743k.htm#sec_42-271">42-271</a>, <a href ="chap_803.htm#sec_45a-716">45a-716</a>, <a href ="chap_815p.htm#sec_46b-115w">46b-115w</a>, <a href ="chap_815t.htm#sec_46b-128">46b-128</a>, <a href ="chap_822.htm#sec_47-42d">47-42d</a>, <a href ="chap_825.htm#sec_47-74f">47-74f</a>, <a href ="chap_825.htm#sec_47-88b">47-88b</a>, <a href ="chap_828.htm#sec_47-236">47-236</a>, <a href ="chap_828.htm#sec_47-284">47-284</a>, <a href ="chap_830.htm#sec_47a-11b">47a-11b</a>, <a href ="chap_830.htm#sec_47a-11d">47a-11d</a>, <a href ="chap_830.htm#sec_47a-13a">47a-13a</a>, <a href ="chap_830.htm#sec_47a-14h">47a-14h</a>, <a href ="chap_833a.htm#sec_47a-56b">47a-56b</a>, <a href ="chap_846.htm#sec_49-2">49-2</a>, <a href ="chap_846.htm#sec_49-4a">49-4a</a>, <a href ="chap_846.htm#sec_49-8">49-8</a>, <a href ="chap_846.htm#sec_49-8a">49-8a</a>, <a href ="chap_846.htm#sec_49-10b">49-10b</a>, <a href ="chap_846.htm#sec_49-31b">49-31b</a>, <a href ="chap_847.htm#sec_49-51">49-51</a>, <a href ="chap_847.htm#sec_49-70">49-70</a>, <a href ="chap_876.htm#sec_51-90e">51-90e</a>, <a href ="chap_896.htm#sec_52-57">52-57</a>, <a href ="chap_896.htm#sec_52-59b">52-59b</a>, <a href ="chap_896.htm#sec_52-63">52-63</a>, <a href ="chap_896.htm#sec_52-64">52-64</a>, <a href ="chap_900.htm#sec_52-195c">52-195c</a>, <a href ="chap_906.htm#sec_52-350e">52-350e</a>, <a href ="chap_906.htm#sec_52-351b">52-351b</a>, <a href ="chap_906.htm#sec_52-361a">52-361a</a>, <a href ="chap_906.htm#sec_52-362">52-362</a>, <a href ="chap_925.htm#sec_52-565a">52-565a</a>, <a href ="chap_928.htm#sec_52-605">52-605</a>, <a href ="chap_928.htm#sec_52-606">52-606</a>, <a href ="chap_949c.htm#sec_53-401">53-401</a>, <a href ="chap_952.htm#sec_53a-128">53a-128</a>, <a href ="chap_952.htm#sec_53a-128d">53a-128d</a>, <a href ="chap_952.htm#sec_53a-207">53a-207</a> and <a href ="chap_961.htm#sec_54-82c">54-82c</a> and chapter 965, any reference to certified mail, return receipt requested, shall include mail, electronic, and digital methods of receiving the return receipt, including all methods of receiving the return receipt identified by the Mailing Standards of the United States Postal Service in Chapter 500 of the Domestic Mail Manual or any subsequent corresponding document of the United States Postal Service.</p>
+<p>(b) The Legislative Commissioners&#x0027; Office shall, in codifying the provisions of this section, make such technical, grammatical and punctuation changes and statutory placements and classifications, including, but not limited to, the addition of newly enacted material to the sections listed in subsection (a) of this section as are necessary to carry out the purposes of this section.</p>
+<p class="source-first">(P.A. 10-179, S. 40; P.A. 11-137, S. 2; 11-237, S. 1; P.A. 13-277, S. 21; P.A. 14-94, S. 10; P.A. 15-14, S. 1; P.A. 22-70, S. 16.)</p>
+<p class="history-first">History: P.A. 10-179 effective May 7, 2010; P.A. 11-137 amended Subsec. (a) by adding references to Secs. 4-176 and 4-180, effective July 8, 2011; P.A. 11-237 amended Subsec. (a) by deleting reference to Sec. 46a-82e; P.A. 13-277 amended Subsec. (a) to delete reference to Sec. 13a-85c, effective July 1, 2013; P.A. 14-94 amended Subsec. (a) by deleting reference to Sec. 22a-285b, effective June 6, 2014; P.A. 15-14 made a technical change in Subsec. (b); P.A. 22-70 amended Subsec. (a) by deleting reference to Sec. 42-161, effective July 1, 2022.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-2c">Sec. 1-2c. Construction of term &#x201C;electronic mail&#x201D;.</span> Wherever in the general statutes or public acts the term &#x201C;electronic mail&#x201D; is used, such term shall be deemed to include an electronic delivery service that delivers communications to their intended recipients by matching an electronic mail address to a person&#x0027;s United States Postal Service physical address and uses security methods such as passwords or encryption.</p>
+<p class="source-first">(P.A. 12-185, S. 1.)</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="secs_1-2d_to_1-2y">Secs. 1-2d to 1-2y.</span> Reserved for future use.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-2z">Sec. 1-2z. Plain meaning rule.</span> The meaning of a statute shall, in the first instance, be ascertained from the text of the statute itself and its relationship to other statutes. If, after examining such text and considering such relationship, the meaning of such text is plain and unambiguous and does not yield absurd or unworkable results, extratextual evidence of the meaning of the statute shall not be considered.</p>
+<p class="source-first">(P.A. 03-154, S. 1.)</p>
+<p class="annotation-first">Construing the plain meaning of Sec. 22a-19 and its relationship to other statutes, court concluded that Sec. 22a-19 allows town to intervene in judicial review of decisions of its wetlands and zoning commission, does not conflict with Secs. 8-1 and 22a-42, which delegates municipal authority to the agencies, and does not yield an absurd or unworkable result. 280 C. 405. Statute did not overrule the principle that ambiguous statutory language is not unconstitutionally vague if the legislative history establishes a clear meaning. 284 C. 573. Under section, ambiguity determination is not limited to the statute itself, but requires viewing the statute at issue in context of other related statutes. Id., 838. The test to determine ambiguity is whether the statute, when read in context, is susceptible to more than one reasonable interpretation. Id. Plain meaning rule applied to Workers&#x0027; Compensation Act provisions. 285 C. 348. Because Sec. 14-164(c) is ambiguous re implicit waiver of sovereign immunity, such ambiguity means waiver of sovereign immunity is not implied and therefore no extratextual evidence is necessary. 293 C. 382. Section does not overrule the prior interpretation of any statutory provision merely because the Court failed to apply the plain meaning rule, rather the ordinary principles of stare decisis apply to interpretations of statutory provisions that predate the enactment of section. 326 C. 190. When statutory language, even if ambiguous for purposes of this section, provides greater support for an interpretation of the statute than does the legislative history, court must yield to the implications of the statutory language, particularly when the legislative history is more general in nature and does not furnish any evidence of legislative intent with respect to the specific point of law at issue. 346 C. 711.</p>
+<p class="annotation">When application of alternative minimum tax credit statute resulted in double taxation and a mathematical impossibility that an individual would ever be eligible to recoup a credit, which was an absurd or unworkable result, court looked to extratextual evidence to determine statute&#x0027;s meaning. 98 CA 439. Under section, cannot look beyond text of statutory language if that language, as applied to facts of the case, is plain and unambiguous and does not yield a bizarre or unworkable result. 105 CA 124.</p>
+<p class="annotation">Cited. 49 CS 43.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-3">Sec. 1-3. Validity of separate provisions of acts.</span> If any provision of any act passed by the General Assembly or its application to any person or circumstances is held invalid, such invalidity shall not affect other provisions or applications of such act.</p>
+<p class="source-first">(1949 Rev., S. 8893.)</p>
+<p class="annotation-first">If statute is partially invalid, valid part may stand if it and the invalid part are not so mutually connected and dependent as to indicate legislative intent that they are inseparable. 146 C. 78. To overcome presumption of separability it must be shown the portion declared invalid is so mutually connected and dependent on remainder as to indicate an intent they should stand or fall together, and to warrant belief the legislature would not have adopted remainder independently of invalid portion; similarly when application to distinct classes of persons is at issue. 171 C. 141. Cited. 191 C. 336; 199 C. 693; 201 C. 435; 215 C. 675.</p>
+<p class="annotation">Cited. 32 CA 656; judgment reversed in part, see 232 C. 345.</p>
+<p class="annotation">Cited. 30 CS 87.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-3a">Sec. 1-3a. License or permit fee due on Saturday, Sunday or holiday.</span> Any state or municipal license or permit fee which is due and payable on a date certain which falls on a Saturday, Sunday or legal holiday shall be payable on the next business day thereafter.</p>
+<p class="source-first">(P.A. 75-196.)</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+<p><span class="catchln" id="sec_1-3b">Sec. 1-3b. Enforcement of subpoena powers.</span> Whenever any section of the general statutes or any section of any special act authorizes any person, committee, board, officer, commission, council or agency to issue any subpoena, and such section does not specifically provide for the enforcement of such subpoena, if the person to whom such subpoena is issued fails to appear or if having appeared refuses to testify or produce the evidence required by such subpoena, the Superior Court, upon application of such person, committee, board, officer, commission, council or agency, shall have jurisdiction to order such person to appear or to give testimony or produce such evidence, as the case may be.</p>
+<p class="source-first">(P.A. 78-143.)</p>
+<p class="annotation-first">Cited. 225 C. 700.</p>
+<table class="nav_tbl">
+<tr>
+<td><a class="nav_link" href="#TOC">(Return to Chapter<br/>Table of Contents)</a></td>
+<td><a class="nav_link" href="title_01.htm">(Return to<br/>List of Chapters)</a></td>
+<td><a class="nav_link" href="titles.htm">(Return to<br/>List of Titles)</a></td>
+</tr>
+</table>
+</div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+robots.txt: crawl-delay none, disallow ['/cgi-bin/', '/asp/cgabillstatus/', '/asp/menu/', '/audio/', '/html/', '/images/', '/js/', '/legpics/', '/Misc/', '/spincludes/']; waiting 1.0 s per request
+81 titles: ['title_01.htm', 'title_02.htm', 'title_02c.htm']
+1122 chapters: ['chap_001.htm', 'chap_002.htm', 'chap_003.htm']
