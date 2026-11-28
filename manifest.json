@@ -1,0 +1,11 @@
+{
+  "jurisdiction": "ca-federal",
+  "title": "Canadian federal law",
+  "built": "2026-11-28T17:21:11Z",
+  "source": "https://laws-lois.justice.gc.ca (via github.com/justicecanada/laws-lois-xml), Open Government Licence – Canada",
+  "documents": 955,
+  "sections": 58311,
+  "files": 1103,
+  "skipped": 18,
+  "attribution": "Contains information licensed under the Open Government Licence – Canada."
+}
