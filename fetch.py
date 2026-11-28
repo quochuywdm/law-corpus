@@ -4,6 +4,7 @@
   fetch.py us-xx DEST              (a US state)
   fetch.py us-constitution DEST
   fetch.py us-cfr DEST
+  fetch.py us-rules DEST
   fetch.py us-xx-constitution DEST
 
 UK and Canada come from git checkouts instead (see the workflow).
