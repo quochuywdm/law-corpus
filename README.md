@@ -16,6 +16,7 @@ Each jurisdiction is published on its own data branch: `data/uk`, `data/ca-feder
 Attribution, as the licences require:
 - UK: Contains public sector information licensed under the Open Government Licence v3.0.
 - Canada: Contains information licensed under the Open Government Licence – Canada.
+- Maine: the State of Maine claims copyright in its codified statutes and allows republishing with its disclaimer: "All copyrights and other rights to statutory text are reserved by the State of Maine." It is in `data/us-me`'s `manifest.json`.
 
 Only statutes are included, not regulations or statutory instruments. Editorial notes and amendment footnotes are left out so the text is the law itself.
 
