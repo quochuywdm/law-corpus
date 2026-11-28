@@ -27,7 +27,12 @@ def fetch_one(dest, chapter):
     target = dest / f"{chapter:04d}.html"
     if target.exists():
         return
-    page = get(SITE + chapter_path(chapter), delay=1.0)
+    try:
+        page = get(SITE + chapter_path(chapter), delay=1.0)
+    except Exception as error:
+        # The site answers 503 when busy; one chapter must not stop the rest, and the next run fetches what is missing.
+        print(f"chapter {chapter}: {error}")
+        return
     if b'class="Section"' in page:
         target.write_bytes(page)
 
