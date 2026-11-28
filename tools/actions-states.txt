@@ -20,6 +20,6 @@ ri
 ak
 il
 ct
-wv
-hi
 # Indiana is not here: iga.in.gov sends its code zip neither to Vietnam nor to GitHub's machines (a 691-byte CloudFront page), and its API needs a key requested by email.
+# West Virginia is not here: its legislature's hosts time out from Vietnam and from GitHub's machines alike (wv.py is kept).
+# Hawaii is not here: its data host, data.capitol.hawaii.gov, answers from Vietnam, so the Mac mini builds it.
