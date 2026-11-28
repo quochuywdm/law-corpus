@@ -3,6 +3,8 @@
 
   build.py uk SOURCE OUT
   build.py ca-federal SOURCE OUT
+  build.py us-constitution SOURCE OUT
+  build.py us-cfr SOURCE OUT
   build.py us-xx SOURCE OUT          (a US state, see lawcorpus/states)
 
 Exits non-zero when the checks fail, so a broken source never replaces a published corpus.
@@ -10,7 +12,7 @@ Exits non-zero when the checks fail, so a broken source never replaces a publish
 import json
 import sys
 
-from lawcorpus import ca, fmt, uk
+from lawcorpus import ca, cfr, fmt, uk, usconst
 from lawcorpus.states import registry
 
 
@@ -19,6 +21,10 @@ def module_for(jurisdiction):
         return uk
     if jurisdiction == "ca-federal":
         return ca
+    if jurisdiction == "us-constitution":
+        return usconst
+    if jurisdiction == "us-cfr":
+        return cfr
     if jurisdiction.startswith("us-"):
         return registry.module(jurisdiction[3:])
     raise SystemExit(f"unknown jurisdiction {jurisdiction}")
