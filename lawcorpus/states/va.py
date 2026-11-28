@@ -41,7 +41,8 @@ def fetch(dest):
 
 def documents(page):
     """Yields (chapter heading, items) for each chapter of a title page."""
-    body = page.split("id='va_code'", 1)[-1].split("</article>", 1)[0]
+    # Some sections hold their own <article> tags, so the page body ends at the last </article>, not the first.
+    body = page.split("id='va_code'", 1)[-1].rsplit("</article>", 1)[0]
     chapter, items, current = "", [], None
     for h2, h3, head, paragraph in TOKEN.findall(body):
         if h3 and text(h3).startswith("Chapter "):
