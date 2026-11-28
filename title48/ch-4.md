@@ -1,0 +1,64 @@
+---
+title: "South Carolina Code Title 48, Chapter 4 (Department of Natural Resources)"
+title_number: "48"
+chapter: "4"
+source: "https://www.scstatehouse.gov/code/t48c004.php"
+part: 1
+parts: 1
+---
+
+# South Carolina Code Title 48, Chapter 4 (Department of Natural Resources)
+
+## § 48-4-10 — Department created; composition; transfer of powers, from predecessor agencies; certain commissions abolished
+
+(A) The South Carolina Department of Natural Resources is created to administer and enforce the laws of this State relating to wildlife, marine resources, and natural resources and other laws specifically assigned to it. The department must be comprised of a Law Enforcement Division, a Wildlife and Freshwater Fisheries Division, a Marine Resources Division, and a Land, Water, and Conservation Division. Each division of the department must have the functions and powers provided by law.
+(B) All functions, powers, and duties provided by law to the South Carolina Wildlife and Marine Resources Department, the Geological Survey Division of the Budget and Control Board, to include the State Geologist, and the South Carolina Migratory Waterfowl Committee are transferred to the Department of Natural Resources. All nonregulatory functions, powers, and duties provided by law to the South Carolina Water Resources Commission and the State Land Resources Conservation Commission are transferred to the Department of Natural Resources. All rules, regulations, standards, orders, or other actions of these entities remain in effect unless specifically changed or voided by the department in accordance with the Administrative Procedures Act.
+(C) All divisions are directly accountable to and subject to the Department of Natural Resources.
+(D) The Wildlife and Marine Resources Commission, the Land Resources Conservation Commission, and the Water Resources Commission are abolished.
+
+## § 48-4-20 — Definitions
+
+For the purposes of this chapter:
+(1) "Board" means the governing body of the department.
+(2) "Department" means the South Carolina Department of Natural Resources.
+(3) "Director" or "Executive Director" means the administrative head of the department, appointed by the board.
+
+## § 48-4-30 — Governing board; composition; removal; terms; filling vacancies; oath
+
+(A) The department must be governed by a board consisting of nonsalaried board members to be appointed and constituted in a manner provided by law. The Governor shall appoint one member to serve as chairman, upon the advice and consent of the Senate. The appointment to chairman is subject to the advice and consent of the Senate, even if the person appointed to serve as chairman is already a current member of the board.
+(B) All board members must be appointed by the Governor with the advice and consent of the Senate. One member must be appointed from each congressional district of the State.
+(C) Notwithstanding subsection (B), membership on the board also shall include the at-large board member serving on the board on March 1, 2012. The at-large board member may continue to serve on the board until that board member's term expires, he is removed from the board as provided by law, or he resigns from the board. At the expiration of the at-large board member's term, or upon his removal from or resignation from the board, the provisions of this subsection no longer apply to the composition of the membership of the board.
+(D) In making appointments, race, gender, and other demographic factors should be considered to assure nondiscrimination, inclusion, and representation to the greatest extent possible of all segments of the population of the State; however, consideration of these factors in making an appointment in no way creates a cause of action or basis for an employee grievance for a person appointed or for a person who fails to be appointed. Board members must possess sound moral character, superior knowledge in the fields of wildlife, marine, and natural resource management, and proven administrative ability.
+(E) The Governor may remove any board member pursuant to the provisions of Section 1-3-240.
+(F) Terms of the members must be for four years and until their successors are appointed and qualify. If a vacancy occurs when the General Assembly is not in session, it must be filled by the Governor's appointment for the unexpired term, subject to confirmation by the Senate at the next session of the General Assembly.
+(G) Each board member, within thirty days after notice of appointment and before taking office, shall take and file with the Secretary of State the oath of office prescribed by the State Constitution.
+(H) Notwithstanding subsection (E), the terms of members representing congressional districts serving on the board on March 1, 2012, shall terminate on the dates provided in this subsection. The terms of the members representing the Fourth and the Sixth Congressional Districts shall expire July 1, 2012. The terms of the members representing the First, Second, Third, and Fifth Congressional Districts shall expire on July 1, 2014.
+(I) Notwithstanding subsection (E), the initial term of the member representing the Seventh Congressional District shall expire July 1, 2016.
+
+## § 48-4-40 — Expenses of board members reimbursed
+
+The board members shall receive reimbursement for their expenses incurred while engaged in the work of the board as provided by law for state boards and commissions.
+
+## § 48-4-50 — Board to set policies of department
+
+The board must be vested with the duty and authority to set the policies for the department subject only to the laws of this State and the United States. The board has no duty or authority concerning the management of, control over, or administration of the day to day affairs of the department.
+
+## § 48-4-60 — Director
+
+The board shall appoint a director upon the advice and consent of the Senate. The director shall serve at the pleasure of the board and must be the administrative head of the department. The director must carry out the policies of the board and administer the affairs of the department. The director may exercise all powers belonging to the board within the guidelines and policies established by the board. The director shall manage the administration and organization of the department and may appoint such assistants or deputies the director considers necessary. The director may hire these employees as the director considers necessary for the proper administration of the affairs of the department. The director must prescribe the duties, powers, and functions of all assistants, deputies, and employees of the department.
+
+## § 48-4-70 — General duties of board
+
+The board shall:
+(1) hold meetings, as considered necessary by the chairman, with a majority of the board members constituting a quorum. The board may hold meetings, transact business, or conduct investigations at any place necessary; however, its primary office is in Columbia;
+(2) formulate and recommend legislation to enhance uniformity, enforcement, and administration of the wildlife, marine, and natural resource laws;
+(3) make an annual report to the General Assembly on all matters relating to its action;
+(4) pay travel expenses; and purchase or lease all necessary facilities, equipment, books, periodicals, and supplies for the performance of its duties; and
+(5) exercise and perform other powers and duties as granted to it or imposed upon it by law.
+
+## § 48-4-80 — Power of board to make rules, promulgate regulations, exercise authority under certain other rules and regulations, and conduct hearings
+
+The board may:
+(1) make rules and promulgate regulations, not inconsistent with law, to aid in the performance of its duties. The board may prescribe the extent, if any, to which these rules and regulations must be applied without retroactive effect.
+(2) exercise all authority granted to it under the laws and regulations relating to wildlife, marine and natural resources.
+(3) conduct such hearings as may be required by law.
