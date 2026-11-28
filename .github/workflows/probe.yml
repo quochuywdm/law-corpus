@@ -17,6 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/probe.py tools/probe-urls.txt "$RUNNER_TEMP/probe"
+      # The certificate chain each server sends, for sites whose chain Python cannot verify.
+      - run: for h in www.cga.ct.gov www.ilga.gov ftp.ilga.gov; do echo | openssl s_client -showcerts -servername "$h" -connect "$h:443" > "$RUNNER_TEMP/probe/cert-$h.txt" 2>&1 || true; done
       - name: Publish to probe-results
         run: |
           cd "$RUNNER_TEMP/probe"
