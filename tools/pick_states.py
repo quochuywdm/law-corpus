@@ -4,7 +4,7 @@
   tools/pick_states.py EVENT BEFORE AFTER [STATES]
 
 A manual run given STATES ("vt nh") builds those; a schedule or manual run without them builds every listed state that has a builder. A push builds only the states whose builder changed,
-plus states newly added to the list, or all of them when a file that changes what a build produces changed (fmt.py, common.py, build.py, fetch.py).
+plus states newly added to the list, or all of them when the shared format or download helpers changed (fmt.py, states/common.py).
 """
 import json
 import os
@@ -13,8 +13,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# Only files that change what a build produces rebuild every state; editing the workflow or the publish step does not, so a fix there cannot start a second fetch of sites already being fetched.
-SHARED = {"lawcorpus/fmt.py", "lawcorpus/states/common.py", "build.py", "fetch.py"}
+# Only the shared format and download helpers rebuild every state. build.py and fetch.py change mostly to register new law sets, and a rebuild of every state for that would start a second fetch of sites already being fetched.
+SHARED = {"lawcorpus/fmt.py", "lawcorpus/states/common.py"}
 LIST = "tools/actions-states.txt"
 
 
