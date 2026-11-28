@@ -1,0 +1,11 @@
+{
+  "jurisdiction": "us-il",
+  "title": "Illinois law",
+  "built": "2026-11-28T19:07:55Z",
+  "source": "https://ftp.ilga.gov/ILCS and https://www.ilga.gov/Legislation/ILCS/Chapters (Illinois General Assembly)",
+  "documents": 2150,
+  "sections": 65149,
+  "files": 2404,
+  "attribution": "Illinois Compiled Statutes, from the Illinois General Assembly (ilga.gov). The General Assembly notes that this copy is not the official text."
+}
+CHECK FAILED: missing 765 ILCS 710/1

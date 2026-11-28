@@ -1,0 +1,43 @@
+ftp.ilga.gov: 10.0 s per request, disallow ['/account', '/admin', '/search', '/api']; www.ilga.gov: 10.0 s per request, disallow ['/account', '/admin', '/search', '/api']
+manifest: 2818 acts, 80248 documents; 2818 acts to fetch, first ['000500050', '000500200', '000500250']
+ftp: no section of 003003550 could be read
+www: 68 chapter pages, first ['/Legislation/ILCS/Acts?ChapterID=2&ChapterNumber=5&Chapter=GENERAL PROVISIONS&MajorTopic=GOVERNMENT', '/Legislation/ILCS/Acts?ChapterID=3&ChapterNumber=10&Chapter=ELECTIONS&MajorTopic=GOVERNMENT']
+ftp: no section of 003003600 could be read
+www: 3486 acts with page ids
+www: 50 acts saved
+www: 100 acts saved
+www: 150 acts saved
+www: 200 acts saved
+www: 250 acts saved
+www: 300 acts saved
+www: 350 acts saved
+www: 400 acts saved
+www: 450 acts saved
+www: 500 acts saved
+ftp: 200 acts saved by one worker
+www: 550 acts saved
+www: 600 acts saved
+www: 650 acts saved
+www: 700 acts saved
+www: 750 acts saved
+www: 800 acts saved
+www: 850 acts saved
+www: 900 acts saved
+www: 950 acts saved
+www: 1000 acts saved
+www: 1050 acts saved
+www: 1100 acts saved
+www: 1150 acts saved
+www: 1200 acts saved
+www: 1250 acts saved
+www: 1300 acts saved
+www: 1350 acts saved
+www: 1400 acts saved
+ftp: 400 acts saved by one worker
+www: 1450 acts saved
+www: 1500 acts saved
+www: 1550 acts saved
+www: 1600 acts saved
+www: 1650 acts saved
+www: 1687 acts saved in all
+done in 18009 s; 662 acts not fetched (time limit reached)
