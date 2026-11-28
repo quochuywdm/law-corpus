@@ -5,12 +5,18 @@ on:
   schedule:
     - cron: "0 4 2 * *"
   workflow_dispatch:
+    inputs:
+      states:
+        description: "States to build, for example: vt nh (empty builds all)"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: ["lawcorpus/states/**", "lawcorpus/fmt.py", "build.py", "fetch.py", "publish.sh", "tools/actions-states.txt", "tools/pick_states.py", "tools/publish_log.sh", ".github/workflows/build-states.yml"]
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   pick:
@@ -22,7 +28,9 @@ jobs:
         with:
           fetch-depth: 0
       - id: pick
-        run: python3 tools/pick_states.py "${{ github.event_name }}" "${{ github.event.before }}" "${{ github.sha }}" >> "$GITHUB_OUTPUT"
+        env:
+          NY_API_KEY: ${{ secrets.NY_API_KEY }}
+        run: python3 tools/pick_states.py "${{ github.event_name }}" "${{ github.event.before }}" "${{ github.sha }}" "${{ inputs.states }}" >> "$GITHUB_OUTPUT"
 
   build:
     needs: pick
@@ -38,14 +46,39 @@ jobs:
       - uses: actions/checkout@v4
       - name: Tools for PDF sources
         run: sudo apt-get install -y -qq poppler-utils > /dev/null
-      - name: Fetch, build and check
+      # A site that asks for long pauses (Vermont, New Hampshire) is fetched over several runs; what was fetched is kept in the cache between them.
+      - name: Restore an unfinished fetch
+        uses: actions/cache/restore@v4
+        with:
+          path: src
+          key: src-${{ matrix.state }}-${{ github.run_id }}
+          restore-keys: src-${{ matrix.state }}-
+      - name: Fetch
+        id: fetch
         env:
           NY_API_KEY: ${{ secrets.NY_API_KEY }}
         run: |
           set -o pipefail
           python3 -u fetch.py "us-${{ matrix.state }}" src 2>&1 | tee fetch.log
+          if [ -f src/INCOMPLETE ]; then echo "incomplete=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Keep the unfinished fetch
+        if: steps.fetch.outputs.incomplete == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: src
+          key: src-${{ matrix.state }}-${{ github.run_id }}
+      - name: Run again to go on fetching
+        if: steps.fetch.outputs.incomplete == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-states.yml --repo "${{ github.repository }}" -f states="${{ matrix.state }}"
+      - name: Build and check
+        if: steps.fetch.outputs.incomplete != 'true'
+        run: |
+          set -o pipefail
           python3 -u build.py "us-${{ matrix.state }}" src out 2>&1 | tee build.log
       - name: Publish data/us-${{ matrix.state }}
+        if: steps.fetch.outputs.incomplete != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ./publish.sh "data/us-${{ matrix.state }}" out

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Prints the GitHub Actions matrix of states to build: states=["oh", …].
 
-  tools/pick_states.py EVENT BEFORE AFTER
+  tools/pick_states.py EVENT BEFORE AFTER [STATES]
 
-A schedule or manual run builds every listed state that has a builder. A push builds only the states whose builder changed,
+A manual run given STATES ("vt nh") builds those; a schedule or manual run without them builds every listed state that has a builder. A push builds only the states whose builder changed,
 or all of them when a shared file changed (fmt.py, common.py, build.py, fetch.py, publish.sh, the list or the workflow).
 """
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -21,12 +22,17 @@ def listed():
 
 
 def main():
-    event, before, after = (sys.argv[1:] + ["", "", ""])[:3]
+    event, before, after, asked = (sys.argv[1:] + ["", "", "", ""])[:4]
     states = listed()
-    if event == "push" and before and set(before) != {"0"}:
+    if asked.strip():
+        states = [code for code in asked.split() if code in states]
+    elif event == "push" and before and set(before) != {"0"}:
         changed = set(subprocess.run(["git", "diff", "--name-only", before, after], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split())
         if not changed & SHARED:
             states = [code for code in states if f"lawcorpus/states/{code}.py" in changed]
+    # New York's API needs a key; without the secret its build could only fail.
+    if not os.environ.get("NY_API_KEY"):
+        states = [code for code in states if code != "ny"]
     print("states=" + json.dumps(states))
 
 

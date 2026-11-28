@@ -1,6 +1,5 @@
 # States built on GitHub Actions because their sites refuse connections from outside the US. One code per line.
 # The Mac mini downloads each one's data/us-<code> branch; a state with no builder yet is skipped.
-oh
 mi
 nj
 ny

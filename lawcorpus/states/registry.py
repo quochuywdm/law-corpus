@@ -12,6 +12,8 @@ UNAVAILABLE = {
     "az": "all rights reserved, and robots.txt asks for 120 seconds between requests",
     "co": "Colo. Rev. Stat. § 2-5-115 reserves copyright to the state",
     "nm": "NMOneSource belongs to the Compilation Commission, terms not checked",
+    # oh.py is kept for the day this changes.
+    "oh": "codes.ohio.gov's robots.txt is Disallow: / for every crawler",
 }
 
 
