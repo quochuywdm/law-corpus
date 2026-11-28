@@ -20,7 +20,6 @@ RUN_TEXT = re.compile(r"<w:t[^>]*>([^<]*)</w:t>")
 HEADER = re.compile(r"^§\s*([0-9]+(?:-[A-Z]+)?(?:\.[0-9]+)?)\.\s+(.*)$")
 NOTE = re.compile(r"\s*\[(?:PL|RR|IB|P&SL|PL\d|RR\d)[^\]]*\]")
 GROUP = re.compile(r"^(SUBCHAPTER|ARTICLE|PART)\s+\S+$")
-GONE = re.compile(r"^\(?(REPEALED|REALLOCATED|RENUMBERED|TRANSFERRED|Repealed|Reallocated)", re.IGNORECASE)
 DISCLAIMER = "All copyrights and other rights to statutory text are reserved by the State of Maine."
 
 
@@ -103,7 +102,8 @@ def chapter_items(lines, title):
             continue
         if not item.get("sid"):
             continue
-        if not item["lines"] and GONE.match(item["title"]):
+        # A repealed section keeps its heading and history but no text, and the heading does not always say so.
+        if not item["lines"]:
             continue
         sid = item["sid"]
         out.append(Section(sid, item["title"], item["lines"], f"Me. Rev. Stat. tit. {title}, § {sid}", f"{SITE}{title}/title{title}sec{sid}.html"))
