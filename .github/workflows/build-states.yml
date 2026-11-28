@@ -1,0 +1,56 @@
+name: Build US states
+
+# States whose sites refuse connections from outside the US are fetched and built here and published to data/us-<code>.
+on:
+  schedule:
+    - cron: "0 4 2 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["lawcorpus/states/**", "lawcorpus/fmt.py", "build.py", "fetch.py", "publish.sh", "tools/actions-states.txt", "tools/pick_states.py", "tools/publish_log.sh", ".github/workflows/build-states.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      states: ${{ steps.pick.outputs.states }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: pick
+        run: python3 tools/pick_states.py "${{ github.event_name }}" "${{ github.event.before }}" "${{ github.sha }}" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: pick
+    if: needs.pick.outputs.states != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        state: ${{ fromJSON(needs.pick.outputs.states) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools for PDF sources
+        run: sudo apt-get install -y -qq poppler-utils > /dev/null
+      - name: Fetch, build and check
+        env:
+          NY_API_KEY: ${{ secrets.NY_API_KEY }}
+        run: |
+          set -o pipefail
+          python3 -u fetch.py "us-${{ matrix.state }}" src 2>&1 | tee fetch.log
+          python3 -u build.py "us-${{ matrix.state }}" src out 2>&1 | tee build.log
+      - name: Publish data/us-${{ matrix.state }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./publish.sh "data/us-${{ matrix.state }}" out
+      - name: Publish the log
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: tools/publish_log.sh "us-${{ matrix.state }}" src
