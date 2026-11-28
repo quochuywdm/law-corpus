@@ -93,6 +93,11 @@ def scan(dest):
             continue
         header = TOC_HEADER.search(page)
         key = folder_key(text(header.group(1))) if header else None
+        # A title page's header says only "Revised Statutes" (seen from GitHub on 28/11/2026); its first row, "RS 9", names the title.
+        if not key and header and text(header.group(1)).lower() == "revised statutes":
+            first = toc_rows(page)[:1]
+            number = re.match(r"^RS\s+(\S+)$", first[0][1]) if first else None
+            key = "rs-" + number.group(1).replace(":", "_") if number else None
         rows = toc_rows(page) if key else []
         if not rows:
             continue
