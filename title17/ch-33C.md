@@ -1,0 +1,46 @@
+---
+title: "New Jersey Statutes Title 17 (Corporations and Institutions for Finance and Insurance), Chapter 33C"
+title_number: "17"
+chapter: "33C"
+source: "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip"
+part: 1
+parts: 1
+---
+
+# New Jersey Statutes Title 17 (Corporations and Institutions for Finance and Insurance), Chapter 33C
+
+## § 17:33C-1 — Definitions relative to automobile insurance urban enterprise zone program
+
+19. As used in sections 19 through 23 of this amendatory and supplementary act:
+"Automobile" means an automobile as defined pursuant to subsection a. of section 2 of P.L.1972, c.70 (C.39:6A-2).
+"Automobile insurance urban enterprise zone" means a geographic area identified and designated by the commissioner pursuant to section 20 of this amendatory and supplementary act.
+"Automobile insurance urban enterprise zone program" or "program" means an automobile insurance urban enterprise zone program established pursuant to section 20 of this amendatory and supplementary act.
+"Automobile insurer" means an insurer or group of affiliated insurers admitted or authorized to transact the business of automobile insurance in this State.
+"Commissioner" means the Commissioner of Banking and Insurance.
+"Eligible person" means an eligible person as defined in section 25 of P.L.1990, c.8 (C.17:33B-13).
+"Qualified insurer" means an automobile insurer that is a qualified insurer pursuant to section 21 of this amendatory and supplementary act.
+"Urban enterprise zone agent" or "UEZ agent" means an insurance producer who is licensed pursuant to P.L.1987, c.293 (C.17:22A-1 et seq.), is appointed by a qualified insurer to represent it in an automobile insurance urban enterprise zone under the terms of this amendatory and supplementary act and maintains a bona fide office within that automobile insurance urban enterprise zone.
+
+## § 17:33C-2 — Automobile insurance urban enterprise zone program
+
+20. a. The commissioner shall establish in a fair and equitable manner an automobile insurance urban enterprise zone program designed to encourage greater availability of automobile insurance in certain urban areas of this State as designated pursuant to subsection b. of this section. The program shall provide for incentives that the commissioner deems necessary to encourage qualified insurers to write automobile insurance business in those areas and that adequately safeguard the interests of policyholders and the public.
+b. The commissioner shall undertake a review of the availability of automobile insurance in this State and shall identify and designate as automobile insurance urban enterprise zones those urban-based geographic areas in which consumers would benefit from increased access to automobile insurance. In making this determination, the commissioner shall consider, among other things, representation by automobile insurers in those rating territories historically deemed underserved. To assist in this review, the commissioner may appoint an advisory committee composed of representatives of automobile insurers and insurance producer associations and individuals who reside in urban areas of this State. Automobile insurance urban enterprise zones designated pursuant to this section shall be defined by regulations promulgated by the commissioner. The commissioner shall conduct periodic reviews of the availability of automobile insurance throughout the State and may amend the regulations to modify the composition of designated automobile insurance urban enterprise zones for the purpose of furthering the intent of this amendatory and supplementary act.
+
+## § 17:33C-3 — Standards for qualified insurer
+
+21. a. The commissioner shall establish by regulation standards for a qualified insurer. These standards may include, but not be limited to, demonstration by the automobile insurer that it has a plan to increase access to automobile insurance for consumers residing in an automobile insurance urban enterprise zone; demonstration by the automobile insurer that it has a plan to assist newly appointed UEZ agents in developing the skills necessary to manage a successful business; procedures to monitor and evaluate the impact of efforts to expand services to urban areas; and materials designed to assist urban consumers in understanding automobile insurance coverages. For an automobile insurer doing business on a direct writing basis, the standards may include, but not be limited to, the insurer's marketing plans and goals for increasing its writing of risks in automobile insurance urban enterprise zones. Additionally, the commissioner shall consider the insurer's past performance in providing automobile insurance to persons residing in automobile insurance urban enterprise zones.
+b. An automobile insurer, which meets the applicable standards established pursuant to subsection a. of this section, may certify to the commissioner that it is a qualified insurer.
+c. An automobile insurer that certifies to the commissioner that it meets the standards established pursuant to subsection a. of this section shall be considered a qualified insurer for the purposes of this amendatory and supplementary act. If at any time the commissioner determines that a qualified insurer fails to meet the standards established pursuant to subsection a. of this section, or if the commissioner determines it necessary for the protection of the public, he may suspend or revoke the insurer's certification as a qualified insurer. If the commissioner determines that a qualified insurer has failed to meet its marketing plan and goals pursuant to this section, the commissioner may suspend or revoke the insurer's certification as a qualified insurer. In making this determination, the commissioner shall consider the past performance of the insurer in providing automobile insurance in urban areas. If an automobile insurer certifies that it meets the standards for becoming a qualified insurer and it does not meet those standards, that insurer shall not be a qualified insurer for purposes of this amendatory and supplementary act and may, at the discretion of the commissioner, be subject to a fine of not more than $25,000.
+d. Only qualified insurers shall be eligible to participate in the automobile insurance urban enterprise zone program.
+
+## § 17:33C-4 — UEZ agents
+
+22. a. A qualified insurer may appoint a UEZ agent or agents. Any appointment of a UEZ agent shall comply with the provisions of section 15 of P.L.1987, c.293 (C.17:22A-15), except when there is a conflict with a provision of this amendatory and supplementary act or any regulation promulgated hereunder, this amendatory and supplementary act is controlling. An agency contract between a qualified insurer and a UEZ agent shall be in writing, set forth specific duties and responsibilities of the parties regarding the obligations imposed pursuant to this section and section 21 of this amendatory and supplementary act, and detail the provisions of any limit on the number of exposures provided for in subsection b. of this section.
+b. A qualified insurer may limit the number of exposures written through a UEZ agent or in the case of a qualified insurer doing business on a direct writing basis, the qualified insurer may limit the number of exposures written in an automobile insurance urban enterprise zone consistent with its marketing plans and goals as provided in subsection a. of section 21 of this amendatory and supplementary act. An eligible person applying for automobile insurance coverage after the limit is reached shall be advised by the UEZ agent that coverage may be available from another agent of the qualified insurer or directly from the qualified insurer if the insurer is a direct writer. Any such limit shall be imposed on an equitable and nondiscriminatory basis consistent with the provisions of subsections a. and b. of section 27 of P.L.1990, c.8 (C.17:33B-15) until the specified limit is reached.
+c. The commissioner shall establish by regulation requirements that shall be satisfied if a qualified insurer limits the number of exposures written through a UEZ agent, and the manner in which a qualified insurer engaged in the business of automobile insurance on a direct writer basis may utilize the provisions of this section.
+
+## § 17:33C-5 — Study on effect of territorial rating caps; report
+
+23. a. The commissioner shall study the effect of territorial rating caps imposed on automobile insurance rates pursuant to section 7 of P.L.1983, c.65 (C.17:29A-36). The study shall include an evaluation of the general market conditions resulting from the imposition of territorial rating caps, including, but not limited to: market availability; affordability of automobile insurance coverage; the actuarial soundness of, and statistical basis for, territorial cap systems; and the creation of competitive market conditions.
+b. In conducting this study, the commissioner shall examine the rating systems in use in other highly urbanized areas of this nation.
+c. The commissioner shall report his findings and recommendations within 12 months of the effective date of this amendatory and supplementary act to the Governor and the Legislature.
