@@ -6,6 +6,7 @@
   fetch.py us-cfr DEST
   fetch.py us-rules DEST
   fetch.py us-xx-constitution DEST
+  fetch.py ca-xx DEST              (a Canadian province)
 
 UK and Canada come from git checkouts instead (see the workflow).
 """
@@ -15,7 +16,7 @@ from build import module_for
 
 
 def main():
-    if len(sys.argv) != 3 or not sys.argv[1].startswith("us-"):
+    if len(sys.argv) != 3 or not sys.argv[1].startswith(("us-", "ca-", "de-")):
         raise SystemExit(__doc__)
     module_for(sys.argv[1]).fetch(sys.argv[2])
 

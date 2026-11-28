@@ -6,6 +6,7 @@
   build.py us-constitution SOURCE OUT
   build.py us-cfr SOURCE OUT
   build.py us-rules SOURCE OUT
+  build.py ca-xx SOURCE OUT                (a Canadian province, see lawcorpus/provinces)
   build.py us-xx-constitution SOURCE OUT   (a state's constitution, see lawcorpus/constitutions)
   build.py us-xx SOURCE OUT          (a US state, see lawcorpus/states)
 
@@ -31,6 +32,9 @@ def module_for(jurisdiction):
         return cfr
     if jurisdiction == "us-rules":
         return usrules
+    province = re.fullmatch(r"ca-([a-z]{2})", jurisdiction)
+    if province:
+        return importlib.import_module(f"lawcorpus.provinces.{province.group(1)}")
     state_constitution = re.fullmatch(r"us-([a-z]{2})-constitution", jurisdiction)
     if state_constitution:
         return importlib.import_module(f"lawcorpus.constitutions.{state_constitution.group(1)}")
