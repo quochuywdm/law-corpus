@@ -23,16 +23,22 @@ def chapter_path(chapter):
     return f"{low:04d}-{low + 99:04d}/{chapter:04d}/{chapter:04d}.html"
 
 
-def fetch(dest):
+def fetch_one(dest, chapter):
+    target = dest / f"{chapter:04d}.html"
+    if target.exists():
+        return
+    page = get(SITE + chapter_path(chapter), delay=1.0)
+    if b'class="Section"' in page:
+        target.write_bytes(page)
+
+
+def fetch(dest, first=1, last=LAST_CHAPTER, workers=3):
+    """Three requests at a time: big chapters take over ten seconds each, and one at a time took more than an hour."""
+    from concurrent.futures import ThreadPoolExecutor
     dest = Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
-    for chapter in range(1, LAST_CHAPTER + 1):
-        target = dest / f"{chapter:04d}.html"
-        if target.exists():
-            continue
-        page = get(SITE + chapter_path(chapter), delay=1.0)
-        if b'class="Section"' in page:
-            target.write_bytes(page)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        list(pool.map(lambda chapter: fetch_one(dest, chapter), range(first, last + 1)))
 
 
 def body_lines(fragment):
