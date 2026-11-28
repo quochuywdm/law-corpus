@@ -11,6 +11,7 @@ Each jurisdiction is published on its own data branch: `data/uk`, `data/ca-feder
 |---|---|---|---|
 | `data/uk` | UK Public General Acts, Acts of the Scottish Parliament, Welsh Acts and Measures, Acts of the Northern Ireland Assembly | [legislation.gov.uk](https://www.legislation.gov.uk), via [legalize-dev/legalize-uk](https://github.com/legalize-dev/legalize-uk) | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 | `data/ca-federal` | Consolidated federal Acts of Canada (English) | [Justice Laws Website](https://laws-lois.justice.gc.ca), via [justicecanada/laws-lois-xml](https://github.com/justicecanada/laws-lois-xml) | [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada) |
+| (built on the AI Judge Mac mini) `de-federal` | German federal laws and ordinances (Gesetze und Verordnungen) | [Gesetze im Internet](https://www.gesetze-im-internet.de), published by the Federal Ministry of Justice with juris (consolidated texts, not official) | Official works without copyright (§ 5 Abs. 1 UrhG) |
 | `data/us-<state>` | A US state's codified statutes | The state legislature's official site (named in each branch's `manifest.json`) | Statute text is not protected by copyright (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)) |
 
 Attribution, as the licences require:
@@ -18,7 +19,7 @@ Attribution, as the licences require:
 - Canada: Contains information licensed under the Open Government Licence – Canada.
 - Maine: the State of Maine claims copyright in its codified statutes and allows republishing with its disclaimer: "All copyrights and other rights to statutory text are reserved by the State of Maine." It is in `data/us-me`'s `manifest.json`.
 
-Only statutes are included, not regulations or statutory instruments. Editorial notes and amendment footnotes are left out so the text is the law itself.
+Only statutes are included, not regulations or statutory instruments, except for Germany (de-federal), where federal ordinances (Verordnungen) are included too, and the US Code of Federal Regulations (us-cfr). Editorial notes and amendment footnotes are left out so the text is the law itself.
 
 States left out, and why, are listed in `lawcorpus/states/registry.py`.
 

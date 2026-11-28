@@ -3,6 +3,7 @@
 
   build.py uk SOURCE OUT
   build.py ca-federal SOURCE OUT
+  build.py de-federal SOURCE OUT
   build.py us-constitution SOURCE OUT
   build.py us-cfr SOURCE OUT
   build.py us-rules SOURCE OUT
@@ -17,7 +18,7 @@ import json
 import re
 import sys
 
-from lawcorpus import ca, cfr, fmt, uk, usconst, usrules
+from lawcorpus import ca, cfr, de, fmt, uk, usconst, usrules
 from lawcorpus.states import registry
 
 
@@ -26,6 +27,8 @@ def module_for(jurisdiction):
         return uk
     if jurisdiction == "ca-federal":
         return ca
+    if jurisdiction == "de-federal":
+        return de
     if jurisdiction == "us-constitution":
         return usconst
     if jurisdiction == "us-cfr":
