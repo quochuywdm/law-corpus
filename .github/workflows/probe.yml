@@ -1,0 +1,28 @@
+name: Probe state sites
+
+# Saves pages of state sites that block non-US connections to the probe-results branch, so builders can be written against real pages.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/probe-urls.txt", "tools/probe.py", ".github/workflows/probe.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/probe.py tools/probe-urls.txt "$RUNNER_TEMP/probe"
+      - name: Publish to probe-results
+        run: |
+          cd "$RUNNER_TEMP/probe"
+          git init -q -b probe-results
+          git config user.name "law-corpus probe"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Probe of $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe-results
