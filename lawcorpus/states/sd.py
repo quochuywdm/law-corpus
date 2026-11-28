@@ -15,7 +15,6 @@ SOURCE = "https://sdlegislature.gov/Statutes (South Dakota Legislature)"
 LOC = re.compile(r"<loc>([^<]+)</loc>")
 CHAPTER_URL = re.compile(r"/Statutes/([0-9]+[A-Z]?-[0-9A-Z.]+)$")
 PARAGRAPH = re.compile(r"<p\b[^>]*>(.*?)</p>", re.DOTALL | re.IGNORECASE)
-GONE = re.compile(r"^(Repealed|Transferred|Superseded|Omitted|Executed|Expired|Obsolete|Reserved)\b", re.IGNORECASE)
 
 
 def natural(value):
@@ -67,7 +66,9 @@ def chapter_sections(page_html, chapter):
             continue
         match = header.match(line)
         if match:
-            current = {"sid": match.group(1), "title": match.group(2).rstrip("."), "lines": [], "closed": False}
+            # A repealed group repeats its numbers before the note ("13-7-28, 13-7-29. Repealed by …").
+            title = re.sub(r"^[0-9A-Z.\-]+(?:,\s*[0-9A-Z.\-]+)*\.\s+", "", match.group(2))
+            current = {"sid": match.group(1), "title": title.rstrip("."), "lines": [], "closed": False}
             items.append(current)
             continue
         if current is None or current["closed"]:
@@ -78,7 +79,8 @@ def chapter_sections(page_html, chapter):
         current["lines"].append(line)
     sections = []
     for item in items:
-        if not item["lines"] and GONE.match(item["title"]):
+        # Some tables of contents print "24-4-7. Catchline." like a real heading; those entries have no text, and neither do repealed numbers.
+        if not item["lines"]:
             continue
         sid = item["sid"]
         sections.append(Section(sid, item["title"], item["lines"], f"S.D. Codified Laws § {sid}", f"https://sdlegislature.gov/Statutes/{sid}"))

@@ -68,6 +68,12 @@ def chapter_sections(raw, name):
     while i < len(lines):
         line = lines[i]
         match = header.match(line)
+        # A wrapped line can start with a cross-reference ("…under section / 12.1-23-05. In all other cases…").
+        # A real heading follows the end of a sentence and comes after the section before it.
+        if match and current is not None:
+            ends_sentence = re.search(r"[.:;]$|^CHAPTER|^\[", lines[i - 1]) is not None
+            if not ends_sentence or natural(match.group(1)) <= natural(current["sid"]):
+                match = None
         if match:
             title = match.group(2)
             # A long catchline goes on over up to two more lines until it ends with a period.
