@@ -15,7 +15,7 @@ from .fmt import Corpus, Group, Section
 
 API = "https://www.ecfr.gov/api/versioner/v1/"
 SOURCE = "https://www.ecfr.gov (Electronic Code of Federal Regulations, Office of the Federal Register)"
-AGENT = "law-corpus/1.0 (+https://github.com/zauberberglab/law-corpus)"
+AGENT = "law-text-fetcher/1.0"
 SKIP = {"CITA", "AUTH", "SOURCE", "EDNOTE", "EFFDNOT", "SECAUTH", "CROSSREF", "APPRO"}
 LINE_TAGS = {"P", "FP", "LI", "HD1", "HD2", "HD3", "HED", "NOTE", "FTNT", "EXAMPLE", "PSPACE", "TCAP", "CAPTION", "BCAP"}
 SPACES = re.compile(r"\s+")

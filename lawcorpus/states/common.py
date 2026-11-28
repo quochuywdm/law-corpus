@@ -5,7 +5,8 @@ import time
 import urllib.request
 from pathlib import Path
 
-AGENT = "law-corpus/1.0 (+https://github.com/zauberberglab/law-corpus)"
+# A plain name with no link, so the sites we read do not learn where this code lives.
+AGENT = "law-text-fetcher/1.0"
 TAG = re.compile(r"<[^>]+>")
 SPACES = re.compile(r"\s+")
 # Amendment history after each section is editorial, so it is left out and Claude quotes only the law.
