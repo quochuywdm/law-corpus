@@ -1,7 +1,7 @@
 # law-corpus
 
 The statute law of several jurisdictions in one plain format, rebuilt from official open sources by GitHub Actions.
-Each jurisdiction is published on its own data branch: `data/uk`, `data/ca-federal`, `data/us-<state>`.
+Each law set is built by GitHub Actions (`.github/workflows/build.yml`, list in `tools/sets.txt`) and published as one file, `<code>.tar.gz`, on the [`data` release](../../releases/tag/data), replaced at every build so the repository does not grow. Build logs go to the `logs` release as `<code>.log.txt`.
 
 **This is not an official or verified legal text.** It is an automated copy of official sources. Always check the official source before relying on it.
 

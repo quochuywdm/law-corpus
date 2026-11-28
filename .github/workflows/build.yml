@@ -1,0 +1,104 @@
+name: Build law sets
+
+# Every law set is fetched and built here and published as <code>.tar.gz on the "data" release; the AI Judge Mac mini only downloads, checks and swaps them in.
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+    - cron: "0 4 2 * *"
+  workflow_dispatch:
+    inputs:
+      codes:
+        description: "Law sets to build, for example: us-tx de-federal (empty builds all)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["lawcorpus/**", "tools/sets.txt"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      codes: ${{ steps.pick.outputs.codes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: pick
+        env:
+          NY_API_KEY: ${{ secrets.NY_API_KEY }}
+        run: python3 tools/pick.py "${{ github.event_name }}" "${{ github.event.before }}" "${{ github.sha }}" "${{ inputs.codes }}" "${{ github.event.schedule }}" >> "$GITHUB_OUTPUT"
+      - name: Make sure the data and logs releases exist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for tag in data logs; do
+            gh release view "$tag" --repo "${{ github.repository }}" > /dev/null 2>&1 || gh release create "$tag" --repo "${{ github.repository }}" --title "$tag" --notes "Built law sets, one file per set, replaced at every build. See README.md."
+          done
+
+  build:
+    needs: pick
+    if: needs.pick.outputs.codes != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        code: ${{ fromJSON(needs.pick.outputs.codes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools for PDF sources
+        run: sudo apt-get install -y -qq poppler-utils > /dev/null
+      # A long fetch (Montana, Louisiana, Vermont…) is spread over several runs; what was fetched waits in the cache between them.
+      - name: Restore an unfinished fetch
+        uses: actions/cache/restore@v4
+        with:
+          path: src
+          key: src-${{ matrix.code }}-${{ github.run_id }}
+          restore-keys: src-${{ matrix.code }}-
+      - name: Fetch
+        id: fetch
+        env:
+          NY_API_KEY: ${{ secrets.NY_API_KEY }}
+        run: |
+          set -o pipefail
+          status=0
+          timeout 290m python3 -u fetch.py "${{ matrix.code }}" src 2>&1 | tee fetch.log || status=$?
+          if [ "$status" = 124 ]; then echo "time budget reached, going on in another run" | tee -a fetch.log; mkdir -p src; echo "time budget" > src/INCOMPLETE; status=0; fi
+          if [ -f src/INCOMPLETE ]; then echo "incomplete=true" >> "$GITHUB_OUTPUT"; fi
+          exit $status
+      - name: Keep the unfinished fetch
+        if: steps.fetch.outputs.incomplete == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: src
+          key: src-${{ matrix.code }}-${{ github.run_id }}
+      - name: Run again to go on fetching
+        if: steps.fetch.outputs.incomplete == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --repo "${{ github.repository }}" -f codes="${{ matrix.code }}"
+      - name: Build and check
+        if: steps.fetch.outputs.incomplete != 'true'
+        run: |
+          set -o pipefail
+          python3 -u build.py "${{ matrix.code }}" src out 2>&1 | tee build.log
+      - name: Publish ${{ matrix.code }}.tar.gz
+        if: steps.fetch.outputs.incomplete != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tar -czf "${{ matrix.code }}.tar.gz" -C out .
+          ls -la "${{ matrix.code }}.tar.gz"
+          gh release upload data "${{ matrix.code }}.tar.gz" --clobber --repo "${{ github.repository }}"
+      - name: Publish the log
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NY_API_KEY: ${{ secrets.NY_API_KEY }}
+        run: tools/publish_log.sh "${{ matrix.code }}" src

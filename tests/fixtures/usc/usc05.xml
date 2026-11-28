@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uscDoc xmlns="http://xml.house.gov/schemas/uslm/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xml.house.gov/schemas/uslm/1.0 USLM-1.0.15.xsd" xml:lang="en" identifier="/us/usc/t5"><meta>
+  <dc:title>Title 5</dc:title>
+  <dc:type>USCTitle</dc:type>
+  <docNumber>5</docNumber>
+  <docPublicationName>Online@119-142</docPublicationName>
+  <property role="is-positive-law">yes</property>
+  <dc:publisher>OLRC</dc:publisher>
+  <dcterms:created>2026-09-09T11:00:03</dcterms:created>
+  <dc:creator>USCConverter 1.7.2</dc:creator>
+</meta>
+<main><title identifier="/us/usc/t5"><num value="5">Title 5—</num><heading>GOVERNMENT ORGANIZATION AND EMPLOYEES</heading>
+<part identifier="/us/usc/t5/ptIII"><num value="III">PART III—</num><heading>EMPLOYEES</heading>
+<subpart identifier="/us/usc/t5/ptIII/sptB"><num value="B">Subpart B—</num><heading>Employment and Retention</heading>
+<chapter identifier="/us/usc/t5/ptIII/sptB/ch35"><num value="35">CHAPTER 35—</num><heading>RETENTION PREFERENCE, VOLUNTARY SEPARATION INCENTIVE PAYMENTS, RESTORATION, AND REEMPLOYMENT</heading>
+<subchapter identifier="/us/usc/t5/ptIII/sptB/ch35/schVII"><num value="VII">SUBCHAPTER VII—</num><heading>RETENTION OF RETIRED SPECIALIZED EMPLOYEES AT THE FEDERAL BUREAU OF INVESTIGATION</heading>
+<section style="-uslm-lc:I80" id="id2788994e-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598"><num value="3598">§ 3598.<ref class="footnoteRef" idref="fn002072">1</ref><note type="footnote" id="fn002072"><num>1</num> Another section 3598 is set out after this section.</note></num><heading> Federal Bureau of Investigation Reserve Service</heading><subsection style="-uslm-lc:I11" class="indent0" id="id2788994f-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/a"><num value="a">(a)</num><heading> <inline class="small-caps">Establishment</inline>.—</heading><content>The Director of the Federal Bureau of Investigation may provide for the establishment and training of a Federal Bureau of Investigation Reserve Service (hereinafter in this section referred to as the “FBI Reserve Service”) for temporary reemployment of employees in the Bureau during periods of emergency, as determined by the Director.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889950-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/b"><num value="b">(b)</num><heading> <inline class="small-caps">Membership</inline>.—</heading><content>Membership in the FBI Reserve Service shall be limited to individuals who previously served as full-time employees of the Bureau.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889951-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/c"><num value="c">(c)</num><heading> <inline class="small-caps">Annuitants</inline>.—</heading><content>If an annuitant receiving an annuity from the Civil Service Retirement and Disability Fund becomes temporarily reemployed pursuant to this section, such annuity shall not be discontinued thereby. An annuitant so reemployed shall not be considered an employee for the purposes of chapter 83 or 84.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889952-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/d"><num value="d">(d)</num><heading> <inline class="small-caps">No Impact on Bureau Personnel Ceiling</inline>.—</heading><content>FBI Reserve Service members reemployed on a temporary basis pursuant to this section shall not count against any personnel ceiling applicable to the Bureau.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889953-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/e"><num value="e">(e)</num><heading> <inline class="small-caps">Expenses</inline>.—</heading><content>The Director may provide members of the FBI Reserve Service transportation and per diem in lieu of subsistence, in accordance with applicable provisions of this title, for the purpose of participating in any training that relates to service as a member of the FBI Reserve Service.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889954-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/f"><num value="f">(f)</num><heading> <inline class="small-caps">Limitation on Membership</inline>.—</heading><content>Membership of the FBI Reserve Service is not to exceed 500 members at any given time.</content>
+</subsection>
+<sourceCredit id="id27889955-ac5f-11f1-a76e-9d053fb5b48a">(Added <ref href="/us/pl/108/447/dB/tI/s114/a">Pub. L. 108–447, div. B, title I, § 114(a)</ref>, <date date="2004-12-08">Dec. 8, 2004</date>, <ref href="/us/stat/118/2869">118 Stat. 2869</ref>.)</sourceCredit>
+</section>
+<section style="-uslm-lc:I80" id="id27889956-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598"><num value="3598">§ 3598.<ref class="footnoteRef" idref="fn002073">1</ref><note type="footnote" id="fn002073"><num>1</num> Another section 3598 is set out preceding this section.</note></num><heading> Federal Bureau of Investigation Reserve Service</heading><subsection style="-uslm-lc:I11" class="indent0" id="id27889957-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/a"><num value="a">(a)</num><heading> <inline class="small-caps">Establishment</inline>.—</heading><content>The Director of the Federal Bureau of Investigation may provide for the establishment and training of a Federal Bureau of Investigation Reserve Service (hereinafter in this section referred to as the “FBI Reserve Service”) for temporary reemployment of employees in the Bureau during periods of emergency, as determined by the Director.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889958-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/b"><num value="b">(b)</num><heading> <inline class="small-caps">Membership</inline>.—</heading><content>Membership in the FBI Reserve Service shall be limited to individuals who previously served as full-time employees of the Bureau.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id27889959-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/c"><num value="c">(c)</num><heading> <inline class="small-caps">Annuitants</inline>.—</heading><content>If an individual receiving an annuity from the Civil Service Retirement and Disability Fund on the basis of such individual’s service becomes temporarily reemployed pursuant to this section, such annuity shall not be discontinued thereby. An individual so reemployed shall not be considered an employee for the purposes of chapter 83 or 84.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id2788995a-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/d"><num value="d">(d)</num><heading> <inline class="small-caps">No Impact on Bureau Personnel Ceiling</inline>.—</heading><content>FBI Reserve Service members reemployed on a temporary basis pursuant to this section shall not count against any personnel ceiling applicable to the Bureau.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id2788995b-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/e"><num value="e">(e)</num><heading> <inline class="small-caps">Expenses</inline>.—</heading><content>The Director may provide members of the FBI Reserve Service transportation and per diem in lieu of subsistence, in accordance with applicable provisions of this title, for the purpose of participating in any training that relates to service as a member of the FBI Reserve Service.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id2788995c-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/f"><num value="f">(f)</num><heading> <inline class="small-caps">Limitation on Membership</inline>.—</heading><content>Membership of the FBI Reserve Service is not to exceed 500 members at any given time.</content>
+</subsection>
+<subsection style="-uslm-lc:I11" class="indent0" id="id2788995d-ac5f-11f1-a76e-9d053fb5b48a" identifier="/us/usc/t5/s3598/g"><num value="g">(g)</num><heading> <inline class="small-caps">Limitation on Duration of Service</inline>.—</heading><content>An individual may not be reemployed under this section for more than 180 days in connection with any particular emergency unless, in the judgment of the Director, the public interest so requires.</content>
+</subsection>
+<sourceCredit id="id2788995e-ac5f-11f1-a76e-9d053fb5b48a">(Added <ref href="/us/pl/108/458/tII/s2004/a">Pub. L. 108–458, title II, § 2004(a)</ref>, <date date="2004-12-17">Dec. 17, 2004</date>, <ref href="/us/stat/118/3703">118 Stat. 3703</ref>.)</sourceCredit>
+</section>
+</subchapter></chapter></subpart></part></title></main></uscDoc>

@@ -92,6 +92,18 @@ def act_items(lines, start, title, base):
     return items
 
 
+def fetch(dest):
+    """A shallow, sparse git checkout of legalize-dev/legalize-uk, holding only the primary legislation folders."""
+    import subprocess
+    from pathlib import Path
+    dest = Path(dest)
+    if (dest / ".git").is_dir():
+        subprocess.run(["git", "-C", str(dest), "pull", "-q", "--depth", "1", "--rebase=false"], check=True)
+        return
+    subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", "https://github.com/legalize-dev/legalize-uk.git", str(dest)], check=True)
+    subprocess.run(["git", "-C", str(dest), "sparse-checkout", "set", "--no-cone", 'uk/ukpga-*', 'uk-sct/asp-*', 'uk-wls/asc-*', 'uk-wls/anaw-*', 'uk-wls/mwa-*', 'uk-nir/nia-*'], check=True)
+
+
 def build(source, out):
     """Converts every primary Act in the checkout at `source` into the shared format in `out`; returns the manifest."""
     corpus = Corpus(out, "uk", "U.K. law", SOURCE)

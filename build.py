@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build one jurisdiction from its source checkout into the shared format, then check it.
 
+  build.py us-federal SOURCE OUT      (the US Code)
   build.py uk SOURCE OUT
   build.py ca-federal SOURCE OUT
   build.py de-federal SOURCE OUT
@@ -18,7 +19,7 @@ import json
 import re
 import sys
 
-from lawcorpus import ca, cfr, de, fmt, uk, usconst, usrules
+from lawcorpus import ca, cfr, de, fmt, uk, usc, usconst, usrules
 from lawcorpus.states import registry
 
 
@@ -27,6 +28,8 @@ def module_for(jurisdiction):
         return uk
     if jurisdiction == "ca-federal":
         return ca
+    if jurisdiction == "us-federal":
+        return usc
     if jurisdiction == "de-federal":
         return de
     if jurisdiction == "us-constitution":
@@ -53,7 +56,8 @@ def main():
     module = module_for(jurisdiction)
     manifest = module.build(source, out)
     print(json.dumps(manifest, indent=2))
-    problems = fmt.check(out, module.SAMPLES, module.MIN_SECTIONS)
+    # The US Code keeps one file per section, so it brings its own check.
+    problems = module.check(out) if hasattr(module, "check") else fmt.check(out, module.SAMPLES, module.MIN_SECTIONS)
     for problem in problems:
         print("CHECK FAILED:", problem, file=sys.stderr)
     sys.exit(1 if problems else 0)

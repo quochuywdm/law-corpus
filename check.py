@@ -24,7 +24,7 @@ def main():
     if named != code:
         raise SystemExit(f"CHECK FAILED: manifest names {named!r}, not {code!r}")
     module = module_for(code)
-    problems = fmt.check(folder, module.SAMPLES, module.MIN_SECTIONS)
+    problems = module.check(folder) if hasattr(module, "check") else fmt.check(folder, module.SAMPLES, module.MIN_SECTIONS)
     for problem in problems:
         print("CHECK FAILED:", problem, file=sys.stderr)
     sys.exit(1 if problems else 0)
