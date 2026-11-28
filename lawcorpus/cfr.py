@@ -17,8 +17,14 @@ API = "https://www.ecfr.gov/api/versioner/v1/"
 SOURCE = "https://www.ecfr.gov (Electronic Code of Federal Regulations, Office of the Federal Register)"
 AGENT = "law-corpus/1.0 (+https://github.com/zauberberglab/law-corpus)"
 SKIP = {"CITA", "AUTH", "SOURCE", "EDNOTE", "EFFDNOT", "SECAUTH", "CROSSREF", "APPRO"}
-LINE_TAGS = {"P", "FP", "HD1", "HD2", "HD3", "HED", "NOTE", "FTNT", "EXAMPLE", "PSPACE", "TCAP", "CAPTION", "BCAP"}
+LINE_TAGS = {"P", "FP", "LI", "HD1", "HD2", "HD3", "HED", "NOTE", "FTNT", "EXAMPLE", "PSPACE", "TCAP", "CAPTION", "BCAP"}
 SPACES = re.compile(r"\s+")
+# Indented paragraph variants ("P-1", "FP-2", "FP1-2", "FP-DASH") are paragraphs too.
+PARAGRAPH_VARIANT = re.compile(r"^F?P[-0-9]")
+
+
+def line_tag(tag):
+    return tag in LINE_TAGS or bool(PARAGRAPH_VARIANT.match(tag))
 
 
 def download(url, tries=3):
@@ -71,7 +77,7 @@ def element_lines(element):
                 cells = [clean("".join(cell.itertext())) for cell in child]
                 if any(cells):
                     lines.append(" | ".join(cells))
-            elif tag in LINE_TAGS and not any(sub.tag in LINE_TAGS or sub.tag in ("TABLE", "EXTRACT") for sub in child):
+            elif line_tag(tag) and not any(line_tag(sub.tag) or sub.tag in ("TABLE", "EXTRACT") for sub in child):
                 line = clean("".join(part for part in itertext_skipping(child)))
                 if line:
                     lines.append(line)
@@ -158,4 +164,4 @@ def build(source, out):
 SAMPLES = [
     ("29 C.F.R. § 1604.10", "pregnancy, childbirth or related medical conditions"),
 ]
-MIN_SECTIONS = 1000
+MIN_SECTIONS = 180000
