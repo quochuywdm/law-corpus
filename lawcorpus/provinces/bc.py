@@ -2,6 +2,8 @@
 
 The statreg index lists every Act, current or not, one folder per Act; each Act's whole text is one XML file, or one "_multi" file for Acts split into parts.
 www.bclaws.gov.bc.ca's robots.txt admits only Googlebot and Bingbot, so the same API is read from free.bcpublications.ca, a Province of B.C. host of the same library that has no robots.txt.
+
+Not used: on 29/11/2026 Quoc Huy chose to leave British Columbia out, because www.bclaws.gov.bc.ca's robots.txt admits only Googlebot and Bingbot; keep this for the day BC Laws allows a download from its main site.
 """
 import json
 import re
