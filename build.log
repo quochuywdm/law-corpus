@@ -1,0 +1,12 @@
+{
+  "jurisdiction": "us-in",
+  "title": "Indiana law",
+  "built": "2026-11-28T13:37:14Z",
+  "source": "https://iga.in.gov/laws/ic/downloads (Indiana General Assembly, Indiana Code bulk HTML)",
+  "documents": 0,
+  "sections": 0,
+  "files": 0,
+  "attribution": "Indiana Code, from the Indiana General Assembly (iga.in.gov)."
+}
+CHECK FAILED: only 0 sections, expected at least 40000
+CHECK FAILED: missing Ind. Code § 35-42-1-1
