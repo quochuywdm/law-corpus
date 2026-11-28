@@ -61,7 +61,8 @@ def fetch(dest, workers=2):
 def chapter_sections(raw, name):
     lines = [line.strip() for line in raw.replace("\f", "\n").splitlines()]
     lines = [line for line in lines if line and not FOOTER.match(line)]
-    heading = lines[1] if len(lines) > 1 and lines[0].upper().startswith("CHAPTER") else ""
+    # The first chapter of a title starts with "TITLE n" and its name before the "CHAPTER n" line.
+    heading = next((lines[i + 1] for i in range(min(len(lines) - 1, 6)) if lines[i].upper().startswith("CHAPTER ")), "")
     header = re.compile(r"^(" + SID + r")\.\s+(.*)$")
     items, current, i = [], None, 0
     while i < len(lines):

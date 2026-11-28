@@ -70,13 +70,18 @@ def page_sections(page, title_number, path):
         if not head:
             continue
         line = text(head.group(1)).lstrip("§ ").strip()
-        match = re.match(r"^([0-9A-Za-z.\-]+)\.\s*(.*)$", line)
+        # A few heads cover two numbers ("126, 127. …"); the section is filed under the first.
+        match = re.match(r"^([0-9A-Za-z.\-]+)((?:,\s*[0-9A-Za-z.\-]+)*)\.\s*(.*)$", line)
         if not match:
             continue
-        sid, title = match.group(1), match.group(2).rstrip(".")
+        sid, title = match.group(1), match.group(3).rstrip(".")
+        if match.group(2):
+            title = f"(§§ {sid}{match.group(2)}) {title}"
         lines = [text(p) for p in PARAGRAPH.findall(chunk[head.end():])]
         lines = [line for line in lines if line]
-        if not lines and GONE.match(title):
+        # A repealed or moved number keeps only its heading and a "Repealed by …" note, which is not law.
+        gone = GONE.match(match.group(3)) or re.search(r"\[(Repealed|Transferred|Reserved|Expired|Renumbered)", title)
+        if gone and all(GONE.match(line) for line in lines):
             continue
         url = f"{SITE}{path}#{sid}"
         items.append(Section(sid, title, lines, f"Del. Code tit. {title_number}, § {sid}", url))
