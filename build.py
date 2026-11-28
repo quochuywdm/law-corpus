@@ -5,11 +5,14 @@
   build.py ca-federal SOURCE OUT
   build.py us-constitution SOURCE OUT
   build.py us-cfr SOURCE OUT
+  build.py us-xx-constitution SOURCE OUT   (a state's constitution, see lawcorpus/constitutions)
   build.py us-xx SOURCE OUT          (a US state, see lawcorpus/states)
 
 Exits non-zero when the checks fail, so a broken source never replaces a published corpus.
 """
+import importlib
 import json
+import re
 import sys
 
 from lawcorpus import ca, cfr, fmt, uk, usconst
@@ -25,6 +28,9 @@ def module_for(jurisdiction):
         return usconst
     if jurisdiction == "us-cfr":
         return cfr
+    state_constitution = re.fullmatch(r"us-([a-z]{2})-constitution", jurisdiction)
+    if state_constitution:
+        return importlib.import_module(f"lawcorpus.constitutions.{state_constitution.group(1)}")
     if jurisdiction.startswith("us-"):
         return registry.module(jurisdiction[3:])
     raise SystemExit(f"unknown jurisdiction {jurisdiction}")
