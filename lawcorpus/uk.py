@@ -1,7 +1,8 @@
 """UK legislation from a checkout of legalize-dev/legalize-uk (CLML from legislation.gov.uk, Open Government Licence v3.0).
 
 Only primary legislation: UK Public General Acts (ukpga), Acts of the Scottish Parliament (asp), Welsh Acts and Measures (asc, anaw, mwa) and Acts of the Northern Ireland Assembly (nia).
-In the source, `###### N` starts a section (or a paragraph inside a Schedule); `##`, `###` and `####` are Parts, Chapters and cross-headings.
+In the source a heading whose text is a section number (`1`, `12A`, `A1`) starts a section, or a paragraph inside a Schedule; its level varies with how deep the Act nests, so the number decides, not the level.
+Other headings are Parts and Schedules (`##`) and Chapters or cross-headings (deeper).
 Amendment footnotes are editorial, so they are left out and Claude quotes only the law.
 """
 import re
@@ -15,6 +16,7 @@ FRONT_LINE = re.compile(r'^([A-Za-z_]+):\s*"?(.*?)"?\s*$')
 FOOTNOTE_REF = re.compile(r"\[\^[^\]]+\]")
 LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
 SCHEDULE = re.compile(r"^SCHEDULE\s*([0-9A-Z]*)\b", re.IGNORECASE)
+SECTION_NUMBER = re.compile(r"^[A-Z]{0,2}\d+[A-Z]*$")
 SOURCE = "https://www.legislation.gov.uk (via github.com/legalize-dev/legalize-uk), Open Government Licence v3.0"
 ATTRIBUTION = "Contains public sector information licensed under the Open Government Licence v3.0."
 
@@ -56,7 +58,7 @@ def act_items(lines, start, title, base):
         if raw.startswith("[^"):
             continue
         line = clean(raw)
-        if line.startswith("###### "):
+        if line.startswith("##") and SECTION_NUMBER.match(heading_text(line)):
             close()
             number = heading_text(line)
             if schedule is None:
@@ -78,9 +80,8 @@ def act_items(lines, start, title, base):
                 if match:
                     schedule = match.group(1)
                 crossheading = ""
-            elif level == 3:
-                crossheading = ""
-            elif level >= 4:
+            else:
+                # The deepest heading above a section is the nearest thing it has to a title.
                 crossheading = text
             if text:
                 items.append(Group(text))
