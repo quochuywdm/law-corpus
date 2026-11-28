@@ -25,3 +25,8 @@ il
 ct
 wv
 hi
+# These four answer from abroad too, but their sites serve one section per page or a slow API, so the long fetch runs here.
+md
+mt
+al
+in
