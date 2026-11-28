@@ -86,4 +86,5 @@ jobs:
         if: always()
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NY_API_KEY: ${{ secrets.NY_API_KEY }}
         run: tools/publish_log.sh "us-${{ matrix.state }}" src

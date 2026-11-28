@@ -33,6 +33,14 @@ ABBREVIATIONS = {
 }
 
 
+def hide(error, key):
+    """An error's text with the key taken out, in case a library ever puts the URL in it."""
+    message = str(error)
+    for form in {key, urllib.parse.quote(key)}:
+        message = message.replace(form, "***")
+    return message
+
+
 def fetch(dest):
     key = os.environ.get("NY_API_KEY", "").strip()
     if not key:
@@ -45,7 +53,7 @@ def fetch(dest):
         try:
             data = json.loads(get(f"{API}?limit=1000&key={urllib.parse.quote(key)}", delay=1.0))
         except Exception as error:
-            raise SystemExit(f"Open Legislation law list failed: {error}")
+            raise SystemExit(f"Open Legislation law list failed: {hide(error, key)}")
         if not data.get("success"):
             raise SystemExit(f"Open Legislation refused the law list: {data.get('message')}")
         listing.write_text(json.dumps(data["result"]), encoding="utf-8")
@@ -59,7 +67,7 @@ def fetch(dest):
         try:
             data = json.loads(get(f"{API}/{urllib.parse.quote(law_id)}?full=true&key={urllib.parse.quote(key)}", delay=1.0))
         except Exception as error:
-            print(f"{law_id}: {error}")
+            print(f"{law_id}: {hide(error, key)}")
             continue
         if not data.get("success"):
             print(f"{law_id}: {data.get('message')}")
