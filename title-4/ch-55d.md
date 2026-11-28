@@ -1,0 +1,115 @@
+---
+title: "Connecticut General Statutes Title 4, Chapter 55d. Public-private Partnerships"
+title_number: "4"
+chapter: "55d"
+source: "https://www.cga.ct.gov/current/pub/chap_055d.htm"
+part: 1
+parts: 1
+---
+
+# Connecticut General Statutes Title 4, Chapter 55d. Public-private Partnerships
+
+## § 4-255 — Public-private partnerships. Definitions
+
+(a) As used in this section and sections 4-256 to 4-264, inclusive, unless the context indicates a different meaning:
+(1) “Department” means the Department of Transportation;
+(2) “Private entity” means any individual, corporation, general partnership, limited partnership, limited liability partnership, joint venture, nonprofit organization or other business entity;
+(3) “Public-private partnership” means the relationship established between the department and a private entity by contracting for the performance of any combination of specified functions or responsibilities to design, develop, finance, construct, operate or maintain one or more state facilities;
+(4) “Partnership agreement” means an agreement executed between the department and a private entity to establish a public-private partnership;
+(5) “Project” means a project that the department has submitted to the Governor for approval as a public-private partnership;
+(6) “Contractor” means a private entity that has entered into a public-private partnership agreement with the department;
+(7) “Facility” means any transportation project used as public infrastructure;
+(8) “Proposer” means a private entity submitting a competitive bid in response to solicitation or a proposal in response to a request for proposals for an approved project for consideration; and
+(9) “Consultant” has the same meaning as provided in section 13b-20b.
+(b) Notwithstanding the provisions of section 4b-51, once the project is approved by the Governor in accordance with section 4-256, the department may establish one or more public-private partnerships and execute a partnership agreement for a project in accordance with this section and sections 4-256 to 4-264, inclusive. A partnership agreement may not be established for the operation or maintenance of a facility unless such agreement also provides for the financing and development of such facility.
+(c) The design, development, operation or maintenance of new or existing project types involving transportation systems, including transit-oriented development and related infrastructure, are eligible for consideration as a public-private partnership if approved as a project in accordance with section 4-256.
+
+## § 4-256 — Approval of projects. Department analysis. Submittal to committees
+
+(a) On and after June 28, 2021, and prior to January 1, 2027, the Governor may approve not more than five projects to be implemented as public-private partnerships. The Governor shall not approve any such project unless the Governor finds that the project will result in job creation and economic growth. After consultation with the Commissioners of Economic and Community Development and Administrative Services, the State Treasurer and the Secretary of the Office of Policy and Management, the department may submit one or more projects to the Governor for approval.
+(b) In determining whether a project is suitable for a public-private partnership agreement, the department shall conduct an analysis of the feasibility, desirability and the convenience to the public of the project and whether the project furthers the public policy goals of section 4-255, this section and sections 4-257 to 4-264, inclusive, taking into consideration the following, when applicable:
+(1) The essential characteristics of the proposed facility;
+(2) The anticipated demand for use of the facility and its economic and social impact on the community and the state;
+(3) The technical function and feasibility of the project and its conformity with the state plan of conservation and development adopted under chapter 297;
+(4) The benefit to the state and its citizens;
+(5) An analysis of the value provided for the cost of the project, that at a minimum includes a cost-benefit analysis, an assessment of opportunity costs and any nonfinancial benefits of the project;
+(6) Any operational or technological risk associated with the proposed project;
+(7) The cost of the investment to be made and the economic and financial feasibility of the project;
+(8) An analysis of public versus private financing on a present value basis, and the eligibility of the project for other public funds from local or federal government sources;
+(9) The impact to the state's finances of undertaking the project by the department; and
+(10) The advantages and disadvantages of using a public-private partnership rather than having the department perform the function.
+(c) The department shall not submit a project to the Governor for approval for a public-private partnership solely based upon the amount of potential revenue generated by such project.
+(d) If the department submits a project in accordance with subsection (a) of this section, the department shall at the same time transmit, in accordance with the provisions of section 11-4a, a copy of its submission to the joint standing committees of the General Assembly having cognizance of matters relating to finance, revenue and bonding, appropriations and the budgets of state agencies and transportation. Said committees shall hold public hearings on any such submission.
+(e) The Governor shall notify the department when a project has been approved for a public-private partnership.
+(f) On or before January 15, 2022, and annually thereafter, the department shall report, in accordance with the provisions of section 11-4a, to the General Assembly concerning the status of the public-private partnerships established under this section.
+
+## § 4-257 — Prequalification and requirements for private entities
+
+(a) Notwithstanding the provisions of section 4b-91 and chapter 242, the department shall, when it determines appropriate, provide for a process of prequalification for private entities seeking to enter into a public-private partnership. Any such process shall include public notice of the prequalification process and the requirements and the criteria the department will use in determining whether the private entity qualifies for prequalification. If the department has determined that such a prequalification process is appropriate for the project, the department shall allow only prequalified private entities to be a proposer. The department may charge a reasonable application fee for prequalification.
+(b) In addition to any requirements set forth in the request for proposals, request for qualifications or bid solicitation for a project, in order to be prequalified, a private entity shall:
+(1) Have available such lawful sources of funding, capital, securities or other financial resources that, in the judgment of the department in consultation with the Department of Economic and Community Development, are necessary to carry out the project if such private entity is selected as the contractor;
+(2) Possess either through its staff, subcontractors, a consortium or joint venture agreement the managerial, organizational, technical capacity and experience in the type of project for which the proposer is submitting a bid proposal;
+(3) Be qualified to lawfully conduct business in this state; and
+(4) Certify that no director, officer, partner, owner or other individual with direct and significant control over the policy of the private entity has been convicted of corruption or fraud in any jurisdiction of the United States.
+
+## § 4-258 — Competitive procurement process; requirements. Stipend for unsuccessful proposer. Department authority to retain consultants
+
+(a) The department shall conduct a competitive procurement process for the selection of a contractor prior to entering into a public-private partnership. The department shall use, where appropriate, in accordance with the nature and scope of the project, (1) competitive bidding, as defined in section 4e-1, or (2) competitive negotiation, as defined in section 4a-50.
+(b) Prior to beginning a competitive procurement process in accordance with subsection (a) of this section, the department may issue a request for information to obtain information regarding potential projects.
+(c) In conducting the competitive procurement process, the department shall meet the following requirements in addition to the requirements set forth in subsection (a) of this section:
+(1) Contain, within the bid specifications, a detailed description of the scope of the proposed project;
+(2) Contain the material terms and conditions of the terms applicable to the procurement and any contract that results;
+(3) Provide public notice of the invitation to bid, request for proposal or request for information not less than thirty days prior to the due date, unless the Commissioner of Transportation makes a written determination that a lesser time period is appropriate and will preserve the competitive nature of the procurement; and
+(4) Publish the evaluation and selection criteria and include a determination of which proposals best serve the public purpose of sections 4-255 to 4-264, inclusive.
+(d) The department may pay a stipend to an unsuccessful proposer, in an amount and on the terms and conditions determined by the department as reasonable, if (1) the department cancels the procurement process less than thirty days prior to the date the bid or proposal is due, or (2) the unsuccessful proposer submits a proposal that is responsive and meets all the requirements established by the department for the project. The department may require the proposer to grant the department the right to use any work product contained in any unsuccessful proposal, or in the event of a cancelled procurement as set forth in this section, any work product developed prior to cancellation, including designs, processes, technologies and information. All conditions for a stipend shall be clearly set forth in the request for information, bid solicitation, request for proposal or request for qualifications.
+(e) The department may retain financial, legal and other consultants and experts to assist in the procurement, evaluation and negotiation of public-private partnerships and for the development of eligible facilities in accordance with sections 4-255 to 4-264, inclusive. Such services may be procured through a contract with a private entity or with another state agency.
+
+## § 4-259 — Terms and conditions of partnership agreement. Prohibitions. Liability of contractor
+
+(a) Any partnership agreement executed in accordance with the provisions of sections 4-255 to 4-264, inclusive, shall include, but not be limited to, the following terms and conditions:
+(1) The term of the agreement, which shall be for a period not to exceed fifty years from the date of the full execution of the partnership agreement;
+(2) A complete description of the facility to be developed and the functions to be performed;
+(3) The terms of the financing, development, design, improvement, maintenance, operation and administration of the facility;
+(4) The rights the state, the contractor, or both, have, if any, in revenue from the financing, development, design, improvement, maintenance, operation or administration of the facility;
+(5) The minimum quality standards applicable to the project for development, design, improvement, maintenance, operation or administration of the facility, including performance criteria, incentives and disincentives;
+(6) The compensation of the contractor, including the extent to which and the terms upon which a contractor may charge fees to individuals and entities for the use of the facility, but in no event shall such fee extend to the imposition of tolls on the highways of this state unless such tolls are specifically approved by the General Assembly;
+(7) The furnishing of an annual independent audit report to the department covering all aspects of the partnership agreement;
+(8) Performance and payment bonds or other security deemed suitable by the department;
+(9) One or more policies of public liability insurance in such amounts determined by the department to ensure coverage of tort liability for the public and employees of the contractor and to provide for the continued operation of the project;
+(10) A reverter of the project to the state upon the conclusion or termination of the partnership agreement;
+(11) The rights and remedies available to the department for a material breach of the partnership agreement by the contractor or private entity or if there is a material default;
+(12) Identification of funding sources to be used to fully fund the capital, operation, maintenance or other expenses under the agreement; and
+(13) Any other provision determined to be appropriate by the department.
+(b) No partnership agreement shall contain any noncompete provisions limiting the ability of the state to perform its functions.
+(c) No user fees may be imposed by the contractor except as set forth in a partnership agreement.
+(d) The partnership agreement shall not be construed as waiving the sovereign immunity of the state or as a grant of sovereign immunity to the contractor or any private entity.
+(e) No contractor shall be liable for the debts or obligations of the state or the department, unless the partnership agreement provides that such contractor is liable under such agreement.
+
+## § 4-260 — Funding of public-private partnerships
+
+The department or the state may apply for and accept funds from local or federal government and other sources of financial aid to further the purposes of sections 4-255 to 4-264, inclusive, and to fund public-private partnerships entered into in accordance with said sections.
+
+## § 4-261 — Prevailing wage requirements or project labor agreement. Compliance with state and local requirements. Agreements re operations or maintenance of state facilities
+
+(a) Each project shall either be subject to the prevailing wage requirements pursuant to section 31-53 or the rate established by the use of a project labor agreement. The department shall provide notice of which requirement applies prior to soliciting bids or proposals for such project.
+(b) Each project shall comply with: (1) The state's environmental policy requirements as set forth in sections 22a-1 and 22a-1a, (2) the requirements of the set-aside program for small contractors as set forth in section 4a-60g, and (3) any applicable permitting or inspection requirements for projects of a similar type, scope and size as set forth in the general statutes or the local ordinances of the municipality where the project is to be located.
+(c) The department shall comply with the provisions of section 4e-16, provided, notwithstanding the provisions of subsection (a) of section 4e-16, if the department enters into a partnership agreement concerning the operations or maintenance of a state facility that meets the definition of a privatization contract, as defined in section 4e-1, the department shall be subject to the requirements of section 4e-16 regardless of whether such services are currently privatized.
+
+## § 4-262 — Remedies re material default by contractor. Department authority
+
+(a) In addition to any other remedy available to the state, in the event of a material default by the contractor, the state may elect to assume the responsibilities and duties of the contractor of the project, and in such case, the state shall succeed to all of the rights, title and interest in such project, subject to any liens on revenue previously granted by the contractor to any person providing financing thereof.
+(b) The department may exercise the power of condemnation to acquire the project in the event of a material default by the contractor. Any person who has provided financing for the project, and the contractor, to the extent of its capital investment, may participate in the condemnation proceedings with the standing of a property owner.
+(c) The department may terminate, with cause, the partnership agreement and exercise any other rights and remedies that may be available to it at law or in equity.
+(d) The state may make or cause to be made any appropriate claims under the maintenance, performance or payment bonds, or lines of credit, as set forth in the partnership agreement.
+(e) In the event the state elects to assume the responsibility and duties of a project pursuant to subsection (a) of this section, the department may develop or operate the project, impose user fees, impose and collect lease payments for the use thereof and comply with any service contracts as if it were the contractor. Any revenue that is subject to a lien shall be collected for the benefit of and paid to secured parties, as their interests may appear, to the extent necessary to satisfy the contractor's obligations to secured parties, including the maintenance of reserves. Such liens shall be correspondingly reduced and, when paid off, released. Before any payments to, or for the benefit of, secured parties, the department may use revenue to pay current operation and maintenance costs of the qualifying project, including compensation to the department for its services in operating and maintaining the project. The right to receive such payment, if any, shall be considered just compensation for the project. The full faith and credit of the department shall not be pledged to secure any financing of the contractor by the election to take over such project. The assumption of the operation of the project shall not obligate the department to pay any obligation of the contractor from sources other than revenue.
+
+## § 4-263 — Exemption from municipal property tax
+
+Any state property developed, operated or held by a private entity pursuant to a partnership agreement shall be exempt from municipal property tax.
+
+## § 4-264 — Commissioner's duties re development and inspection services. Use of department employees and consultants. Reports
+
+(a) As used in this section, “development and inspection services” has the same meaning as described in subsection (a) of section 13a-95c.
+(b) For any public-private partnership, the Commissioner of Transportation shall make best efforts to perform development and inspection services using, where such employees are available, department employees and reducing, and where possible eliminating, the dependency on consultants. Any contract the department enters into with a consultant to perform development and inspection services with regards to a public-private partnership shall contain a provision that provides for training department employees in the process for bidding and managing public-private partnerships. Employees may be appointed to durational positions to reduce the need for development and inspection services to be performed by consultants. Such employees may be appointed as engineers to durational positions without examination provided such employees have met the education, knowledge and training requirements required by the job classification by the Department of Administrative Services.
+(c) Not later than February first of each year following the establishment of a public-private partnership, and annually thereafter, the department, in consultation with representatives selected by the exclusive bargaining agents of the department's employees, shall submit a report, in accordance with the provisions of section 11-4a, to the joint standing committee of the General Assembly having cognizance of matters relating to transportation that analyzes the progress of any public-private partnerships and the performance of development and inspection services by any consultant. If the report finds that a consultant is unable to complete such services within the timeframe or amount budgeted as stated in the agreement with the consultant, the department may terminate the agreement and exercise any other rights and remedies that may be available to it at law or in equity.
+(d) Not later than six months after the completion of any public-private partnership, the department, in consultation with representatives selected by the exclusive bargaining agents of the department's employees, shall submit a report, in accordance with the provisions of section 11-4a, to the joint standing committee of the General Assembly having cognizance of matters relating to transportation that evaluates the effectiveness of the public-private partnership and makes recommendations regarding the continued use of public-private partnerships.
