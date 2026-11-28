@@ -24,5 +24,4 @@ il
 ct
 wv
 hi
-# Indiana's site serves its code only to US addresses (a CloudFront geo-block).
-in
+# Indiana is not here: iga.in.gov sends its code zip neither to Vietnam nor to GitHub's machines (a 691-byte CloudFront page), and its API needs a key requested by email.
