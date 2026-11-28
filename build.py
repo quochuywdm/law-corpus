@@ -5,6 +5,7 @@
   build.py uk SOURCE OUT
   build.py ca-federal SOURCE OUT
   build.py de-federal SOURCE OUT
+  build.py vn-phapdien SOURCE OUT     (Vietnam's Bộ pháp điển, from the zip in sources/vn-phapdien)
   build.py us-constitution SOURCE OUT
   build.py us-cfr SOURCE OUT
   build.py us-rules SOURCE OUT
@@ -19,7 +20,7 @@ import json
 import re
 import sys
 
-from lawcorpus import ca, cfr, de, fmt, uk, usc, usconst, usrules
+from lawcorpus import ca, cfr, de, fmt, uk, usc, usconst, usrules, vn_phapdien
 from lawcorpus.states import registry
 
 
@@ -32,6 +33,8 @@ def module_for(jurisdiction):
         return usc
     if jurisdiction == "de-federal":
         return de
+    if jurisdiction == "vn-phapdien":
+        return vn_phapdien
     if jurisdiction == "us-constitution":
         return usconst
     if jurisdiction == "us-cfr":
