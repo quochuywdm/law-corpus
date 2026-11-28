@@ -1,0 +1,10 @@
+# Idaho Statutes Title 18, Chapter 66. Sex Crimes
+
+section | heading | file
+
+18-6601 | INCEST | title18/ch-66.md
+18-6602 | SEXUAL ABUSE OF AN ANIMAL | title18/ch-66.md
+18-6603 | SEXUAL ABUSE OF HUMAN REMAINS | title18/ch-66.md
+18-6604 | FORCIBLE PENETRATION BY USE OF FOREIGN OBJECT | title18/ch-66.md
+18-6605 | VIDEO VOYEURISM | title18/ch-66.md
+18-6606 | DISCLOSING EXPLICIT SYNTHETIC MEDIA | title18/ch-66.md

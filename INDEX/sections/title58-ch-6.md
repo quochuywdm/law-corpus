@@ -1,0 +1,8 @@
+# Idaho Statutes Title 58, Chapter 6. Rights of Way Over State Lands
+
+section | heading | file
+
+58-601 | RIGHTS OF WAY FOR DITCHES AND RESERVOIRS | title58/ch-6.md
+58-602 | RESERVOIR LANDS MAY BE WITHHELD FROM SALE | title58/ch-6.md
+58-603 | RIGHTS OF WAY FOR PUBLIC UTILITY LINES, HIGHWAY, AND OTHER PURPOSES | title58/ch-6.md
+58-604 | RIGHTS OF WAY -- GRANT TO UNITED STATES | title58/ch-6.md

@@ -1,0 +1,13 @@
+# Idaho Statutes Title 18, Chapter 49. Lotteries
+
+section | heading | file
+
+18-4901 | LOTTERY DEFINED | title18/ch-49.md
+18-4902 | ENGAGING IN LOTTERY | title18/ch-49.md
+18-4903 | TRAFFIC IN LOTTERY TICKETS | title18/ch-49.md
+18-4904 | ASSISTING IN LOTTERY | title18/ch-49.md
+18-4905 | MAINTAINING LOTTERY OFFICE | title18/ch-49.md
+18-4906 | LOTTERY INSURANCE | title18/ch-49.md
+18-4907 | SEARCH, SEIZURE, AND CONFISCATION | title18/ch-49.md
+18-4908 | PERMITTING PREMISES TO BE USED FOR LOTTERY | title18/ch-49.md
+18-4909 | EXCEPTIONS | title18/ch-49.md

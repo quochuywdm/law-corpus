@@ -1,0 +1,13 @@
+# Idaho Statutes Title 39, Chapter 92. Idaho Direct Primary Care Act
+
+section | heading | file
+
+39-9201 | SHORT TITLE | title39/ch-92.md
+39-9202 | PUBLIC POLICY | title39/ch-92.md
+39-9203 | DEFINITIONS | title39/ch-92.md
+39-9204 | DIRECT PRIMARY CARE AGREEMENT PROVISIONS | title39/ch-92.md
+39-9205 | INSURANCE BILLING PROHIBITED | title39/ch-92.md
+39-9206 | AGREEMENTS NOT CLASSIFIED AS INSURANCE | title39/ch-92.md
+39-9207 | DISCLAIMER | title39/ch-92.md
+39-9208 | RESTRICTIONS ON TRANSFER | title39/ch-92.md
+39-9209 | EFFECT OF THIS CHAPTER | title39/ch-92.md

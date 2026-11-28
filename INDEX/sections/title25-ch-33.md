@@ -1,0 +1,14 @@
+# Idaho Statutes Title 25, Chapter 33. Idaho Livestock Dealer Licensing
+
+section | heading | file
+
+25-3301 | DEFINITIONS | title25/ch-33.md
+25-3302 | STATE BRAND BOARD -- ADDITIONAL DUTIES | title25/ch-33.md
+25-3302A | AUTHORIZATION FOR RECORDS REVIEW | title25/ch-33.md
+25-3303 | LICENSE REQUIRED | title25/ch-33.md
+25-3304 | LICENSE REVOCATION OR SUSPENSION | title25/ch-33.md
+25-3306 | PROHIBITED ACTS | title25/ch-33.md
+25-3308 | INJUNCTION | title25/ch-33.md
+25-3309 | PENALTY | title25/ch-33.md
+25-3310 | BOND REQUIRED OF A LICENSE HOLDER | title25/ch-33.md
+25-3311 | LIVESTOCK DEALER -- TRANSACTIONS OF AGENT OR REPRESENTATIVE | title25/ch-33.md

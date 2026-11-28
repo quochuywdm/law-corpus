@@ -1,0 +1,9 @@
+# Idaho Statutes Title 32, Chapter 8. Divorces for Insanity
+
+section | heading | file
+
+32-801 | INSANITY A GROUND FOR DIVORCE | title32/ch-8.md
+32-802 | APPOINTMENT OF GUARDIAN -- SERVICE OF PROCESS | title32/ch-8.md
+32-803 | PROSECUTING ATTORNEY TO DEFEND ACTION | title32/ch-8.md
+32-804 | MAINTENANCE -- DISTRIBUTION OF PROPERTY -- CUSTODY OF CHILDREN | title32/ch-8.md
+32-805 | COSTS AND EXPENSES TO BE PAID BY PLAINTIFF | title32/ch-8.md

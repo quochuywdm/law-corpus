@@ -1,0 +1,15 @@
+# Idaho Statutes Title 28, Chapter 36. Idaho Lease-purchase Agreement Act
+
+section | heading | file
+
+28-36-101 | SHORT TITLE AND PURPOSE | title28/ch-36.md
+28-36-102 | DEFINITIONS | title28/ch-36.md
+28-36-103 | INAPPLICABILITY OF OTHER LAWS -- EXEMPTED TRANSACTIONS | title28/ch-36.md
+28-36-104 | GENERAL REQUIREMENTS OF DISCLOSURE | title28/ch-36.md
+28-36-105 | DISCLOSURES | title28/ch-36.md
+28-36-106 | PROHIBITED PRACTICES | title28/ch-36.md
+28-36-107 | REINSTATEMENT | title28/ch-36.md
+28-36-108 | RECEIPTS AND ACCOUNTS | title28/ch-36.md
+28-36-109 | RENEGOTIATIONS | title28/ch-36.md
+28-36-110 | ADVERTISING | title28/ch-36.md
+28-36-111 | ENFORCEMENT | title28/ch-36.md

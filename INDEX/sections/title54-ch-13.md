@@ -1,0 +1,12 @@
+# Idaho Statutes Title 54, Chapter 13. Medical Ethics Defense Act
+
+section | heading | file
+
+54-1301 | SHORT TITLE | title54/ch-13.md
+54-1302 | LEGISLATIVE FINDINGS AND PURPOSE | title54/ch-13.md
+54-1303 | DEFINITIONS | title54/ch-13.md
+54-1304 | RIGHT OF CONSCIENCE OF HEALTH CARE PROVIDERS | title54/ch-13.md
+54-1305 | WHISTLEBLOWER PROTECTION | title54/ch-13.md
+54-1306 | FREE SPEECH PROTECTION FOR HEALTH CARE PROVIDERS | title54/ch-13.md
+54-1307 | CIVIL REMEDIES | title54/ch-13.md
+54-1308 | SEVERABILITY | title54/ch-13.md

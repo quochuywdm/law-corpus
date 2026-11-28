@@ -1,0 +1,8 @@
+# Idaho Statutes Title 39, Chapter 85. Lake Pend Oreille, Pend Oreille River, Priest Lake and Priest River
+
+section | heading | file
+
+39-8501 | CREATION OF LAKE PEND OREILLE, PEND OREILLE RIVER, PRIEST LAKE AND PRIEST RIVER COMMISSION | title39/ch-85.md
+39-8502 | MEMBERSHIP | title39/ch-85.md
+39-8503 | DUTIES OF THE COMMISSION | title39/ch-85.md
+39-8504 | LAKE PEND OREILLE, PEND OREILLE RIVER, PRIEST LAKE AND PRIEST RIVER COMMISSION FUND ESTABLISHED | title39/ch-85.md

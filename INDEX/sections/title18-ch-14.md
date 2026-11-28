@@ -1,0 +1,9 @@
+# Idaho Statutes Title 18, Chapter 14. Burglary
+
+section | heading | file
+
+18-1401 | BURGLARY DEFINED | title18/ch-14.md
+18-1401A | COMMERCIAL BURGLARY DEFINED | title18/ch-14.md
+18-1403 | PUNISHMENT FOR BURGLARY | title18/ch-14.md
+18-1405 | BURGLARY WITH EXPLOSIVES | title18/ch-14.md
+18-1406 | POSSESSION OF BURGLARIOUS INSTRUMENTS | title18/ch-14.md

@@ -1,0 +1,13 @@
+# Idaho Statutes Title 6, Chapter 38. Liability for Publishers and Distributors of Material Harmful to Minors
+
+section | heading | file
+
+6-3801 | LEGISLATIVE FINDINGS AND INTENT | title6/ch-38.md
+6-3802 | DEFINITIONS | title6/ch-38.md
+6-3803 | INTENTIONAL PUBLICATION OR DISTRIBUTION OF MATERIAL HARMFUL TO MINORS ON THE INTERNET | title6/ch-38.md
+6-3804 | PRIVATE CAUSE OF ACTION | title6/ch-38.md
+6-3805 | AFFIRMATIVE DEFENSES | title6/ch-38.md
+6-3806 | VENUE | title6/ch-38.md
+6-3807 | PRIVATE CIVIL ENFORCEMENT EXCLUSIVE | title6/ch-38.md
+6-3808 | IMMUNITY FROM SUIT AND LIMITS ON STATE-COURT JURISDICTION | title6/ch-38.md
+6-3809 | SEVERABILITY | title6/ch-38.md

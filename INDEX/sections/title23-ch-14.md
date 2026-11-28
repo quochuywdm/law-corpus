@@ -1,0 +1,13 @@
+# Idaho Statutes Title 23, Chapter 14. Hospitality Cabinets
+
+section | heading | file
+
+23-1401 | DEFINITIONS | title23/ch-14.md
+23-1402 | HOSPITALITY CABINET SALES | title23/ch-14.md
+23-1403 | HOSPITALITY CABINET CONTENTS | title23/ch-14.md
+23-1404 | HOSPITALITY CABINET | title23/ch-14.md
+23-1405 | ACCESS RESTRICTIONS | title23/ch-14.md
+23-1406 | STORAGE AND RESTOCKING | title23/ch-14.md
+23-1407 | COUNTY OPTION -- RESOLUTION OF COUNTY COMMISSIONERS | title23/ch-14.md
+23-1408 | DIRECTOR TO PROMULGATE RULES | title23/ch-14.md
+23-1409 | SHORT TITLE | title23/ch-14.md

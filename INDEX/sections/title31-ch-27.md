@@ -1,0 +1,7 @@
+# Idaho Statutes Title 31, Chapter 27. County Surveyor
+
+section | heading | file
+
+31-2705 | ESTABLISHMENT OF COUNTY LINES | title31/ch-27.md
+31-2707 | COUNTY SURVEYS TO BE MADE BY PROFESSIONAL LAND SURVEYOR | title31/ch-27.md
+31-2709 | SURVEYS MUST CONFORM TO UNITED STATES MANUAL | title31/ch-27.md

@@ -1,0 +1,10 @@
+# Idaho Statutes Title 65, Chapter 7. Idaho Veterans Recognition Act
+
+section | heading | file
+
+65-701 | PURPOSE | title65/ch-7.md
+65-702 | IDAHO VETERANS RECOGNITION FUND | title65/ch-7.md
+65-703 | DISTRIBUTIONS FROM THE IDAHO VETERANS RECOGNITION FUND | title65/ch-7.md
+65-704 | IDAHO VETERANS RECOGNITION INCOME FUND | title65/ch-7.md
+65-705 | COMMITTEE TO PREPARE AND RECOMMEND ALLOCATION PLAN | title65/ch-7.md
+65-706 | ANNUAL ALLOCATION PLAN | title65/ch-7.md

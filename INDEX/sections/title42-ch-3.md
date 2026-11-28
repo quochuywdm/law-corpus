@@ -1,0 +1,12 @@
+# Idaho Statutes Title 42, Chapter 3. Appropriation of Water -- Cancelation of Permits
+
+section | heading | file
+
+42-301 | PERMITS CONTESTABLE -- WHEN AND BY WHOM | title42/ch-3.md
+42-302 | PETITION FOR CANCELLATION | title42/ch-3.md
+42-303 | NOTICE OF CONTEST | title42/ch-3.md
+42-304 | HEARING | title42/ch-3.md
+42-310 | RECORD OF CANCELLATION | title42/ch-3.md
+42-311 | CANCELLATION OF PERMIT -- GROUNDS -- HEARING -- PERMITTEE DEFINED | title42/ch-3.md
+42-350 | REVOCATION OF LICENSE -- GROUNDS -- HEARING -- LICENSEE DEFINED | title42/ch-3.md
+42-351 | ILLEGAL DIVERSION OR USE OF WATER -- ENFORCEMENT PROCEDURE -INJUNCTIVE RELIEF | title42/ch-3.md

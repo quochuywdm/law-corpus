@@ -1,0 +1,11 @@
+# Idaho Statutes Title 16, Chapter 21. Interstate Compact on the Placement of Children
+
+section | heading | file
+
+16-2101 | LEGISLATIVE FINDINGS AND POLICY | title16/ch-21.md
+16-2102 | EXECUTION OF COMPACT | title16/ch-21.md
+16-2103 | COMPACT ADMINISTRATOR | title16/ch-21.md
+16-2104 | SUPPLEMENTARY AGREEMENTS | title16/ch-21.md
+16-2105 | FINANCIAL ARRANGEMENTS | title16/ch-21.md
+16-2106 | FINANCIAL RESPONSIBILITY OF PARENTS AND GUARDIANS OF ESTATE | title16/ch-21.md
+16-2107 | RESPONSIBILITIES OF ENFORCEMENT | title16/ch-21.md

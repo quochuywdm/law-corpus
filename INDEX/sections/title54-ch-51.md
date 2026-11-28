@@ -1,0 +1,14 @@
+# Idaho Statutes Title 54, Chapter 51. Naturopathic Medicine Licensing
+
+section | heading | file
+
+54-5101 | DEFINITIONS | title54/ch-51.md
+54-5102 | SCOPE OF PRACTICE | title54/ch-51.md
+54-5103 | EXEMPTIONS FROM LICENSURE | title54/ch-51.md
+54-5105 | FEES | title54/ch-51.md
+54-5106 | QUALIFICATIONS FOR LICENSURE | title54/ch-51.md
+54-5107 | ENDORSEMENT | title54/ch-51.md
+54-5108 | LICENSE EXPIRATION AND RENEWAL | title54/ch-51.md
+54-5109 | GROUNDS FOR DISCIPLINE OR DENIAL OF A LICENSE | title54/ch-51.md
+54-5110 | CERTAIN ACTS PROHIBITED | title54/ch-51.md
+54-5111 | PREEMPTION OF LOCAL REGULATION | title54/ch-51.md

@@ -1,0 +1,11 @@
+# Idaho Statutes Title 39, Chapter 16. Food Establishment Act
+
+section | heading | file
+
+39-1601 | STATEMENT OF PURPOSE | title39/ch-16.md
+39-1602 | DEFINITIONS | title39/ch-16.md
+39-1603 | POWERS AND DUTIES OF BOARD | title39/ch-16.md
+39-1604 | LICENSE REQUIREMENTS FOR FOOD ESTABLISHMENTS | title39/ch-16.md
+39-1605 | INSPECTIONS | title39/ch-16.md
+39-1606 | CRIMINAL AND CIVIL PROCEEDINGS | title39/ch-16.md
+39-1607 | LICENSE AND OTHER FEES -- PROHIBITION ON ADDITIONAL FEES | title39/ch-16.md

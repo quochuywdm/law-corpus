@@ -1,0 +1,14 @@
+# Idaho Statutes Title 18, Chapter 5. Pain-capable Unborn Child Protection Act
+
+section | heading | file
+
+18-501 | SHORT TITLE | title18/ch-5.md
+18-502 | DEFINITIONS | title18/ch-5.md
+18-503 | LEGISLATIVE FINDINGS | title18/ch-5.md
+18-504 | DETERMINATION OF POSTFERTILIZATION AGE | title18/ch-5.md
+18-505 | ABORTION OF UNBORN CHILD OF TWENTY OR MORE WEEKS POSTFERTILIZATION AGE PROHIBITED | title18/ch-5.md
+18-506 | REPORTING | title18/ch-5.md
+18-507 | CRIMINAL PENALTIES | title18/ch-5.md
+18-508 | CIVIL REMEDIES | title18/ch-5.md
+18-509 | PROTECTION OF PRIVACY IN COURT PROCEEDINGS | title18/ch-5.md
+18-510 | LITIGATION DEFENSE FUND | title18/ch-5.md

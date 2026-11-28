@@ -1,0 +1,15 @@
+# Idaho Statutes Title 68, Chapter 9. Simplification of Fiduciary Security Transfers
+
+section | heading | file
+
+68-901 | DEFINITIONS | title68/ch-9.md
+68-902 | REGISTRATION IN THE NAME OF A FIDUCIARY | title68/ch-9.md
+68-903 | ASSIGNMENT BY A FIDUCIARY | title68/ch-9.md
+68-904 | EVIDENCE OF APPOINTMENT OR INCUMBENCY | title68/ch-9.md
+68-905 | ADVERSE CLAIMS | title68/ch-9.md
+68-906 | NONLIABILITY OF CORPORATION AND TRANSFER AGENT | title68/ch-9.md
+68-907 | NONLIABILITY OF THIRD PERSONS | title68/ch-9.md
+68-908 | TERRITORIAL APPLICATION | title68/ch-9.md
+68-909 | TAX OBLIGATIONS | title68/ch-9.md
+68-910 | UNIFORMITY OF INTERPRETATION | title68/ch-9.md
+68-911 | SHORT TITLE | title68/ch-9.md

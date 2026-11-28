@@ -1,0 +1,10 @@
+# Idaho Statutes Title 45, Chapter 12. Reconveyance
+
+section | heading | file
+
+45-1201 | DEFINITIONS | title45/ch-12.md
+45-1202 | CONDITIONS TO RECONVEYANCE | title45/ch-12.md
+45-1203 | PROCEDURE FOR RECONVEYANCE | title45/ch-12.md
+45-1204 | OBJECTIONS TO RECONVEYANCES | title45/ch-12.md
+45-1205 | LIABILITY OF TITLE INSURANCE AGENT OR UNDERWRITER | title45/ch-12.md
+45-1206 | PAYOFFS PRIOR TO EFFECTIVE DATE | title45/ch-12.md

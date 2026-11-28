@@ -1,0 +1,9 @@
+# Idaho Statutes Title 56, Chapter 18. Extended Employment Services Program
+
+section | heading | file
+
+56-1801 | DEFINITIONS | title56/ch-18.md
+56-1802 | PROGRAM ESTABLISHED | title56/ch-18.md
+56-1803 | PROGRAM ELIGIBILITY AND ADMINISTRATION | title56/ch-18.md
+56-1804 | COVERED SERVICES -- INDIVIDUAL PROGRAM PLAN | title56/ch-18.md
+56-1805 | PROGRAM PROVIDERS -- REQUIREMENTS -- REVOCATION OF APPROVAL -- AGREEMENT REVIEW | title56/ch-18.md

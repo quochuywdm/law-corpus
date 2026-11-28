@@ -1,0 +1,13 @@
+# Idaho Statutes Title 33, Chapter 44. Idaho Work Study Program
+
+section | heading | file
+
+33-4401 | IDAHO WORK STUDY PROGRAM ESTABLISHED | title33/ch-44.md
+33-4402 | PUBLIC POLICY -- ADMINISTRATIVE AGENCY | title33/ch-44.md
+33-4403 | DEFINITIONS | title33/ch-44.md
+33-4404 | PROGRAM PURPOSE | title33/ch-44.md
+33-4405 | PROGRAM REQUIREMENTS | title33/ch-44.md
+33-4406 | LIMITATIONS | title33/ch-44.md
+33-4407 | ELIGIBLE TYPES OF EMPLOYMENT | title33/ch-44.md
+33-4408 | PAYMENT PROVISIONS | title33/ch-44.md
+33-4409 | RECORD KEEPING REQUIREMENTS | title33/ch-44.md

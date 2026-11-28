@@ -1,0 +1,18 @@
+# Idaho Statutes Title 31, Chapter 2. Removal of County Seats and Change of County Boundaries
+
+section | heading | file
+
+31-201 | TIME FOR HOLDING COUNTY SEAT ELECTION | title31/ch-2.md
+31-202 | PETITION FOR REMOVAL | title31/ch-2.md
+31-203 | PETITION FOR REMOVAL -- HOW SIGNED | title31/ch-2.md
+31-204 | PETITION OPEN TO INSPECTION | title31/ch-2.md
+31-205 | CONTESTING RIGHT TO SIGN PETITION | title31/ch-2.md
+31-206 | PROCEDURE IN CASE OF CONTEST | title31/ch-2.md
+31-207 | CONTESTS HAVE PRECEDENCE -- DECISION OF DISTRICT COURT FINAL | title31/ch-2.md
+31-208 | VOTING FOR REMOVAL OF COUNTY SEAT | title31/ch-2.md
+31-209 | CHALLENGING VOTERS | title31/ch-2.md
+31-210 | CANVASS OF RETURNS | title31/ch-2.md
+31-211 | RESULT OF VOTE | title31/ch-2.md
+31-212 | CHANGING COUNTY BOUNDARIES | title31/ch-2.md
+31-213 | CONDUCT OF ELECTION | title31/ch-2.md
+31-214 | FORM OF BALLOT | title31/ch-2.md

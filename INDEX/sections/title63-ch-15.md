@@ -1,0 +1,9 @@
+# Idaho Statutes Title 63, Chapter 15. Collection of Taxes From Public Works Contractors
+
+section | heading | file
+
+63-1501 | DEFINITIONS | title63/ch-15.md
+63-1502 | CONDITIONS PRECEDENT TO CONTRACT FOR PUBLIC WORKS | title63/ch-15.md
+63-1503 | CONTRACTOR FOR PUBLIC WORKS TO PAY OR SECURE TAXES -- AGREEMENT | title63/ch-15.md
+63-1504 | DUTY OF PUBLIC OFFICERS TO WITHHOLD AMOUNT OF TAXES | title63/ch-15.md
+63-1505 | PENALTY FOR DERELICTION OF DUTY | title63/ch-15.md

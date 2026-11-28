@@ -1,0 +1,6 @@
+# Idaho Statutes Title 36, Chapter 12. Check Stations -- Waste of Wildlife
+
+section | heading | file
+
+36-1201 | PRODUCTION OF WILDLIFE FOR INSPECTION -- STOP AT CHECKING STATIONS -- LICENSE MUST BE ON PERSON | title36/ch-12.md
+36-1202 | WASTEFUL DESTRUCTION OF WILDLIFE OR MUTILATION UNLAWFUL | title36/ch-12.md

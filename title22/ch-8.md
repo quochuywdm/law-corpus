@@ -1,0 +1,39 @@
+---
+title: "Idaho Statutes Title 22, Chapter 8. Fruits -- Marking and Inspection"
+title_number: "22"
+chapter: "8"
+source: "https://legislature.idaho.gov/statutesrules/idstat/Title22/T22CH8/"
+part: 1
+parts: 1
+---
+
+# Idaho Statutes Title 22, Chapter 8. Fruits -- Marking and Inspection
+
+## § 22-801 — FRUIT BOXES -- HOW MARKED -- MISUSE OF LABELS -- CANNED OR DRIED FRUIT EXCEPTED
+
+(1)(a) It shall be the duty of every person growing or packing and selling, offering for sale, or shipping in boxes or packages, any fruit grown in this state, or imported into this state, to plainly mark the same on the outside of the box or package with the name of the variety contained therein or with the words "variety unknown," the name of the place or locality where grown and the name of the grower, or, in the case of sale or shipment through an association or organization of growers, the name of such association, and the lot number of the grower, and, in case of apples, pears, or peaches, the net weight or the number contained in the package.
+(b) In addition to the marks required to be placed on any closed package of fruit grown in this state, the grower thereof, or association or organization of growers packing the same, shall mark on the outside of such package the grade of the fruit contained therein.
+(2) It shall be unlawful:
+(a) For any person to:
+(i) Mark or place on any package the name of any other place or locality than the place where such fruit was grown, except the place to which shipped;
+(ii) Falsely mark any such package as to variety, name of grower, association or organization, or place where grown;
+(iii) Obliterate or change the original marks on any such package; or
+(iv) Remark a package with the name of any other grower or of any other place than that by or in which the contents were grown, or in case such package is marked with the name of an association or organization of growers to remark the same with the name of any other association or organization;
+(b) For any person, having in his possession for sale, or offering for sale, or selling any fruit grown in this state and shipped in closed packages, to repack the same in the boxes or packages of any other grower or shipper or from any other place, to sell or offer for sale in closed packages any such fruit except in the original packages, or to pack in or offer for sale, from any marked box or package, any fruit other than that originally contained or shipped therein;
+(c) For any person to remark any closed package as a higher or superior grade than that originally marked by the grower thereof or association or organization packing the same; and
+(d) For any person other than the grower or association or organization packing such fruit grown in this state to place on any closed package, not marked with the grade of the contents thereof, any mark or brand indicating the grade of such contents.
+(3) Nothing in this section shall be construed to apply to:
+(a) Canned or dried fruit; or
+(b) Those operating pursuant to chapter 2, title 37, Idaho Code.
+
+## § 22-802 — APPLE GRADES -- ANNUAL PUBLICATION OF REGULATIONS
+
+It shall be unlawful for any grower thereof or association or organization of growers packing apples to mark the package with the grade of the contents unless such contents shall comply with the general rules and regulations made, adopted, issued and published from time to time by the director of the department of agriculture, which general rules and regulations shall govern the packing of apples and define and establish the standards for the several grades thereof; which general rules and regulations shall be adopted, issued and published within ninety (90) days after the taking effect of this chapter and the director of the department of agriculture is authorized and directed in the month of July of each year to make, adopt, issue and publish general rules and regulations governing the packing of apples and establishing and defining the grades thereof for the ensuing year and in adopting the same the director is authorized to consult and advise with fruit growers, the officers of associations or organizations of apple growers, or distributors or dealers in apples.
+
+## § 22-803 — INSPECTION -- CERTIFICATE OF INSPECTION
+
+For enabling the director of the department of agriculture to investigate and certify to shippers and other interested parties the quality and condition of fruits, he shall, upon request of interested parties, inspect or cause to be inspected as to condition and grading by authorized inspectors, by him appointed, any or all fruits prepared or being prepared for shipment and is hereby authorized to issue certificates of inspection to said shippers or other interested parties, certifying as to the condition and grade of such fruits, under such rules and regulations as he may prescribe, including payment, by party requesting such inspection, of such fees as will be reasonable and as nearly as may be to cover the cost for services rendered. In carrying out the provisions of this chapter the director may cooperate with the United States department of agriculture or other inspection agencies.
+
+## § 22-804 — VIOLATION -- PENALTY
+
+Any person who violates any provision of this chapter shall, upon conviction thereof, be adjudged guilty of a misdemeanor and shall be fined not less than twenty-five dollars ($25.00) nor more than $200, or shall be imprisoned in the county jail not less than ten (10) days nor more than six (6) months, or shall be punished by both fine and imprisonment.

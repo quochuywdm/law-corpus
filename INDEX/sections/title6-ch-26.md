@@ -1,0 +1,15 @@
+# Idaho Statutes Title 6, Chapter 26. Clandestine Drug Laboratory Cleanup Act
+
+section | heading | file
+
+6-2601 | SHORT TITLE | title6/ch-26.md
+6-2602 | PURPOSE | title6/ch-26.md
+6-2603 | DEFINITIONS | title6/ch-26.md
+6-2604 | DEPARTMENT RESPONSIBILITY | title6/ch-26.md
+6-2605 | LAW ENFORCEMENT AGENCY RESPONSIBILITY | title6/ch-26.md
+6-2606 | RESIDENTIAL PROPERTY OWNER CLEANUP RESPONSIBILITY | title6/ch-26.md
+6-2607 | RESIDENTIAL PROPERTY OWNER IMMUNITY | title6/ch-26.md
+6-2608 | VOLUNTARY COMPLIANCE | title6/ch-26.md
+6-2609 | CLEARANCE SAMPLING REQUIREMENTS | title6/ch-26.md
+6-2610 | CLEANUP STANDARDS | title6/ch-26.md
+6-2611 | REPORTING REQUIREMENTS | title6/ch-26.md

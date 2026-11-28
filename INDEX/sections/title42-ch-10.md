@@ -1,0 +1,9 @@
+# Idaho Statutes Title 42, Chapter 10. Fixing Water Rates
+
+section | heading | file
+
+42-1001 | APPLICATION TO COUNTY COMMISSIONERS | title42/ch-10.md
+42-1002 | SETTING DATE FOR HEARING | title42/ch-10.md
+42-1003 | SERVICE OF NOTICE OF HEARING -- DEPOSITIONS | title42/ch-10.md
+42-1004 | CONDUCT OF HEARING -- ORDER -- APPEAL | title42/ch-10.md
+42-1005 | MATTERS CONSIDERED IN FIXING RATE | title42/ch-10.md

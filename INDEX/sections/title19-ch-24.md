@@ -1,0 +1,14 @@
+# Idaho Statutes Title 19, Chapter 24. Exceptions -- New Trial -- Arrest of Judgment
+
+section | heading | file
+
+19-2402 | TRANSCRIPT AND EXHIBITS ON APPEAL TO SUPREME COURT | title19/ch-24.md
+19-2403 | RULINGS DEEMED EXCEPTED TO | title19/ch-24.md
+19-2404 | NEW TRIAL DEFINED | title19/ch-24.md
+19-2405 | EFFECT OF NEW TRIAL | title19/ch-24.md
+19-2406 | GROUNDS FOR NEW TRIAL | title19/ch-24.md
+19-2407 | TIME FOR APPLICATION | title19/ch-24.md
+19-2408 | ARREST OF JUDGMENT -- GROUNDS FOR MOTION | title19/ch-24.md
+19-2409 | ARREST WITHOUT MOTION | title19/ch-24.md
+19-2410 | EFFECT OF SUSTAINING MOTION | title19/ch-24.md
+19-2411 | DISCHARGE OR DETENTION OF DEFENDANT | title19/ch-24.md

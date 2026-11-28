@@ -1,0 +1,15 @@
+# Idaho Statutes Title 25, Chapter 22. Trespass of Animals
+
+section | heading | file
+
+25-2201 | SPECIAL LIEN ON TRESPASSING ANIMALS | title25/ch-22.md
+25-2202 | PERFECTING LIEN | title25/ch-22.md
+25-2203 | APPOINTMENT OF VIEWERS | title25/ch-22.md
+25-2204 | DETERMINATIONS OF VIEWERS | title25/ch-22.md
+25-2205 | FINDINGS OF AMOUNT DUE | title25/ch-22.md
+25-2206 | ENFORCEMENT OF FINDING | title25/ch-22.md
+25-2207 | SALE AND DISTRIBUTION OF PROCEEDS | title25/ch-22.md
+25-2208 | LIVESTOCK NOT TO BE MOVED | title25/ch-22.md
+25-2209 | COURT PROCEEDINGS | title25/ch-22.md
+25-2210 | PENALTIES | title25/ch-22.md
+25-2211 | VIEWERS' QUALIFICATIONS | title25/ch-22.md

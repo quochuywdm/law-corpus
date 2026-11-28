@@ -1,0 +1,8 @@
+# Idaho Statutes Title 44, Chapter 17. Discriminatory Wage Rates Based Upon Sex
+
+section | heading | file
+
+44-1701 | DEFINITIONS | title44/ch-17.md
+44-1702 | DISCRIMINATORY PAYMENT OF WAGES BASED UPON SEX PROHIBITED | title44/ch-17.md
+44-1703 | POWERS AND DUTIES OF DIRECTOR WITH RESPECT TO UNLAWFUL PAY PRACTICES | title44/ch-17.md
+44-1704 | PROCEDURES FOR COLLECTION OF UNPAID WAGES | title44/ch-17.md

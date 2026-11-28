@@ -1,0 +1,9 @@
+# Idaho Statutes Title 63, Chapter 14. Enforcement -- Penalties
+
+section | heading | file
+
+63-1401 | AUTHORITY OF ASSESSOR -- DUTY OF ASSESSOR | title63/ch-14.md
+63-1402 | VIOLATIONS | title63/ch-14.md
+63-1403 | SUITS BY ATTORNEY GENERAL | title63/ch-14.md
+63-1404 | COMPLIANCE OF PUBLIC OFFICERS WITH RULES AND ORDERS OF STATE TAX COMMISSION | title63/ch-14.md
+63-1405 | REMOVAL OF OFFICERS | title63/ch-14.md

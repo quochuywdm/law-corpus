@@ -1,0 +1,12 @@
+# Idaho Statutes Title 67, Chapter 73. Idaho State Council for the Deaf and Hard of Hearing
+
+section | heading | file
+
+67-7301 | DECLARATION OF PURPOSE | title67/ch-73.md
+67-7302 | DEFINITIONS | title67/ch-73.md
+67-7303 | IDAHO STATE COUNCIL FOR THE DEAF AND HARD OF HEARING CREATED | title67/ch-73.md
+67-7304 | COMPOSITION | title67/ch-73.md
+67-7305 | APPOINTMENT AND TERM OF OFFICE | title67/ch-73.md
+67-7306 | ORGANIZATION OF COUNCIL -- EMPLOYMENT OF NECESSARY PERSONNEL | title67/ch-73.md
+67-7307 | RESPONSIBILITIES AND DUTIES | title67/ch-73.md
+67-7308 | SHORT TITLE | title67/ch-73.md

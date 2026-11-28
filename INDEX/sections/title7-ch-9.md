@@ -1,0 +1,26 @@
+# Idaho Statutes Title 7, Chapter 9. Uniform Arbitration Act
+
+section | heading | file
+
+7-901 | VALIDITY OF ARBITRATION AGREEMENT | title7/ch-9.md
+7-902 | PROCEEDINGS TO COMPEL OR STAY ARBITRATION | title7/ch-9.md
+7-903 | APPOINTMENT OF ARBITRATORS BY COURT | title7/ch-9.md
+7-904 | MAJORITY ACTION BY ARBITRATORS | title7/ch-9.md
+7-905 | HEARING | title7/ch-9.md
+7-906 | REPRESENTATION BY ATTORNEY | title7/ch-9.md
+7-907 | WITNESSES -- SUBPOENAS -- DEPOSITIONS | title7/ch-9.md
+7-908 | AWARD | title7/ch-9.md
+7-909 | CHANGE OF AWARD BY ARBITRATORS | title7/ch-9.md
+7-910 | FEES AND EXPENSES OF ARBITRATION | title7/ch-9.md
+7-911 | CONFIRMATION OF AN AWARD | title7/ch-9.md
+7-912 | VACATING AN AWARD | title7/ch-9.md
+7-913 | MODIFICATION OR CORRECTION OF AWARD | title7/ch-9.md
+7-914 | JUDGMENT OR DECREES OF AWARD | title7/ch-9.md
+7-915 | JUDGMENT ROLL -- DOCKETING | title7/ch-9.md
+7-916 | APPLICATIONS TO COURT | title7/ch-9.md
+7-917 | COURT -- JURISDICTION | title7/ch-9.md
+7-918 | VENUE | title7/ch-9.md
+7-919 | APPEALS | title7/ch-9.md
+7-920 | ACT NOT RETROACTIVE | title7/ch-9.md
+7-921 | UNIFORMITY OF INTERPRETATION | title7/ch-9.md
+7-922 | SHORT TITLE | title7/ch-9.md

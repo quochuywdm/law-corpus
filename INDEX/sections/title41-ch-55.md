@@ -1,0 +1,13 @@
+# Idaho Statutes Title 41, Chapter 55. Idaho Individual High Risk Reinsurance Pool
+
+section | heading | file
+
+41-5501 | DEFINITIONS | title41/ch-55.md
+41-5502 | CREATION OF THE INDIVIDUAL HIGH RISK REINSURANCE POOL -BOARD | title41/ch-55.md
+41-5503 | PLAN OF OPERATION | title41/ch-55.md
+41-5504 | POWERS AND AUTHORITY | title41/ch-55.md
+41-5505 | REINSURANCE | title41/ch-55.md
+41-5506 | REINSURANCE PREMIUM RATES | title41/ch-55.md
+41-5507 | PREMIUM RATES FOR HIGH RISK POOL PLAN COVERAGE | title41/ch-55.md
+41-5508 | ASSESSMENTS | title41/ch-55.md
+41-5509 | CEDING ELIGIBILITY | title41/ch-55.md

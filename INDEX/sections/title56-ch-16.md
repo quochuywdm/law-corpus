@@ -1,0 +1,9 @@
+# Idaho Statutes Title 56, Chapter 16. Idaho Intermediate Care Facility Assessment Act
+
+section | heading | file
+
+56-1601 | SHORT TITLE -- LEGISLATIVE INTENT | title56/ch-16.md
+56-1602 | DEFINITIONS | title56/ch-16.md
+56-1603 | INTERMEDIATE CARE FACILITY ASSESSMENT FUND | title56/ch-16.md
+56-1604 | INTERMEDIATE CARE FACILITY ASSESSMENTS | title56/ch-16.md
+56-1608 | PENALTIES FOR FAILURE TO PAY INTERMEDIATE CARE FACILITY ASSESSMENT | title56/ch-16.md

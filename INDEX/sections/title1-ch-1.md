@@ -1,0 +1,9 @@
+# Idaho Statutes Title 1, Chapter 1. Enumeration of Courts
+
+section | heading | file
+
+1-101 | COURTS ENUMERATED | title1/ch-1.md
+1-102 | COURTS OF RECORD | title1/ch-1.md
+1-103 | PROBATE, POLICE AND JUSTICE OF THE PEACE COURTS ABOLISHED -TRANSFER OF JURISDICTION | title1/ch-1.md
+1-104 | ALL ACTIONS FILED IN DISTRICT COURT | title1/ch-1.md
+1-105 | CRIMINAL PROCEDURE -- SUPREME COURT RULES GOVERN | title1/ch-1.md

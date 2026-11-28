@@ -1,0 +1,13 @@
+# Idaho Statutes Title 39, Chapter 94. Right to Try Act
+
+section | heading | file
+
+39-9401 | SHORT TITLE | title39/ch-94.md
+39-9402 | LEGISLATIVE INTENT | title39/ch-94.md
+39-9403 | DEFINITIONS | title39/ch-94.md
+39-9404 | INVESTIGATIONAL DRUGS -- RIGHT TO TRY AND PROVIDE | title39/ch-94.md
+39-9405 | NO COVERAGE OBLIGATION | title39/ch-94.md
+39-9406 | HEIRS NOT LIABLE FOR TREATMENT DEBT | title39/ch-94.md
+39-9407 | PROHIBITIONS | title39/ch-94.md
+39-9408 | LIMITATIONS | title39/ch-94.md
+39-9409 | MANDATORY COVERAGE NOT AFFECTED | title39/ch-94.md

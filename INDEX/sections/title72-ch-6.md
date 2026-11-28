@@ -1,0 +1,8 @@
+# Idaho Statutes Title 72, Chapter 6. Employer's Reports
+
+section | heading | file
+
+72-601 | RECORD OF INJURIES -- NECESSITY -- AVAILABILITY -- FAILURE TO KEEP | title72/ch-6.md
+72-602 | EMPLOYERS' NOTICE OF INJURY AND REPORTS | title72/ch-6.md
+72-603 | EMPLOYERS' REPORT OF EMPLOYEES | title72/ch-6.md
+72-604 | FAILURE TO REPORT TOLLS EMPLOYEE LIMITATIONS | title72/ch-6.md

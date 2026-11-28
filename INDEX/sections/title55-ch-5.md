@@ -1,0 +1,12 @@
+# Idaho Statutes Title 55, Chapter 5. Transfers in General
+
+section | heading | file
+
+55-501 | TRANSFER OF POSSIBILITIES | title55/ch-5.md
+55-502 | RIGHT OF REENTRY IS TRANSFERABLE | title55/ch-5.md
+55-503 | TRANSFER BY DISSEIZEE | title55/ch-5.md
+55-504 | ORAL TRANSFERS | title55/ch-5.md
+55-505 | TRANSFER IN WRITING -- HOW DESIGNATED | title55/ch-5.md
+55-506 | WORDS OF INHERITANCE NOT REQUIRED | title55/ch-5.md
+55-507 | GRANT EFFECTIVE ON DEATH WITHOUT HEIRS | title55/ch-5.md
+55-508 | COINTERESTS DEEMED TO BE IN COMMON | title55/ch-5.md

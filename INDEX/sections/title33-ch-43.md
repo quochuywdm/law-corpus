@@ -1,0 +1,8 @@
+# Idaho Statutes Title 33, Chapter 43. Scholarships
+
+section | heading | file
+
+33-4301 | SHORT TITLE | title33/ch-43.md
+33-4302 | ARMED FORCES AND PUBLIC SAFETY OFFICER SCHOLARSHIPS | title33/ch-43.md
+33-4303 | IDAHO OPPORTUNITY SCHOLARSHIP | title33/ch-43.md
+33-4304 | SCHOLARSHIP PROGRAM REPORTING REQUIREMENTS | title33/ch-43.md

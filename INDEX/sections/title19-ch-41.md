@@ -1,0 +1,18 @@
+# Idaho Statutes Title 19, Chapter 41. Removal of Civil Officers
+
+section | heading | file
+
+19-4101 | PRESENTATION OF ACCUSATION | title19/ch-41.md
+19-4102 | FORM OF ACCUSATION | title19/ch-41.md
+19-4103 | SERVICE ON DEFENDANT | title19/ch-41.md
+19-4104 | APPEARANCE AND ANSWER -- DEFAULT | title19/ch-41.md
+19-4105 | ANSWER OR DEMURRER | title19/ch-41.md
+19-4106 | FORM OF DEMURRER | title19/ch-41.md
+19-4107 | FORM OF DENIAL | title19/ch-41.md
+19-4108 | ANSWER AFTER OVERRULING DEMURRER | title19/ch-41.md
+19-4109 | PROCEEDINGS ON PLEA | title19/ch-41.md
+19-4110 | TRIAL BY JURY | title19/ch-41.md
+19-4111 | PROCESS FOR WITNESSES | title19/ch-41.md
+19-4112 | JUDGMENT OF REMOVAL | title19/ch-41.md
+19-4113 | APPEAL -- HOW TAKEN AND EFFECT | title19/ch-41.md
+19-4114 | REMOVAL OF PROSECUTING ATTORNEY | title19/ch-41.md

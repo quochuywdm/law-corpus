@@ -1,0 +1,8 @@
+# Idaho Statutes Title 39, Chapter 21. Marking of Explosives
+
+section | heading | file
+
+39-2101 | EXPLOSIVES TO BE MARKED | title39/ch-21.md
+39-2102 | REGULATIONS CONCERNING MARKINGS | title39/ch-21.md
+39-2102A | LABELING OF PAINT AND CLEANSING LIQUIDS CONTAINING TOXIC ADDITIVES | title39/ch-21.md
+39-2103 | PENALTIES FOR VIOLATION | title39/ch-21.md

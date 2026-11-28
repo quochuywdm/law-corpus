@@ -1,0 +1,17 @@
+# Idaho Statutes Title 25, Chapter 8. Artificial Insemination of Domestic Animals -- License to Practice
+
+section | heading | file
+
+25-801 | SCOPE OF ACT | title25/ch-8.md
+25-802 | DEFINITION | title25/ch-8.md
+25-803 | LICENSE REQUIRED | title25/ch-8.md
+25-804 | DIVISION OF ANIMAL INDUSTRIES -- POWERS AND DUTIES | title25/ch-8.md
+25-805 | PREREQUISITE QUALIFICATIONS OF APPLICANTS FOR LICENSE | title25/ch-8.md
+25-806 | APPLICATION FOR LICENSE | title25/ch-8.md
+25-807 | FEES | title25/ch-8.md
+25-808 | EXAMINATIONS | title25/ch-8.md
+25-809 | LICENSES -- ISSUANCE, RENEWALS AND REINSTATEMENT | title25/ch-8.md
+25-810 | REFUSAL, REVOCATION OR SUSPENSION OF LICENSE | title25/ch-8.md
+25-811 | REGISTER | title25/ch-8.md
+25-812 | RECORDS OF PRACTITIONERS -- INSPECTION BY DIVISION | title25/ch-8.md
+25-813 | UNLAWFUL PRACTICE A MISDEMEANOR | title25/ch-8.md

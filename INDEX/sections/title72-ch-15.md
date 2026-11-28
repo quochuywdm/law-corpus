@@ -1,0 +1,14 @@
+# Idaho Statutes Title 72, Chapter 15. Commission for Reapportionment
+
+section | heading | file
+
+72-1501 | COMMISSION FOR REAPPORTIONMENT | title72/ch-15.md
+72-1502 | MEMBERS | title72/ch-15.md
+72-1503 | POLITICAL ACTIVITIES PROHIBITED | title72/ch-15.md
+72-1504 | COMPENSATION | title72/ch-15.md
+72-1505 | ORGANIZATION AND PROCEDURE | title72/ch-15.md
+72-1506 | CRITERIA GOVERNING PLANS | title72/ch-15.md
+72-1507 | EXPENSES OF COMMISSION | title72/ch-15.md
+72-1508 | FINAL REPORT | title72/ch-15.md
+72-1509 | CHALLENGES -- SUPREME COURT RULES | title72/ch-15.md
+72-1510 | CHALLENGES TO PLANS | title72/ch-15.md

@@ -1,0 +1,13 @@
+# Idaho Statutes Title 67, Chapter 67. Idaho State Council on Developmental Disabilities
+
+section | heading | file
+
+67-6701 | DECLARATION OF PURPOSE | title67/ch-67.md
+67-6702 | DEFINITIONS | title67/ch-67.md
+67-6703 | IDAHO STATE COUNCIL ON DEVELOPMENTAL DISABILITIES | title67/ch-67.md
+67-6704 | COMPOSITION | title67/ch-67.md
+67-6705 | APPOINTMENT AND TERM OF OFFICE | title67/ch-67.md
+67-6706 | COMPENSATION AND EXPENSES | title67/ch-67.md
+67-6707 | ORGANIZATION OF COUNCIL -- EMPLOYMENT OF NECESSARY PERSONNEL | title67/ch-67.md
+67-6708 | RESPONSIBILITIES AND DUTIES | title67/ch-67.md
+67-6709 | SHORT TITLE | title67/ch-67.md

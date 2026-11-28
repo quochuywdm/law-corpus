@@ -1,0 +1,10 @@
+# Idaho Statutes Title 33, Chapter 59. Idaho School Safety and Security Act
+
+section | heading | file
+
+33-5901 | SHORT TITLE | title33/ch-59.md
+33-5902 | LEGISLATIVE INTENT | title33/ch-59.md
+33-5903 | DEFINITION | title33/ch-59.md
+33-5904 | SCHOOL SAFETY AND SECURITY PROGRAM | title33/ch-59.md
+33-5905 | IDAHO SCHOOL SAFETY AND SECURITY ADVISORY BOARD | title33/ch-59.md
+33-5906 | POWERS AND DUTIES OF THE IDAHO SCHOOL SAFETY AND SECURITY ADVISORY BOARD | title33/ch-59.md

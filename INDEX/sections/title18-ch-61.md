@@ -1,0 +1,11 @@
+# Idaho Statutes Title 18, Chapter 61. Rape
+
+section | heading | file
+
+18-6101 | RAPE DEFINED | title18/ch-61.md
+18-6102 | PROOF OF PHYSICAL ABILITY | title18/ch-61.md
+18-6103 | PENETRATION | title18/ch-61.md
+18-6104 | PUNISHMENT FOR RAPE | title18/ch-61.md
+18-6105 | EVIDENCE OF PREVIOUS SEXUAL CONDUCT OF PROSECUTING WITNESS | title18/ch-61.md
+18-6106 | RESTITUTION TO VICTIM | title18/ch-61.md
+18-6110 | SEXUAL CONTACT WITH A PRISONER | title18/ch-61.md

@@ -1,0 +1,10 @@
+# Idaho Statutes Title 31, Chapter 9. Reclamation, Drainage and Drought Relief -- Cooperation With Federal
+
+section | heading | file
+
+31-901 | CANCELATION OR ADJUSTMENT OF TAXES | title31/ch-9.md
+31-902 | PETITION FOR CANCELATION OR ADJUSTMENT | title31/ch-9.md
+31-903 | PETITION FOR CONFIRMATION OF CANCELATION OR ADJUSTMENT | title31/ch-9.md
+31-904 | HEARING AND DECREE ON PETITION FOR CONFIRMATION -- APPEAL TO SUPREME COURT | title31/ch-9.md
+31-905 | RECORDING AND FILING OF DECREE | title31/ch-9.md
+31-906 | LIENS FOR STATE TAXES NOT RELEASED | title31/ch-9.md

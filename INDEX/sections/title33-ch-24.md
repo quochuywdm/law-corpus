@@ -1,0 +1,13 @@
+# Idaho Statutes Title 33, Chapter 24. Postsecondary and Proprietary Schools
+
+section | heading | file
+
+33-2401 | DEFINITIONS | title33/ch-24.md
+33-2402 | REGISTRATION OF POSTSECONDARY EDUCATIONAL INSTITUTIONS | title33/ch-24.md
+33-2403 | REGISTRATION OF PROPRIETARY SCHOOLS | title33/ch-24.md
+33-2404 | AGENT'S PERMIT | title33/ch-24.md
+33-2405 | PURCHASE STATEMENT | title33/ch-24.md
+33-2406 | SURETY BOND | title33/ch-24.md
+33-2407 | POWERS AND DUTIES OF DIRECTOR | title33/ch-24.md
+33-2408 | REMEDIES -- CIVIL PENALTIES | title33/ch-24.md
+33-2409 | CRIMINAL PENALTIES | title33/ch-24.md

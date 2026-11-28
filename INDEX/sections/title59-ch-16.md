@@ -1,0 +1,12 @@
+# Idaho Statutes Title 59, Chapter 16. Nonclassified State Officers and Employees
+
+section | heading | file
+
+59-1601 | APPLICABILITY | title59/ch-16.md
+59-1602 | APPLICABILITY OF FEDERAL MERIT SYSTEM STANDARDS | title59/ch-16.md
+59-1603 | CONFORMITY WITH CLASSIFIED POSITIONS | title59/ch-16.md
+59-1604 | CREDITED STATE SERVICE | title59/ch-16.md
+59-1605 | SICK LEAVE COMPUTATION | title59/ch-16.md
+59-1606 | VACATION TIME | title59/ch-16.md
+59-1607 | HOURS OF WORK AND OVERTIME | title59/ch-16.md
+59-1608 | LEAVE OF ABSENCE FOR BONE MARROW OR ORGAN DONATION | title59/ch-16.md

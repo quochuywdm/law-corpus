@@ -1,0 +1,8 @@
+# Idaho Statutes Title 67, Chapter 13. Custodian for Money and Securities Held by State
+
+section | heading | file
+
+67-1301 | STATE TREASURER APPOINTED AS CUSTODIAN | title67/ch-13.md
+67-1302 | DELIVERY OF MONEY AND SECURITIES TO STATE TREASURER -- RECEIPTS | title67/ch-13.md
+67-1303 | DUTIES OF STATE TREASURER CONNECTED WITH CUSTODY | title67/ch-13.md
+67-1304 | CUSTODIANS OF FEDERALLY INSURED DEPOSITS | title67/ch-13.md

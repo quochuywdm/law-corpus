@@ -1,0 +1,15 @@
+# Idaho Statutes Title 41, Chapter 44. Medicare Supplement Insurance Minimum Standards
+
+section | heading | file
+
+41-4401 | PURPOSE | title41/ch-44.md
+41-4402 | DEFINITIONS | title41/ch-44.md
+41-4403 | APPLICABILITY AND SCOPE | title41/ch-44.md
+41-4404 | STANDARDS FOR POLICY PROVISIONS AND AUTHORITY TO PROMULGATE RULES | title41/ch-44.md
+41-4405 | LOSS RATIO STANDARDS | title41/ch-44.md
+41-4406 | DISCLOSURE STANDARDS | title41/ch-44.md
+41-4407 | NOTICE OF FREE EXAMINATION | title41/ch-44.md
+41-4408 | FILING REQUIREMENTS FOR ADVERTISING | title41/ch-44.md
+41-4409 | ADMINISTRATIVE PROCEDURES | title41/ch-44.md
+41-4410 | PENALTIES | title41/ch-44.md
+41-4411 | SEPARABILITY | title41/ch-44.md

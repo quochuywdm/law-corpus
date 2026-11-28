@@ -1,0 +1,10 @@
+# Idaho Statutes Title 26, Chapter 5. Bank Holding Companies
+
+section | heading | file
+
+26-501 | DEFINITIONS | title26/ch-5.md
+26-502 | APPROVAL OF BANK HOLDING COMPANY | title26/ch-5.md
+26-503 | APPROVAL TO ACQUIRE A BANK -- REQUIREMENTS -- APPROVAL TO COMMENCE ACTION OR ACQUIRE A COMPANY | title26/ch-5.md
+26-505 | DIRECTOR OF FINANCE -- REPORTS -- REQUIREMENTS | title26/ch-5.md
+26-506 | CHANGE IN CONTROL | title26/ch-5.md
+26-507 | VIOLATION -- PENALTY | title26/ch-5.md

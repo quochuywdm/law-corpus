@@ -1,0 +1,8 @@
+# Idaho Statutes Title 47, Chapter 10. Mining Tunnels
+
+section | heading | file
+
+47-1001 | RIGHT TO CROSS LOCATED CLAIM | title47/ch-10.md
+47-1002 | OWNER OF INTERSECTED CLAIM MAY INSPECT TUNNEL | title47/ch-10.md
+47-1003 | TITLE TO ORE TAKEN FROM INTERSECTED CLAIM | title47/ch-10.md
+47-1004 | BURDEN OF PROOF AS TO DISCOVERED VEIN | title47/ch-10.md

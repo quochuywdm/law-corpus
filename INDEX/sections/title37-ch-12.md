@@ -1,0 +1,9 @@
+# Idaho Statutes Title 37, Chapter 12. Ice Cream and Frozen Desserts
+
+section | heading | file
+
+37-1201 | DEFINITIONS | title37/ch-12.md
+37-1202 | LABELING AND ADVERTISING FROZEN DESSERTS AND FROZEN NOVELTIES | title37/ch-12.md
+37-1203 | VIOLATIONS UNLAWFUL | title37/ch-12.md
+37-1204 | PENALTIES | title37/ch-12.md
+37-1205 | ENFORCEMENT AND DUTIES OF DEPARTMENT OF AGRICULTURE | title37/ch-12.md

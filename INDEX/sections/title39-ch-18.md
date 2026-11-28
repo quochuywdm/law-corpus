@@ -1,0 +1,13 @@
+# Idaho Statutes Title 39, Chapter 18. Hotels and Food Vending Establishments -- Regulations and Inspection
+
+section | heading | file
+
+39-1801 | DEFINITIONS | title39/ch-18.md
+39-1803 | REGISTER | title39/ch-18.md
+39-1804 | LIABILITY FOR PROPERTY OF GUESTS | title39/ch-18.md
+39-1805 | EVICTION OF GUESTS | title39/ch-18.md
+39-1806 | HOTELKEEPER'S LIEN | title39/ch-18.md
+39-1807 | DISPOSITION OF PROPERTY TO SATISFY LIEN | title39/ch-18.md
+39-1808 | DISPOSITION OF UNCLAIMED PROPERTY | title39/ch-18.md
+39-1809 | HOTELKEEPER'S RESPONSIBILITY TO PROVIDE ACCOMMODATIONS | title39/ch-18.md
+39-1810 | CONSUMPTION OR POSSESSION OF ALCOHOL AT HOTELS | title39/ch-18.md

@@ -1,0 +1,12 @@
+# Idaho Statutes Title 26, Chapter 32. Trust Institutions -- General Provisions
+
+section | heading | file
+
+26-3201 | TITLE | title26/ch-32.md
+26-3202 | PURPOSES OF THE ACT | title26/ch-32.md
+26-3203 | DEFINITIONS | title26/ch-32.md
+26-3204 | PERSONS AUTHORIZED TO ACT AS A FIDUCIARY | title26/ch-32.md
+26-3205 | ACTIVITIES NOT REQUIRING A CHARTER | title26/ch-32.md
+26-3206 | TRUST BUSINESS OF STATE TRUST INSTITUTION | title26/ch-32.md
+26-3207 | TRUST BUSINESS OF OUT-OF-STATE TRUST INSTITUTION | title26/ch-32.md
+26-3208 | NAME OF TRUST INSTITUTION | title26/ch-32.md

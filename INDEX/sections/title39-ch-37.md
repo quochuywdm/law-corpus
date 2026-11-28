@@ -1,0 +1,8 @@
+# Idaho Statutes Title 39, Chapter 37. Anatomical Tissue, Organ, Fluid Donations
+
+section | heading | file
+
+39-3701 | BLOOD DONATIONS BY MINORS | title39/ch-37.md
+39-3702 | EXCLUSION OR MODIFICATION OF WARRANTIES ON ANATOMICAL TISSUE, ORGAN, FLUID DONATION SERVICES | title39/ch-37.md
+39-3703 | ANATOMICAL PARTS CONTROL | title39/ch-37.md
+39-3704 | DIRECTED BLOOD PRODUCT TRANSFUSION | title39/ch-37.md

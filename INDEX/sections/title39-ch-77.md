@@ -1,0 +1,9 @@
+# Idaho Statutes Title 39, Chapter 77. Volunteer Health Care Provider Immunity
+
+section | heading | file
+
+39-7701 | LEGISLATIVE FINDINGS | title39/ch-77.md
+39-7702 | DEFINITIONS | title39/ch-77.md
+39-7703 | IMMUNITY FROM LIABILITY FOR HEALTH CARE PROVIDERS PROVIDING CHARITABLE MEDICAL CARE | title39/ch-77.md
+39-7704 | REGISTRATION OF FREE MEDICAL CLINICS -- REQUIREMENTS | title39/ch-77.md
+39-7705 | COSTS AND FEES | title39/ch-77.md

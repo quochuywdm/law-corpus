@@ -1,0 +1,9 @@
+# Idaho Statutes Title 36, Chapter 24. Species Conservation
+
+section | heading | file
+
+36-2401 | DEFINITIONS | title36/ch-24.md
+36-2402 | DELISTING ADVISORY TEAM -- DUTIES -- MEMBERSHIP | title36/ch-24.md
+36-2403 | OPERATIONS OF DELISTING ADVISORY TEAM | title36/ch-24.md
+36-2404 | STATE DELISTING MANAGEMENT PLAN REQUIREMENTS | title36/ch-24.md
+36-2405 | RECOMMENDATION ON MANAGEMENT PLANS | title36/ch-24.md

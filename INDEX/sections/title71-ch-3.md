@@ -1,0 +1,10 @@
+# Idaho Statutes Title 71, Chapter 3. Enforcement and Penalties
+
+section | heading | file
+
+71-303 | INTERFERING WITH OFFICERS -- PENALTY | title71/ch-3.md
+71-304 | IMPERSONATION OF OFFICERS -- PENALTY | title71/ch-3.md
+71-305 | ACTS CONSTITUTING MISDEMEANORS -- PENALTIES | title71/ch-3.md
+71-306 | INJUNCTIONS -- IMPOUNDING OF COMMODITIES | title71/ch-3.md
+71-307 | PRESUMPTIVE PROOF OF USE OF WEIGHT OR MEASURE | title71/ch-3.md
+71-308 | REVIEW OF ORDERS -- APPEAL | title71/ch-3.md

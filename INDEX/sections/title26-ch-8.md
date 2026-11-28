@@ -1,0 +1,10 @@
+# Idaho Statutes Title 26, Chapter 8. Limitations on Borrowing Money and Pledging Assets
+
+section | heading | file
+
+26-801 | BORROWING MONEY -- LIMITATIONS | title26/ch-8.md
+26-802 | ISSUANCE OF CONVERTIBLE OR NONCONVERTIBLE CAPITAL DEBENTURES AND NOTES | title26/ch-8.md
+26-803 | BORROWING FROM FEDERAL AGENCIES | title26/ch-8.md
+26-804 | BORROWING MONEY -- ACCOUNTING | title26/ch-8.md
+26-805 | EXTENT ASSETS MAY BE PLEDGED | title26/ch-8.md
+26-806 | GIVING SECURITY FOR DEPOSIT PROHIBITED | title26/ch-8.md

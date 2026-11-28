@@ -1,0 +1,17 @@
+# Idaho Statutes Title 54, Chapter 35. Dietitians
+
+section | heading | file
+
+54-3501 | PURPOSE | title54/ch-35.md
+54-3502 | DEFINITIONS | title54/ch-35.md
+54-3502A | DIETETIC PRACTICE | title54/ch-35.md
+54-3503 | LICENSE REQUIRED | title54/ch-35.md
+54-3505 | FEES | title54/ch-35.md
+54-3506 | REQUIREMENTS FOR LICENSURE AS A DIETITIAN | title54/ch-35.md
+54-3508 | LICENSURE BY ENDORSEMENT | title54/ch-35.md
+54-3509 | LICENSE EXPIRATION AND RENEWAL | title54/ch-35.md
+54-3510 | GROUNDS FOR DISCIPLINE | title54/ch-35.md
+54-3510A | DISCIPLINARY SANCTIONS | title54/ch-35.md
+54-3511 | PENALTIES | title54/ch-35.md
+54-3512 | INAPPLICABILITY OF CHAPTER | title54/ch-35.md
+54-3513 | SEVERABILITY | title54/ch-35.md

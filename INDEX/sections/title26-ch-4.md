@@ -1,0 +1,9 @@
+# Idaho Statutes Title 26, Chapter 4. Bank Service Corporations
+
+section | heading | file
+
+26-401 | DEFINITIONS | title26/ch-4.md
+26-402 | INVESTMENT IN SERVICE CORPORATION | title26/ch-4.md
+26-403 | BANKS JOINTLY HOLDING STOCK -- EFFECT OF WITHDRAWAL BY ONE BANK | title26/ch-4.md
+26-404 | DUTY OF BANK SERVICE CORPORATION NOT TO DISCRIMINATE -- BURDEN OF PROOF | title26/ch-4.md
+26-405 | PROHIBITED ACTIVITIES | title26/ch-4.md

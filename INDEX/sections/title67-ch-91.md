@@ -1,0 +1,9 @@
+# Idaho Statutes Title 67, Chapter 91. Idaho Outdoor Sport Shooting Range Act
+
+section | heading | file
+
+67-9101 | DEFINITIONS | title67/ch-91.md
+67-9102 | STATE OUTDOOR SPORT SHOOTING RANGES -- OPERATION AND USE -NOISE STANDARDS -- MEASUREMENT | title67/ch-91.md
+67-9103 | NUISANCE ACTION | title67/ch-91.md
+67-9104 | NOISE BUFFERING OR ATTENUATION FOR NEW USE | title67/ch-91.md
+67-9105 | PREEMPTION OF LOCAL AUTHORITY | title67/ch-91.md

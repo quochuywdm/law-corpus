@@ -1,0 +1,12 @@
+# Idaho Statutes Title 48, Chapter 11. Idaho Pay-per-telephone Call Act
+
+section | heading | file
+
+48-1101 | LEGISLATIVE FINDINGS AND INTENT | title48/ch-11.md
+48-1102 | DEFINITIONS | title48/ch-11.md
+48-1103 | PREAMBLE MESSAGE | title48/ch-11.md
+48-1104 | ADVERTISEMENTS | title48/ch-11.md
+48-1105 | REMEDIES | title48/ch-11.md
+48-1106 | AUTHORITY OF THE ATTORNEY GENERAL AND DISTRICT COURT | title48/ch-11.md
+48-1107 | LIMITATIONS OF ACTION | title48/ch-11.md
+48-1108 | ADULT ENTERTAINMENT PAY-PER-TELEPHONE CALLS | title48/ch-11.md

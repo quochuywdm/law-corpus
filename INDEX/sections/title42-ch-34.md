@@ -1,0 +1,7 @@
+# Idaho Statutes Title 42, Chapter 34. Ratification of Interstate Compacts
+
+section | heading | file
+
+42-3401 | SNAKE RIVER COMPACT RATIFIED | title42/ch-34.md
+42-3402 | BEAR RIVER COMPACT RATIFIED | title42/ch-34.md
+42-3404 | ANADROMOUS FISH -- COMPACT WITH WASHINGTON AND OREGON -- REGULATORY POWERS OF FISH AND GAME REPRESENTATIVES OF STATES | title42/ch-34.md

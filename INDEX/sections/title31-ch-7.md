@@ -1,0 +1,19 @@
+# Idaho Statutes Title 31, Chapter 7. Board of County Commissioners
+
+section | heading | file
+
+31-701 | CONSTITUTION OF BOARD | title31/ch-7.md
+31-702 | DISTRICT FROM WHICH ELECTED | title31/ch-7.md
+31-703 | TERM OF OFFICE | title31/ch-7.md
+31-704 | COMMISSIONERS' DISTRICTS | title31/ch-7.md
+31-705 | ELECTION OF CHAIRMAN | title31/ch-7.md
+31-706 | QUORUM -- TEMPORARY CHAIRMAN -- ADMINISTERING OATHS | title31/ch-7.md
+31-707 | CLERK OF BOARD | title31/ch-7.md
+31-708 | DUTIES OF CLERK | title31/ch-7.md
+31-709 | RECORDS TO BE KEPT | title31/ch-7.md
+31-710 | MEETINGS | title31/ch-7.md
+31-714 | ORDINANCES -- PENALTIES | title31/ch-7.md
+31-715 | STYLE OF ORDINANCES -- WHEN EFFECTIVE -- PUBLICATION | title31/ch-7.md
+31-715A | SUMMARIZATION OF ORDINANCES PERMITTED -- REQUIREMENTS | title31/ch-7.md
+31-716 | PROOF OF ORDINANCES | title31/ch-7.md
+31-718 | ADVISORY BALLOT QUESTIONS | title31/ch-7.md

@@ -1,0 +1,9 @@
+# Idaho Statutes Title 18, Chapter 30. False Personation -- Fraudulent Marriages
+
+section | heading | file
+
+18-3001 | FALSE PERSONATION | title18/ch-30.md
+18-3002 | RECEIVING MONEY OR PROPERTY UNDER FALSE PERSONATION | title18/ch-30.md
+18-3003 | MARRIAGE UNDER FALSE PERSONATION | title18/ch-30.md
+18-3004 | SOLEMNIZING MARRIAGE WITHOUT AUTHORITY | title18/ch-30.md
+18-3005 | INTIMIDATION BY FALSE ASSERTION OF AUTHORITY | title18/ch-30.md

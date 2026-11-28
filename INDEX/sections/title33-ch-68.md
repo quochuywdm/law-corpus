@@ -1,0 +1,15 @@
+# Idaho Statutes Title 33, Chapter 68. Protecting Campus Free Speech in Higher Education Act
+
+section | heading | file
+
+33-6801 | SHORT TITLE | title33/ch-68.md
+33-6802 | LEGISLATIVE FINDINGS | title33/ch-68.md
+33-6803 | DEFINITIONS | title33/ch-68.md
+33-6804 | OUTDOOR AREAS | title33/ch-68.md
+33-6805 | FREE EXPRESSIVE ACTIVITY -- SECURITY FEES -- HARASSMENT POLICY REQUIRED | title33/ch-68.md
+33-6806 | FREE SPEECH EDUCATION FOR MEMBERS OF THE CAMPUS COMMUNITY | title33/ch-68.md
+33-6807 | REPORTS | title33/ch-68.md
+33-6808 | REMEDIES | title33/ch-68.md
+33-6809 | LIMITATIONS AND EXCLUSIONS | title33/ch-68.md
+33-6810 | STATUTE OF LIMITATIONS | title33/ch-68.md
+33-6811 | SEVERABILITY | title33/ch-68.md

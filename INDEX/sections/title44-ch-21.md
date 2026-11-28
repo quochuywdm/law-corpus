@@ -1,0 +1,13 @@
+# Idaho Statutes Title 44, Chapter 21. Manufactured Home Dealer and Installer Licensing
+
+section | heading | file
+
+44-2101 | PURPOSE -- LICENSE REQUIRED -- REINSTATEMENT | title44/ch-21.md
+44-2101A | DEFINITIONS | title44/ch-21.md
+44-2102 | ADMINISTRATION -- POWERS AND DUTIES | title44/ch-21.md
+44-2103 | FEES -- DEPOSIT OF FEES | title44/ch-21.md
+44-2104 | FACTORY BUILT STRUCTURES ADVISORY BOARD | title44/ch-21.md
+44-2105 | DISCIPLINE -- HEARING -- JUDICIAL REVIEW -- REAPPLICATION | title44/ch-21.md
+44-2106 | VIOLATIONS | title44/ch-21.md
+44-2107 | PENALTY PROVISIONS | title44/ch-21.md
+44-2108 | RETAILER -- ADDITIONAL LICENSURE REQUIREMENTS | title44/ch-21.md

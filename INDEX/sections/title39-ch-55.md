@@ -1,0 +1,14 @@
+# Idaho Statutes Title 39, Chapter 55. Clean Indoor Air
+
+section | heading | file
+
+39-5501 | LEGISLATIVE FINDINGS AND INTENT | title39/ch-55.md
+39-5502 | DEFINITIONS | title39/ch-55.md
+39-5503 | PROHIBITIONS -- EXCEPTIONS | title39/ch-55.md
+39-5505 | SMOKING IN ELEVATORS PROHIBITED | title39/ch-55.md
+39-5506 | RESPONSIBILITIES OF EMPLOYERS | title39/ch-55.md
+39-5507 | VIOLATIONS | title39/ch-55.md
+39-5508 | POSTING OF SIGNS | title39/ch-55.md
+39-5509 | OTHER STATUTES NOT AFFECTED | title39/ch-55.md
+39-5510 | SMOKING ON BUSES | title39/ch-55.md
+39-5511 | LOCAL PROVISIONS | title39/ch-55.md

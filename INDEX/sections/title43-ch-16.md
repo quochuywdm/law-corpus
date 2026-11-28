@@ -1,0 +1,11 @@
+# Idaho Statutes Title 43, Chapter 16. Purchase of State Lands by Irrigation Districts
+
+section | heading | file
+
+43-1601 | POWER TO PURCHASE | title43/ch-16.md
+43-1602 | RESOLUTION TO PURCHASE -- PAYMENT | title43/ch-16.md
+43-1603 | APPRAISEMENT -- SALE -- CONSTRUCTION WORK DEFINED -- ASSESSMENT OF INITIAL COSTS | title43/ch-16.md
+43-1604 | APPRAISAL OF IMPROVEMENTS | title43/ch-16.md
+43-1605 | CONTRACTS PLEDGED FOR CONSTRUCTION WORK | title43/ch-16.md
+43-1606 | ELECTIONS | title43/ch-16.md
+43-1607 | APPLICATION OF GENERAL LAWS | title43/ch-16.md

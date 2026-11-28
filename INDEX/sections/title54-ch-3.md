@@ -1,0 +1,20 @@
+# Idaho Statutes Title 54, Chapter 3. Architects
+
+section | heading | file
+
+54-301 | SHORT TITLE | title54/ch-3.md
+54-302 | LEGISLATIVE INTENT | title54/ch-3.md
+54-303 | DEFINITIONS | title54/ch-3.md
+54-304 | ARCHITECT'S SEAL | title54/ch-3.md
+54-305 | LICENSE REQUIRED | title54/ch-3.md
+54-306 | EXEMPTIONS | title54/ch-3.md
+54-307 | BOARD -- ORGANIZATION AND MEETINGS | title54/ch-3.md
+54-308 | BOARD -- POWERS | title54/ch-3.md
+54-309 | QUALIFICATIONS FOR LICENSURE | title54/ch-3.md
+54-310 | LICENSE BY ENDORSEMENT OR MUTUAL RECOGNITION AGREEMENT | title54/ch-3.md
+54-311 | TEMPORARY LICENSE | title54/ch-3.md
+54-312 | RENEWAL AND REINSTATEMENT | title54/ch-3.md
+54-313 | FEES | title54/ch-3.md
+54-314 | DISCIPLINE -- INJUNCTION | title54/ch-3.md
+54-315 | CERTAIN ACTS A MISDEMEANOR | title54/ch-3.md
+54-316 | SEVERABILITY | title54/ch-3.md

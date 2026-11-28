@@ -1,0 +1,10 @@
+# Idaho Statutes Title 31, Chapter 29. Uniform Real Property Electronic Recording Act
+
+section | heading | file
+
+31-2901 | SHORT TITLE | title31/ch-29.md
+31-2902 | DEFINITIONS | title31/ch-29.md
+31-2903 | VALIDITY OF ELECTRONIC DOCUMENTS | title31/ch-29.md
+31-2904 | RECORDING OF DOCUMENTS | title31/ch-29.md
+31-2906 | UNIFORMITY OF APPLICATION AND CONSTRUCTION | title31/ch-29.md
+31-2907 | RELATION TO ELECTRONIC SIGNATURES IN GLOBAL AND NATIONAL COMMERCE ACT | title31/ch-29.md

@@ -1,0 +1,7 @@
+# Idaho Statutes Title 62, Chapter 10. Fraudulent Consumption of Gas
+
+section | heading | file
+
+62-1001 | TAMPERING WITH GAS METER OR USING GAS NOT METERED -PENALTY | title62/ch-10.md
+62-1002 | SEARCH WARRANT UPON SUSPECTED VIOLATION OF PRECEDING SECTION | title62/ch-10.md
+62-1003 | RIGHT TO CIVIL ACTION FOR DAMAGES NOT AFFECTED | title62/ch-10.md

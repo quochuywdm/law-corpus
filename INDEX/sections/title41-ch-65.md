@@ -1,0 +1,11 @@
+# Idaho Statutes Title 41, Chapter 65. Coverage for Participants in Clinical Trials
+
+section | heading | file
+
+41-6501 | "ROUTINE PATIENT CARE COSTS" DEFINED | title41/ch-65.md
+41-6502 | REQUIRED COVERAGE | title41/ch-65.md
+41-6503 | RESEARCH INSTITUTIONS | title41/ch-65.md
+41-6504 | LIMITATIONS ON COVERAGE | title41/ch-65.md
+41-6505 | INSURER LIABILITY | title41/ch-65.md
+41-6506 | DEDUCTIBLE, COINSURANCE, AND COPAYMENT REQUIREMENTS | title41/ch-65.md
+41-6507 | CANCELLATION OR NONRENEWAL PROHIBITED | title41/ch-65.md

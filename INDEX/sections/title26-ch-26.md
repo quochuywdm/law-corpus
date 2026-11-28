@@ -1,0 +1,15 @@
+# Idaho Statutes Title 26, Chapter 26. Idaho Interstate Banking Act
+
+section | heading | file
+
+26-2601 | SHORT TITLE | title26/ch-26.md
+26-2602 | STATEMENT OF PURPOSE | title26/ch-26.md
+26-2603 | DEFINITIONS | title26/ch-26.md
+26-2604 | PROHIBITED ACQUISITION | title26/ch-26.md
+26-2605 | ACQUISITION BY OUT-OF-STATE COMPANY | title26/ch-26.md
+26-2606 | REQUIREMENTS FOR ACQUISITION | title26/ch-26.md
+26-2607 | ACQUISITION OF FAILING INSTITUTION | title26/ch-26.md
+26-2608 | CONDITIONS FOR APPROVAL | title26/ch-26.md
+26-2610 | COOPERATIVE AGREEMENTS | title26/ch-26.md
+26-2611 | NO REPEAL BY IMPLICATION | title26/ch-26.md
+26-2612 | SEVERABILITY | title26/ch-26.md

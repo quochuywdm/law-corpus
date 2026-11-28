@@ -1,0 +1,8 @@
+# Idaho Statutes Title 42, Chapter 24. Conformation of Operating Companies to District System
+
+section | heading | file
+
+42-2401 | ADDITIONAL RIGHTS AND POWERS GRANTED IRRIGATION OR CANAL COMPANIES | title42/ch-24.md
+42-2402 | PURPOSES OF ORGANIZATION DETERMINED FROM CHARTER | title42/ch-24.md
+42-2403 | VALIDATION OF PROCEEDINGS UNDER 1921 ACT | title42/ch-24.md
+42-2404 | POWERS VESTED IN STOCKHOLDERS | title42/ch-24.md

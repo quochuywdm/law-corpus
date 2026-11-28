@@ -1,0 +1,10 @@
+# Idaho Statutes Title 32, Chapter 18. Temporary Caregivers and Temporary Care Assistance Programs
+
+section | heading | file
+
+32-1801 | DELEGATION OF PARENTAL POWERS | title32/ch-18.md
+32-1802 | RETENTION OF PARENTAL RIGHTS | title32/ch-18.md
+32-1803 | REIMBURSEMENT OF TEMPORARY CAREGIVER | title32/ch-18.md
+32-1804 | DISCLOSURE OF TEMPORARY CARE ASSISTANCE PROGRAM | title32/ch-18.md
+32-1805 | TEMPORARY CARE ASSISTANCE PROGRAM REQUIREMENTS | title32/ch-18.md
+32-1806 | STATUTORY CONSTRUCTION | title32/ch-18.md

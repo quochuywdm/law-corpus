@@ -1,0 +1,10 @@
+# Idaho Statutes Title 48, Chapter 21. Stop Harms From Addictive Social Media Act
+
+section | heading | file
+
+48-2101 | SHORT TITLE | title48/ch-21.md
+48-2102 | DEFINITIONS | title48/ch-21.md
+48-2103 | AGE ESTIMATION AND IDENTIFICATION OF CHILDREN | title48/ch-21.md
+48-2104 | LIMITATIONS AND REQUIREMENTS FOR SOCIAL MEDIA ACCOUNTS FOR CHILDREN | title48/ch-21.md
+48-2105 | REMEDIES AND ENFORCEMENT | title48/ch-21.md
+48-2106 | EXCLUSIONS -- WAIVER PROHIBITED | title48/ch-21.md

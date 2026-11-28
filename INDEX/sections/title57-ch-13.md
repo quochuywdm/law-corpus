@@ -1,0 +1,11 @@
+# Idaho Statutes Title 57, Chapter 13. Forest Reserve and Mining Impact Funds
+
+section | heading | file
+
+57-1301 | APPORTIONMENT OF FOREST RESERVE FUNDS | title57/ch-13.md
+57-1302 | RECORDS OF COUNTY AUDITOR | title57/ch-13.md
+57-1303 | COUNTY APPORTIONMENT OF FOREST RESERVE FUNDS | title57/ch-13.md
+57-1304 | USE OF SUCH MONEYS | title57/ch-13.md
+57-1305 | SCHOOL DISTRICTS TO KEEP RECORDS AND REPORT | title57/ch-13.md
+57-1306 | IMPACT FUNDS | title57/ch-13.md
+57-1307 | DISTRIBUTION OF REVENUES | title57/ch-13.md

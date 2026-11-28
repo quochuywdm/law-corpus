@@ -1,0 +1,12 @@
+# Idaho Statutes Title 39, Chapter 5. Aquifer Protection Districts
+
+section | heading | file
+
+39-501 | PURPOSE | title39/ch-5.md
+39-502 | GOVERNING BOARD | title39/ch-5.md
+39-503 | AQUIFER PROTECTION DISTRICT AUTHORIZED | title39/ch-5.md
+39-504 | PETITIONS -- ELECTIONS -- MODIFICATION -- DISSOLUTION -- AUTHORITY | title39/ch-5.md
+39-505 | GOVERNANCE -- POWERS AND DUTIES | title39/ch-5.md
+39-506 | POWERS NOT GRANTED | title39/ch-5.md
+39-507 | POLICY AND BUDGET ADVISORY COMMITTEE | title39/ch-5.md
+39-508 | AQUIFER PROTECTION DISTRICT FUNDS -- FEES -- BUDGET | title39/ch-5.md

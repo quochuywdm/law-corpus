@@ -1,0 +1,9 @@
+# Idaho Statutes Title 44, Chapter 9. Employment Contracts
+
+section | heading | file
+
+44-901 | ANTI-UNION CONTRACTS PROHIBITED | title44/ch-9.md
+44-902 | CONTRACTS RESTRICTING BOARD AND LODGING PROHIBITED | title44/ch-9.md
+44-903 | POLYGRAPH TESTS PROHIBITED | title44/ch-9.md
+44-904 | POLYGRAPH TESTS -- EXCLUSIONS | title44/ch-9.md
+44-905 | FRANCHISE AGREEMENTS -- EMPLOYMENT STATUS | title44/ch-9.md

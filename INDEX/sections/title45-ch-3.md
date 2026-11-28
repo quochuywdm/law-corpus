@@ -1,0 +1,21 @@
+# Idaho Statutes Title 45, Chapter 3. Liens in Crops
+
+section | heading | file
+
+45-301 | PURPOSE AND SCOPE | title45/ch-3.md
+45-302 | DEFINITIONS | title45/ch-3.md
+45-303 | FARM LABORER'S LIEN | title45/ch-3.md
+45-304 | SEED LIEN | title45/ch-3.md
+45-307 | ATTACHMENT OF LIEN | title45/ch-3.md
+45-308 | NOTICE OF CLAIM OF LIEN | title45/ch-3.md
+45-308A | AMENDMENT OR ASSIGNMENT OF NOTICE | title45/ch-3.md
+45-309 | CIVIL PENALTY FOR FALSE CLAIM | title45/ch-3.md
+45-310 | DURATION OF LIEN | title45/ch-3.md
+45-311 | DUTY TO RELEASE UPON SATISFACTION | title45/ch-3.md
+45-312 | LIST OF LIENS IN FARM CROPS | title45/ch-3.md
+45-313 | LIEN SEARCH | title45/ch-3.md
+45-314 | WHEN BUYER TAKES FREE OF LIEN | title45/ch-3.md
+45-315 | DUTY OF BUYER | title45/ch-3.md
+45-316 | ADMINISTRATIVE RULEMAKING | title45/ch-3.md
+45-317 | EFFECTIVE DATE AND TRANSITION | title45/ch-3.md
+45-318 | APPLICABILITY OF UNIFORM COMMERCIAL CODE | title45/ch-3.md

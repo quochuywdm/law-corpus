@@ -1,0 +1,8 @@
+# Idaho Statutes Title 18, Chapter 73. Civil Rights
+
+section | heading | file
+
+18-7301 | FREEDOM FROM DISCRIMINATION CONSTITUTES A CIVIL RIGHT | title18/ch-73.md
+18-7301A | FREEDOM OF CHOICE IN TREATMENT | title18/ch-73.md
+18-7302 | DEFINITIONS | title18/ch-73.md
+18-7303 | DENIAL OF RIGHT TO WORK OR ACCOMMODATIONS A MISDEMEANOR | title18/ch-73.md

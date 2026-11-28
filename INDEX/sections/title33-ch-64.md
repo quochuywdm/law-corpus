@@ -1,0 +1,9 @@
+# Idaho Statutes Title 33, Chapter 64. Extended Learning Opportunities
+
+section | heading | file
+
+33-6401 | EXTENDED LEARNING OPPORTUNITIES | title33/ch-64.md
+33-6402 | CREDIT FOR EXTENDED LEARNING OPPORTUNITIES -- POLICIES | title33/ch-64.md
+33-6403 | POLICIES AND PROCEDURES -- AGREEMENT TO REQUIREMENTS | title33/ch-64.md
+33-6404 | CREDIT FOR PRIOR KNOWLEDGE | title33/ch-64.md
+33-6405 | RULEMAKING AUTHORITY | title33/ch-64.md

@@ -1,0 +1,12 @@
+# Idaho Statutes Title 61, Chapter 18. Wildfire Standard of Care Act
+
+section | heading | file
+
+61-1801 | SHORT TITLE | title61/ch-18.md
+61-1802 | LEGISLATIVE INTENT | title61/ch-18.md
+61-1803 | WILDFIRE MITIGATION PLANS | title61/ch-18.md
+61-1804 | COMMISSION REVIEW OF WILDFIRE MITIGATION PLANS | title61/ch-18.md
+61-1805 | EFFECT OF WILDFIRE MITIGATION PLANS | title61/ch-18.md
+61-1806 | LIABILITY | title61/ch-18.md
+61-1807 | DENIAL OF ACCESS TO RIGHTS-OF-WAY | title61/ch-18.md
+61-1808 | EXCLUSIVE REMEDY | title61/ch-18.md

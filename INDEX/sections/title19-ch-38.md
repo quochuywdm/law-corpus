@@ -1,0 +1,11 @@
+# Idaho Statutes Title 19, Chapter 38. Disposal of Property Illegally Held by Defendant
+
+section | heading | file
+
+19-3801 | DISPOSAL OF STOLEN PROPERTY | title19/ch-38.md
+19-3802 | ORDER FOR DELIVERY | title19/ch-38.md
+19-3803 | DELIVERY TO OWNER | title19/ch-38.md
+19-3804 | COURT MAY ORDER DELIVERY | title19/ch-38.md
+19-3805 | DELIVERY TO COUNTY TREASURER | title19/ch-38.md
+19-3806 | RECEIPT FOR PROPERTY TAKEN FROM DEFENDANT | title19/ch-38.md
+19-3807 | CONFISCATION OF FIREARMS, EXPLOSIVES OR CONTRABAND UPON CONVICTION | title19/ch-38.md

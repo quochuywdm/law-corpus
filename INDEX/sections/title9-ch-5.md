@@ -1,0 +1,12 @@
+# Idaho Statutes Title 9, Chapter 5. Indispensable Evidence -- Statute of Frauds
+
+section | heading | file
+
+9-501 | PERJURY AND TREASON | title9/ch-5.md
+9-502 | WILLS TO BE IN WRITING | title9/ch-5.md
+9-503 | TRANSFERS OF REAL PROPERTY TO BE IN WRITING | title9/ch-5.md
+9-504 | EXCEPTIONS TO PRECEDING SECTION | title9/ch-5.md
+9-505 | CERTAIN AGREEMENTS TO BE IN WRITING | title9/ch-5.md
+9-506 | ORIGINAL OBLIGATIONS -- WRITING NOT NEEDED | title9/ch-5.md
+9-507 | REPRESENTATIONS OF CREDIT TO BE IN WRITING | title9/ch-5.md
+9-508 | REAL ESTATE COMMISSION CONTRACTS TO BE IN WRITING | title9/ch-5.md

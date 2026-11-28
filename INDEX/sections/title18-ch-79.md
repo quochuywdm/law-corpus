@@ -1,0 +1,13 @@
+# Idaho Statutes Title 18, Chapter 79. Malicious Harassment
+
+section | heading | file
+
+18-7901 | PURPOSE | title18/ch-79.md
+18-7902 | MALICIOUS HARASSMENT DEFINED -- PROHIBITED | title18/ch-79.md
+18-7903 | PENALTIES -- CRIMINAL AND CIVIL | title18/ch-79.md
+18-7904 | EFFECT OF INVALIDITY OF PART OF THIS ACT | title18/ch-79.md
+18-7905 | STALKING IN THE FIRST DEGREE | title18/ch-79.md
+18-7906 | STALKING IN THE SECOND DEGREE | title18/ch-79.md
+18-7907 | ACTION FOR PROTECTION | title18/ch-79.md
+18-7908 | EX PARTE TEMPORARY PROTECTION ORDER | title18/ch-79.md
+18-7909 | FEES WAIVED | title18/ch-79.md

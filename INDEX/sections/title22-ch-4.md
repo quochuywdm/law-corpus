@@ -1,0 +1,17 @@
+# Idaho Statutes Title 22, Chapter 4. Pure Seed Law
+
+section | heading | file
+
+22-413 | STATEWIDE JURISDICTION AND PREEMPTION | title22/ch-4.md
+22-414 | DEFINITIONS | title22/ch-4.md
+22-415 | LABEL REQUIREMENTS -- AGRICULTURAL, VEGETABLE, FLOWER, TREE AND SHRUB SEEDS | title22/ch-4.md
+22-416 | PROHIBITIONS | title22/ch-4.md
+22-417 | EXEMPTIONS | title22/ch-4.md
+22-418 | DUTIES AND AUTHORITY OF DIRECTOR | title22/ch-4.md
+22-419 | RECORDS | title22/ch-4.md
+22-420 | SEIZURE | title22/ch-4.md
+22-421 | VIOLATIONS, PROSECUTIONS AND PENALTIES | title22/ch-4.md
+22-421A | INJUNCTION | title22/ch-4.md
+22-434 | SEED DEALER'S LICENSE | title22/ch-4.md
+22-435 | STATE SEED ADVISORY BOARD | title22/ch-4.md
+22-436 | SEED ARBITRATION | title22/ch-4.md
