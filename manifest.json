@@ -1,0 +1,11 @@
+{
+  "jurisdiction": "uk",
+  "title": "U.K. law",
+  "built": "2026-11-28T17:24:41Z",
+  "source": "https://www.legislation.gov.uk (via github.com/legalize-dev/legalize-uk), Open Government Licence v3.0",
+  "documents": 3481,
+  "sections": 339740,
+  "files": 6848,
+  "skipped": 532,
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0."
+}
