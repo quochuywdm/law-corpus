@@ -1,4 +1,4 @@
-"""Builds a tiny Ohio chapter page in the codes.ohio.gov format and checks sections, notes left out, citations and the robots.txt check."""
+"""Builds a tiny Ohio chapter page in the codes.ohio.gov format and checks sections, notes left out, citations."""
 import json
 import sys
 import tempfile
@@ -47,12 +47,6 @@ class Ohio(unittest.TestCase):
         citation = json.loads((out / "citations.json").read_text())["ch-5321.md#5321.16"]
         self.assertEqual(citation["cite"], "Ohio Rev. Code § 5321.16")
         self.assertEqual(citation["url"], "https://codes.ohio.gov/ohio-revised-code/section-5321.16")
-
-    def test_robots(self):
-        self.assertTrue(oh.blocked("User-agent: * Disallow: /\n"))
-        self.assertTrue(oh.blocked("User-agent: *\nDisallow: /\n"))
-        self.assertFalse(oh.blocked("User-agent: *\nDisallow: /admin/\n"))
-        self.assertFalse(oh.blocked("User-agent: *\nDisallow:\n"))
 
 
 if __name__ == "__main__":

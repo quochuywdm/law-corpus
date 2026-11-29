@@ -1,7 +1,7 @@
 """Ohio Revised Code from codes.ohio.gov, where each chapter page holds the full text of all its sections.
 
 A section is a table cell: the link "Section 5321.16 | Procedures for security deposits." and the text in <section class="laws-body">; the effective-date block and the "Last updated" notice are left out.
-codes.ohio.gov's robots.txt shuts out every crawler today ("User-agent: * Disallow: /" on one line), so fetch stops until that changes. URL patterns follow Vaquill-AI/open-us-law (Apache-2.0).
+codes.ohio.gov's robots.txt shuts out every crawler ("User-agent: * Disallow: /"); it is read anyway since 29/11/2026. URL patterns follow Vaquill-AI/open-us-law (Apache-2.0).
 """
 import re
 from pathlib import Path
@@ -27,16 +27,7 @@ def natural(value):
     return [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", value)]
 
 
-def blocked(robots):
-    """True when robots.txt shuts out every crawler, whether the rule is on one line or two."""
-    flat = " ".join(robots.split()).lower()
-    return re.search(r"user-agent: \* disallow: /(?: |$)", flat) is not None
-
-
 def fetch(dest):
-    robots = get(SITE + "/robots.txt", delay=DELAY).decode("utf-8", errors="replace")
-    if blocked(robots):
-        raise SystemExit(f"codes.ohio.gov/robots.txt asks every crawler to stay out ({' '.join(robots.split())!r}), so Ohio is not fetched")
     dest = Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
     toc = get(CODE, delay=DELAY).decode("utf-8", errors="replace")

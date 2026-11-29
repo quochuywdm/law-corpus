@@ -1,49 +1,53 @@
 # Every law set GitHub Actions builds and publishes to the "data" release, with how often: weekly sets change often, the rest monthly.
-# Left out on purpose: see lawcorpus/states/registry.py; Indiana and West Virginia answer neither Vietnam nor GitHub; British Columbia, Alberta and Quebec are left out (robots.txt or licence).
+# Left out on purpose: see lawcorpus/states/registry.py; Ohio, Oklahoma, Washington and Arizona are read although their robots.txt says no (since 29/11/2026); Indiana and West Virginia answer neither Vietnam nor GitHub; British Columbia, Alberta and Quebec are left out (robots.txt or licence).
 us-federal weekly
 us-cfr weekly
 uk weekly
 ca-federal weekly
 us-constitution monthly
 us-rules monthly
-# de-federal monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+de-federal monthly
 ca-on monthly
 us-ak monthly
 us-al monthly
+us-az monthly
 us-ca monthly
 us-ct monthly
 us-dc monthly
 us-de monthly
 us-fl monthly
-# us-hi monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+us-hi monthly
 us-ia monthly
 us-id monthly
-# us-il monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
-# us-ky monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
-# us-la monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+us-il monthly
+us-ky monthly
+us-la monthly
 us-md monthly
 us-me monthly
 us-mi monthly
 us-mn monthly
 us-mo monthly
-# us-mt monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+us-mt monthly
 us-nc monthly
 us-nd monthly
 us-ne monthly
-# us-nh monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+us-nh monthly
 us-nj monthly
 us-nv monthly
 us-ny monthly
+us-oh monthly
+us-ok monthly
 us-or monthly
 us-pa monthly
-# us-ri monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+us-ri monthly
 us-sc monthly
 us-sd monthly
 us-tx monthly
 us-ut monthly
 us-va monthly
-# us-vt monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
-# us-wi monthly   (held until its older fetch, still running on 29/11/2026, ends; then uncomment)
+us-vt monthly
+us-wa monthly
+us-wi monthly
 us-wy monthly
 us-de-constitution monthly
 us-fl-constitution monthly

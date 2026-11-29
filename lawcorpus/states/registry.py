@@ -7,14 +7,9 @@ UNAVAILABLE = {
     "tn": "official code only on LexisNexis; a public records suit for an electronic copy failed in 2024",
     "ar": "LexisNexis is the official publisher; the free code is for non-commercial use",
     "ms": "the state says its laws are copyrighted (Miss. Code § 1-1-9)",
-    "wa": "the Statute Law Committee claims copyright and asks commercial users to contact it",
     "ma": "terms allow only fair use of material the General Court owns",
-    "az": "all rights reserved, and robots.txt asks for 120 seconds between requests",
     "co": "Colo. Rev. Stat. § 2-5-115 reserves copyright to the state",
     "nm": "NMOneSource belongs to the Compilation Commission, terms not checked",
-    # oh.py is kept for the day this changes.
-    "oh": "codes.ohio.gov's robots.txt is Disallow: / for every crawler",
-    "ok": "oscn.net's and oklegislature.gov's robots.txt are Disallow: / for every crawler",
     "ks": "kslegislature.gov prints a Revisor of Statutes copyright notice under each statute, and ksrevisor.gov answers with a bot check",
 }
 
