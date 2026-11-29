@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-AGENT = "law-corpus/1.0 (+https://github.com/zauberberglab/law-corpus)"
+AGENT = "law-corpus/1.0 (+https://github.com/quochuywdm/law-corpus)"
 LIMIT = 3 * 1024 * 1024
 
 

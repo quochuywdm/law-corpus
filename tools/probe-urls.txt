@@ -1,6 +1,11 @@
 # state URL: pages fetched from a GitHub (US) machine, for writing builders of states that block other countries.
-la https://legis.la.gov/legis/Laws_Toc.aspx?folder=75
-la https://legis.la.gov/legis/Laws_Toc.aspx?folder=83
-la https://legis.la.gov/legis/Laws_Toc.aspx?folder=100
-la https://legis.la.gov/legis/LawSearch.aspx
-ct https://www.cga.ct.gov/current/pub/titles.htm
+ma https://malegislature.gov/api/swagger/docs/v1
+ma https://malegislature.gov/api/Parts
+ma https://malegislature.gov/api/Chapters
+ma https://malegislature.gov/api/Chapters/151B
+ma https://malegislature.gov/api/Chapters/151B/Sections/4
+ma https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B
+ma https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B/Section4
+oh https://codes.ohio.gov/ohio-revised-code
+oh https://codes.ohio.gov/ohio-revised-code/title-41
+oh https://codes.ohio.gov/ohio-revised-code/chapter-4112
