@@ -9,7 +9,6 @@ UNAVAILABLE = {
     "ms": "the state says its laws are copyrighted (Miss. Code § 1-1-9)",
     "co": "Colo. Rev. Stat. § 2-5-115 reserves copyright to the state",
     "nm": "NMOneSource belongs to the Compilation Commission, terms not checked",
-    "ks": "kslegislature.gov prints a Revisor of Statutes copyright notice under each statute, and ksrevisor.gov answers with a bot check",
 }
 
 

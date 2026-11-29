@@ -20,6 +20,7 @@ us-hi monthly
 us-ia monthly
 us-id monthly
 us-il monthly
+us-ks monthly
 us-ky monthly
 us-la monthly
 us-md monthly
