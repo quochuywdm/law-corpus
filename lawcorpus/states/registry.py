@@ -7,7 +7,7 @@ UNAVAILABLE = {
     "tn": "official code only on LexisNexis; a public records suit for an electronic copy failed in 2024",
     "ar": "LexisNexis is the official publisher; the free code is for non-commercial use",
     "ms": "the state says its laws are copyrighted (Miss. Code § 1-1-9)",
-    "co": "Colo. Rev. Stat. § 2-5-115 reserves copyright to the state",
+    "co": "waits for Quoc Huy: C.R.S. 2-5-118 asks anyone who republishes the statutes to send the Committee on Legal Services a statement first (no copyright or fee since 4 March 2016); the builder is ready in co.py",
     "nm": "the only official copy is NMOneSource, which sits behind DataDome bot protection (checked from GitHub 29/11/2026)",
 }
 
