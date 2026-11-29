@@ -7,7 +7,6 @@ UNAVAILABLE = {
     "tn": "official code only on LexisNexis; a public records suit for an electronic copy failed in 2024",
     "ar": "LexisNexis is the official publisher; the free code is for non-commercial use",
     "ms": "the state says its laws are copyrighted (Miss. Code § 1-1-9)",
-    "ma": "terms allow only fair use of material the General Court owns",
     "co": "Colo. Rev. Stat. § 2-5-115 reserves copyright to the state",
     "nm": "NMOneSource belongs to the Compilation Commission, terms not checked",
     "ks": "kslegislature.gov prints a Revisor of Statutes copyright notice under each statute, and ksrevisor.gov answers with a bot check",

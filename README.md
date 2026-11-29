@@ -25,7 +25,7 @@ Only statutes are included, not regulations or statutory instruments, except for
 
 States left out, and why, are listed in `lawcorpus/states/registry.py`.
 
-Ohio, Oklahoma and Washington are read although their sites' robots.txt asks crawlers to stay out, and Arizona without the 120 seconds between requests its robots.txt asks for (since 29/11/2026). Pages are still fetched one or two at a time with a pause between them, and no bot check is ever bypassed.
+Ohio, Oklahoma and Washington are read although their sites' robots.txt asks crawlers to stay out, Arizona without the 120 seconds between requests its robots.txt asks for, and Massachusetts from its public API although its site terms allow only fair use (since 29/11/2026). Pages are still fetched one or two at a time with a pause between them, and no bot check is ever bypassed.
 
 ## Format of a data branch
 
