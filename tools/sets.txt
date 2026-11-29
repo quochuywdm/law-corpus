@@ -57,4 +57,4 @@ us-tx-constitution monthly
 us-va-constitution monthly
 us-wy-constitution monthly
 vn-phapdien monthly
-vn-vbpl monthly
+# vn-vbpl monthly   (vbpl.vn answers GitHub's US machines with 403 since 29/11/2026, so it is built from Vietnam; see README)
