@@ -7,7 +7,7 @@ import json
 import re
 from pathlib import Path
 
-from ..fmt import Corpus, Section
+from ..fmt import Corpus, Group, Section
 from .common import get, text, title_case
 
 SITE = "https://app.leg.wa.gov/RCW/"
@@ -87,6 +87,10 @@ def parse(page):
         rest = chunk[caption.end():] if caption else chunk
         stop = HISTORY.search(rest)
         lines = body_lines(rest[:stop.start()] if stop else rest)
+        # Part headings sit at anchors like 26.26A.09999 with no caption; they become headings, not sections.
+        if not heading and lines and len(lines) <= 3:
+            items.append(Group(". ".join(title_case(line) if line.isupper() else line for line in lines)))
+            continue
         if GONE.match(heading) and not lines:
             continue
         if not lines:

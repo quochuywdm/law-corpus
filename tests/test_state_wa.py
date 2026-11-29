@@ -1,4 +1,4 @@
-"""Builds a tiny RCW chapter in the app.leg.wa.gov full-chapter format and checks sections, history left out, two versions of one section and citations."""
+"""Builds a tiny RCW chapter in the app.leg.wa.gov full-chapter format and checks sections, a part heading, history left out, two versions of one section and citations."""
 import json
 import sys
 import tempfile
@@ -18,7 +18,8 @@ def block(sid, caption, paragraphs):
             "<div style=\"margin-top:0.25in;\"><h3>NOTES:</h3></div><div><div>Severability—1993 c 69: See note.</div></div>")
 
 
-PAGE = ("<html><body>" + block("49.60.180", "Unfair practices of employers.", ["It is an unfair practice for any employer:", "(1) To refuse to hire any person because of age."])
+PART = "<a name='49.60.09999' ></a><div><div>ARTICLE 1</div><div>GENERAL PROVISIONS</div></div>"
+PAGE = ("<html><body>" + PART + block("49.60.180", "Unfair practices of employers.", ["It is an unfair practice for any employer:", "(1) To refuse to hire any person because of age."])
         + block("49.60.230", "Complaint may be filed. <span style=\"font-style:italic;\">(Effective until July 1, 2027.)</span>", ["(1) Who may file a complaint."])
         + block("49.60.230", "Complaint may be filed. <span style=\"font-style:italic;\">(Effective July 1, 2027.)</span>", ["(1) Who may file a complaint, later version."])
         + "</body></html>")
@@ -38,6 +39,8 @@ class Washington(unittest.TestCase):
         self.assertIn("## § 49.60.180 — Unfair practices of employers", text)
         self.assertIn("(1) To refuse to hire any person because of age.", text)
         self.assertNotIn("2020 c 52", text)
+        self.assertIn("**Article 1. General Provisions**", text)
+        self.assertNotIn("49.60.09999", text)
         self.assertNotIn("Severability", text)
         self.assertIn("## § 49.60.230 (2) — Complaint may be filed. (Effective July 1, 2027.)", text)
         citation = json.loads((out / "citations.json").read_text())["ch-49.60.md#49.60.180"]
