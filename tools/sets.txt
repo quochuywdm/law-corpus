@@ -57,3 +57,4 @@ us-tx-constitution monthly
 us-va-constitution monthly
 us-wy-constitution monthly
 vn-phapdien monthly
+vn-vbpl monthly
