@@ -1,14 +1,4 @@
 # state URL: pages fetched from a GitHub (US) machine, for writing builders of states that block other countries.
-co https://content.leg.colorado.gov/
-co https://leg.colorado.gov/colorado-revised-statutes
-in https://iga.in.gov/ic/2026/2026-Indiana-Code-html.zip
-in https://iga.in.gov/ic/2025/2025-Indiana-Code-html.zip
-wv https://code.wvlegislature.gov/
-wv https://code.wvlegislature.gov/wvcodeentire.htm
-wv https://code.wvlegislature.gov/21-5-1/
-nm https://nmonesource.com/nmos/nmsa/en/nav_date.do
-nm https://nmonesource.com/
-ny https://www.nysenate.gov/legislation/laws/CONSOLIDATED
-ny https://www.nysenate.gov/legislation/laws/LAB
-ny https://www.nysenate.gov/legislation/laws/LAB/296
-ny https://legislation.nysenate.gov/api/3/laws/LAB/296
+co https://content.leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download
+co https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes
+co https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes-data

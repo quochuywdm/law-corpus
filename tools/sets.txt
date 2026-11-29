@@ -6,7 +6,7 @@ uk weekly
 ca-federal weekly
 us-constitution monthly
 us-rules monthly
-de-federal monthly
+# de-federal monthly   (gesetze-im-internet.de does not answer GitHub's machines (connect timeout, 29/11/2026), so it is built from Vietnam; the Mac mini copy of 28/11/2026 stays installed)
 ca-on monthly
 us-ak monthly
 us-al monthly
