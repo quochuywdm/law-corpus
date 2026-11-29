@@ -1,5 +1,5 @@
 # Every law set GitHub Actions builds and publishes to the "data" release, with how often: weekly sets change often, the rest monthly.
-# Left out on purpose: see lawcorpus/states/registry.py; Ohio, Oklahoma, Washington and Arizona are read although their robots.txt says no, and Massachusetts although its terms allow only fair use (since 29/11/2026); Indiana and West Virginia answer neither Vietnam nor GitHub; British Columbia, Alberta and Quebec are left out (robots.txt or licence).
+# Left out on purpose: see lawcorpus/states/registry.py; Ohio, Oklahoma, Washington and Arizona are read although their robots.txt says no, and Massachusetts although its terms allow only fair use (since 29/11/2026); Indiana (691-byte app page instead of the zip) and West Virginia (no connection) answer neither Vietnam nor GitHub, checked again 29/11/2026; New York waits for NY_API_KEY, since www.nysenate.gov answers GitHub with 403; British Columbia, Alberta and Quebec are left out (robots.txt or licence).
 us-federal weekly
 us-cfr weekly
 uk weekly

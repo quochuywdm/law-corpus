@@ -8,7 +8,7 @@ UNAVAILABLE = {
     "ar": "LexisNexis is the official publisher; the free code is for non-commercial use",
     "ms": "the state says its laws are copyrighted (Miss. Code § 1-1-9)",
     "co": "Colo. Rev. Stat. § 2-5-115 reserves copyright to the state",
-    "nm": "NMOneSource belongs to the Compilation Commission, terms not checked",
+    "nm": "the only official copy is NMOneSource, which sits behind DataDome bot protection (checked from GitHub 29/11/2026)",
 }
 
 
