@@ -5,6 +5,7 @@ The API does not say which Title holds a chapter, so the page links (/Laws/Gener
 """
 import json
 import re
+import urllib.parse
 from pathlib import Path
 
 from ..fmt import Corpus, Section
@@ -73,12 +74,18 @@ def fetch(dest, workers=3):
             info = json.loads(info_file.read_text())
             if info.get("IsRepealed"):
                 return
-            for section in info.get("Sections") or []:
-                target = folder / f"{section['Code']}.json"
-                if not target.exists():
-                    target.write_text(json.dumps(get_json(f"{API}/Chapters/{code}/Sections/{section['Code']}/")))
         except Exception as error:
             print(f"chapter {code}: {error}")
+            return
+        # Some codes are groups like "6, 6A" or "35A to 35C"; they are quoted in the URL, and one failing section never stops the rest of the chapter.
+        for section in info.get("Sections") or []:
+            target = folder / f"{section['Code']}.json"
+            if target.exists():
+                continue
+            try:
+                target.write_text(json.dumps(get_json(f"{API}/Chapters/{code}/Sections/{urllib.parse.quote(section['Code'], safe='')}/")))
+            except Exception as error:
+                print(f"chapter {code} section {section['Code']}: {error}")
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         list(pool.map(one_chapter, chapters))

@@ -68,6 +68,8 @@ jobs:
         run: |
           set -o pipefail
           status=0
+          # A marker restored from an earlier run's cache is dropped first, so only this run decides whether the fetch is unfinished.
+          rm -f src/INCOMPLETE
           timeout 290m python3 -u fetch.py "${{ matrix.code }}" src 2>&1 | tee fetch.log || status=$?
           if [ "$status" = 124 ]; then echo "time budget reached, going on in another run" | tee -a fetch.log; mkdir -p src; echo "time budget" > src/INCOMPLETE; status=0; fi
           if [ -f src/INCOMPLETE ]; then echo "incomplete=true" >> "$GITHUB_OUTPUT"; fi

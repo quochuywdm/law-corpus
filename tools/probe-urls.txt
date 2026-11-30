@@ -1,4 +1,4 @@
 # state URL: pages fetched from a GitHub (US) machine, for writing builders of states that block other countries.
-co https://content.leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download
-co https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes
-co https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes-data
+wi https://docs.legis.wisconsin.gov/statutes/statutes
+wi https://docs.legis.wisconsin.gov/statutes/statutes/106
+wi https://docs.legis.wisconsin.gov/robots.txt
