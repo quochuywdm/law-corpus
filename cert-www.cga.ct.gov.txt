@@ -1,0 +1,77 @@
+Connecting to 159.247.160.63
+depth=0 CN=*.cga.ct.gov
+verify error:num=20:unable to get local issuer certificate
+verify return:1
+depth=0 CN=*.cga.ct.gov
+verify error:num=21:unable to verify the first certificate
+verify return:1
+depth=0 CN=*.cga.ct.gov
+verify return:1
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN=*.cga.ct.gov
+   i:C=US, ST=Arizona, L=Scottsdale, O=GoDaddy.com, Inc., OU=http://certs.godaddy.com/repository/, CN=Go Daddy Secure Certificate Authority - G2
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Dec 16 14:50:57 2025 GMT; NotAfter: Jan 17 14:50:57 2027 GMT
+-----BEGIN CERTIFICATE-----
+MIIGijCCBXKgAwIBAgIJAO5PtyWCb7gNMA0GCSqGSIb3DQEBCwUAMIG0MQswCQYD
+VQQGEwJVUzEQMA4GA1UECBMHQXJpem9uYTETMBEGA1UEBxMKU2NvdHRzZGFsZTEa
+MBgGA1UEChMRR29EYWRkeS5jb20sIEluYy4xLTArBgNVBAsTJGh0dHA6Ly9jZXJ0
+cy5nb2RhZGR5LmNvbS9yZXBvc2l0b3J5LzEzMDEGA1UEAxMqR28gRGFkZHkgU2Vj
+dXJlIENlcnRpZmljYXRlIEF1dGhvcml0eSAtIEcyMB4XDTI1MTIxNjE0NTA1N1oX
+DTI3MDExNzE0NTA1N1owFzEVMBMGA1UEAwwMKi5jZ2EuY3QuZ292MIIBIjANBgkq
+hkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1EX2AlVJ5SQMg/3wnb9+Z9n+Qi/4RRte
+owHu0UgWHBgNCBUGHgF6BKA7ws9twvYZSzq4Ok5xqELrrp7xh+IQLwupOaTXmBWv
+6dHjF9QDgGlII9335/0tDkZIyhrk8MStjQGlQ6tb/ABzsIfnbkPq4zSqbTJw46ME
+V0WsqD8fyGamoBk2vcB8qy3luKeMqUqCRoiXaLlQB2Ed9P9Rc7Yx8cdhCeeOAioU
+pmwOQ3twfNueoB5esL+0e6+kRzzTOPr4XZ0oyJm74tqOlbpUIZWQZ1ushQfB37E+
+C7u23NFsEgFaWUIgig3ocW8mizo8rT/8TNfbkr33KCcrX0ih3CAJ9QIDAQABo4ID
+OTCCAzUwDAYDVR0TAQH/BAIwADAdBgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUH
+AwIwDgYDVR0PAQH/BAQDAgWgMDkGA1UdHwQyMDAwLqAsoCqGKGh0dHA6Ly9jcmwu
+Z29kYWRkeS5jb20vZ2RpZzJzMS03MTc0Ni5jcmwwXQYDVR0gBFYwVDAIBgZngQwB
+AgEwSAYLYIZIAYb9bQEHFwEwOTA3BggrBgEFBQcCARYraHR0cDovL2NlcnRpZmlj
+YXRlcy5nb2RhZGR5LmNvbS9yZXBvc2l0b3J5LzB2BggrBgEFBQcBAQRqMGgwJAYI
+KwYBBQUHMAGGGGh0dHA6Ly9vY3NwLmdvZGFkZHkuY29tLzBABggrBgEFBQcwAoY0
+aHR0cDovL2NlcnRpZmljYXRlcy5nb2RhZGR5LmNvbS9yZXBvc2l0b3J5L2dkaWcy
+LmNydDAfBgNVHSMEGDAWgBRAwr0njsw0gzCiM9f7bLPwtCyAzjAjBgNVHREEHDAa
+ggwqLmNnYS5jdC5nb3aCCmNnYS5jdC5nb3YwHQYDVR0OBBYEFH05+ftS+Q+uG/Ih
+i9ugnVi+0SqxMIIBfQYKKwYBBAHWeQIEAgSCAW0EggFpAWcAdQBMY9yY5Zwdq4j2
+Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAZsnpJ2tAAAEAwBGMEQCICg32mrMedCR
+qlImOGzMG9EcDhCuMDnHDv5YIfBEXNvxAiBq65kMDdDNB5ln3LaO93OzHzI5Bd14
+6DwMyfsTLobv5wB1AByfaCzp+vBFaVD4G5aKh93bMhDYTObIsuOCUkrEz1mfAAAB
+myeknpUAAAQDAEYwRAIgPDH+7Z1xI1HhUOzNQZY87p5/3eW6dyU7agIxVxvLSUgC
+IHFDwgW+MbrMvyAFGYyaMJyyiEM3N6694tF9SaVlWHgQAHcAYEyar3p/d18B1Ab8
+kg3ImesLHH34yVIb+voXdzuXi8kAAAGbJ6SgswAABAMASDBGAiEAqXINaEJM5fog
+niTdsOcvhXJByrwCS//lMlGFnQvf9yoCIQDPlOT/k4QfKJO/BUqXntpNwpsJWu9c
+Gd/eje3YC0CNKTANBgkqhkiG9w0BAQsFAAOCAQEAeeCD7ulAeA7r/A5YC7HOHtRP
+bGJrh8fhueHP6ID0FCV0XseGyTgdUMJ1Lw/k0RV8149Kz+GKQ4Th89sRSFV1S/Ha
+VgrMNGGl6GIBdYIp//dTYpaHaiVvmcrD2BFgMPyt2oDHTIP4gHpPK3WfGDUpAfPz
+mQuOleGHj5IO2Prd6GckIgFt4p2OlpvRKN7tOGg7WYcJTqRPx8+0Gp3SJ/OejXMh
+K1BOVvBB8SyXDL8M0fbrpbt5hsDUkZknzYw9hiE4zQvBk1CYlEA3vL8hO4gM0amC
+/TAnqCgSgIOisWuzVQs9i+vJe8t9nsPaKPmKvgmoaAXqltYJxI4vKGpeYwf/hA==
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN=*.cga.ct.gov
+issuer=C=US, ST=Arizona, L=Scottsdale, O=GoDaddy.com, Inc., OU=http://certs.godaddy.com/repository/, CN=Go Daddy Secure Certificate Authority - G2
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 2234 bytes and written 1636 bytes
+Verification error: unable to verify the first certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 21 (unable to verify the first certificate)
+---
+DONE

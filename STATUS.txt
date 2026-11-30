@@ -1,0 +1,4 @@
+wi-robots.txt	200	338	text/plain	https://docs.legis.wisconsin.gov/robots.txt	https://docs.legis.wisconsin.gov/robots.txt
+wi-1.html	200	317929	text/html; charset=utf-8	https://docs.legis.wisconsin.gov/statutes/statutes	https://docs.legis.wisconsin.gov/statutes/statutes
+wi-2.html	200	52664	text/html; charset=utf-8	https://docs.legis.wisconsin.gov/statutes/statutes/106	https://docs.legis.wisconsin.gov/statutes/statutes/106
+wi-3.html	200	338	text/plain	https://docs.legis.wisconsin.gov/robots.txt	https://docs.legis.wisconsin.gov/robots.txt

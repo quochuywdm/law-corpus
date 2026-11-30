@@ -1,0 +1,17 @@
+﻿User-agent: *
+
+# Special features and internal mechanisms
+Disallow: /frame$
+Disallow: /frame/
+Disallow: /scroll/
+Disallow: /feed/
+Disallow: /doc/feed/
+Disallow: /breadcrumbs/
+Disallow: /preferences$
+Disallow: /preferences/
+
+# Search
+Disallow: /search
+
+# LRB Request
+Disallow: /misc/lrb/lrb_reports/lrb_reports_1_3.pdf

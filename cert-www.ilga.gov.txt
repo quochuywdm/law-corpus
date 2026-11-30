@@ -1,0 +1,79 @@
+Connecting to 12.43.67.2
+depth=0 C=US, ST=Illinois, O=Legislative Information System, CN=*.ilga.gov
+verify error:num=20:unable to get local issuer certificate
+verify return:1
+depth=0 C=US, ST=Illinois, O=Legislative Information System, CN=*.ilga.gov
+verify error:num=21:unable to verify the first certificate
+verify return:1
+depth=0 C=US, ST=Illinois, O=Legislative Information System, CN=*.ilga.gov
+verify return:1
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:C=US, ST=Illinois, O=Legislative Information System, CN=*.ilga.gov
+   i:C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV R40
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Jun  8 00:00:00 2026 GMT; NotAfter: Dec 23 23:59:59 2026 GMT
+-----BEGIN CERTIFICATE-----
+MIIG4DCCBUigAwIBAgIRAJiADLhkYneSz1ZlDe82ie4wDQYJKoZIhvcNAQELBQAw
+YDELMAkGA1UEBhMCR0IxGDAWBgNVBAoTD1NlY3RpZ28gTGltaXRlZDE3MDUGA1UE
+AxMuU2VjdGlnbyBQdWJsaWMgU2VydmVyIEF1dGhlbnRpY2F0aW9uIENBIE9WIFI0
+MDAeFw0yNjA2MDgwMDAwMDBaFw0yNjEyMjMyMzU5NTlaMF4xCzAJBgNVBAYTAlVT
+MREwDwYDVQQIEwhJbGxpbm9pczEnMCUGA1UEChMeTGVnaXNsYXRpdmUgSW5mb3Jt
+YXRpb24gU3lzdGVtMRMwEQYDVQQDDAoqLmlsZ2EuZ292MIIBIjANBgkqhkiG9w0B
+AQEFAAOCAQ8AMIIBCgKCAQEA3aBkQpVmvRVuXSF4H8LiowvxsJV+BWCHBW3zaScO
+AeyFrxV7HrlHATHgo7QLusqcz3F1v5kPTcQBY7Pu6shTm/ophRS5gFKt0CqUT7i7
+S180hDa4GSMtnr5DbmSQwPR6BqL25CuEVlMZ64nmCVdv8+sxMBXm1sox1DUyhwzP
+Lz0bSpoU6vmvK0wsgY+mtYI+WgbuXroVZH5yMygSVR6SuLezFB5zgFeEn8GBWjay
+jH/ku3U1GdAH2pizEe4AEodQHAbs5lPahbeSiXqSj87frRfx/UlJqSsirbQCCbuj
+eJMoKlFLwpmv3Z3AfdfpjWhaDjitSdm3nuQqFQBa0BUslQIDAQABo4IDFTCCAxEw
+HwYDVR0jBBgwFoAUe+JJoWC0u+hC5sanVBEcYWRTVdEwHQYDVR0OBBYEFCFRtehC
+hRsIw0fC7pwImvceNk7RMA4GA1UdDwEB/wQEAwIFoDAMBgNVHRMBAf8EAjAAMBMG
+A1UdJQQMMAoGCCsGAQUFBwMBMBMGA1UdIAQMMAowCAYGZ4EMAQICMFQGA1UdHwRN
+MEswSaBHoEWGQ2h0dHA6Ly9jcmwuc2VjdGlnby5jb20vU2VjdGlnb1B1YmxpY1Nl
+cnZlckF1dGhlbnRpY2F0aW9uQ0FPVlI0MC5jcmwwgYQGCCsGAQUFBwEBBHgwdjBP
+BggrBgEFBQcwAoZDaHR0cDovL2NydC5zZWN0aWdvLmNvbS9TZWN0aWdvUHVibGlj
+U2VydmVyQXV0aGVudGljYXRpb25DQU9WUjQwLmNydDAjBggrBgEFBQcwAYYXaHR0
+cDovL29jc3Auc2VjdGlnby5jb20wggGHBgorBgEEAdZ5AgQCBIIBdwSCAXMBcQB3
+ANdtfRDRp/V3wsfpX9cAv/mCyTNaZeHQswFzF8DIxWl3AAABnqfDEJoAAAQDAEgw
+RgIhAMWsVGL7W5bTWQV+r3IZuEihSYDIcpcGqgJZnVdAHTfHAiEAtSCPkaQ3PZZd
+HNQGNwLjEwm6euAUOAndTScmQnq89bUAdgDIo8R/x7OtuTVrAT9qehJt4zpOQ6XG
+RvmXrTl1mR3PmgAAAZ6nww7LAAAEAwBHMEUCIBH9XSyEMEtMOcRAHYueKDbvksk9
+wrO2QQ8EhjZCENjuAiEA30A5ZeWuCV3n2eck1SzKtEKvY51Br+sV+IKka3DSCJIA
+fgCOykcLrN5q86IGsKR6hLdG/h/Gv5U+JeabTuQCSPPG6AAAAZ6nww+kAAgAAAUA
+A3P6wwQDAEcwRQIgN8NuVn+PQ4NWq7Oqoi6jcjIcz8db3cGOCDho8ks2jBMCIQDy
+oagiadJ7TtYaVAGBQ1s83GiFRH7pvJn3CJnB5QVKojAfBgNVHREEGDAWggoqLmls
+Z2EuZ292gghpbGdhLmdvdjANBgkqhkiG9w0BAQsFAAOCAYEATZTisrR2al7SQY5s
+GGYivExEtuXYw4MTZuJlGHMDHs65Wv0X5FBTgSUmOpOWdzVWEC50ve7ybk5yKeUM
+S5ym5DvkPtlqaom60QbKEE5+NW47AF+5UfWSt3SsbkMIO4XRx7lz3L/+VoXcT0B6
+FF5Z2P0vlepNLGmcEg6rsbPuJZbhqL9D0jrPDEIz94nO/jD8UXSEM7srGU7Jv5T/
+56vZ6FDl6155pKuiPtlK9QekAoStUQHH0560ZdDhOzHQF+Ch5s4NIuWvlV71sukC
+Mc9MGetl5pbChvyRtWCmRLL36F7318wj4vMW/aXxZnZEbmGjdl+eZxnXognHAPo5
+xQeAtB0pTLm5s9dDh60Cecut+jSBO3qQbCOB1Djr1RdVU8Z4RgWRa40eXoOK3EvM
+z1zbxjUW0QPCsrSRsqDYqE3cqZtYF1kiCksoRr3v01+vYiy4qiXEY4stSok5rfeD
+JCfqH9ohtqjbIbUs6LBFCOgztR8gehoQv1vO1tQZ/UORmh1r
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=C=US, ST=Illinois, O=Legislative Information System, CN=*.ilga.gov
+issuer=C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV R40
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: ECDH, prime256v1, 256 bits
+---
+SSL handshake has read 2446 bytes and written 2001 bytes
+Verification error: unable to verify the first certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 21 (unable to verify the first certificate)
+---
+DONE
