@@ -21,6 +21,9 @@ ROWS = [
 NEW_YORK = {"url": "https://law.justia.com/codes/new-york/abp/article-1/101/", "state": "NY", "path": "Justia›US Law›US Codes and Statutes›New York Laws›2023 New York Laws›ABP - Abandoned Property›Article 1 - Short Title; Definitions›101 - Short Title.",
             "content": "§ 101.  Short  title.  This chapter shall be known and may be cited as\r\n  the \"Abandoned Property Law.\""}
 
+WHOLE_LAW = {"url": "https://law.justia.com/codes/new-york/etp/", "state": "NY", "path": "Justia›US Law›US Codes and Statutes›New York Laws›2023 New York Laws›ETP - Emergency Tenant Protection Act 576/74",
+             "content": "§ 4. The emergency tenant protection act is hereby enacted to read as follows:\nSection 1. Short title.\n§ 1. Short title. This act shall be known as the\r\n  emergency tenant protection act.\n§ 2. Legislative finding. The legislature hereby finds a public emergency."}
+
 
 def build(code, rows):
     tmp = Path(tempfile.mkdtemp())
@@ -51,6 +54,14 @@ class RegLab(unittest.TestCase):
         self.assertIn("# New York Abandoned Property Law, Article 1 (Short Title; Definitions)", text)
         self.assertIn("## § 101 — Short Title\n\nThis chapter shall be known and may be cited as the \"Abandoned Property Law.\"", text)
         self.assertEqual(json.loads((out / "citations.json").read_text())["abp/article-1.md#101"]["cite"], "N.Y. Abandoned Property Law § 101")
+
+    def test_new_york_whole_law(self):
+        manifest, out = build("ny", [WHOLE_LAW])
+        text = (out / "etp.md").read_text()
+        self.assertIn("# New York Emergency Tenant Protection Act\n", text)
+        self.assertIn("## § 1 — Short title\n\nThis act shall be known as the emergency tenant protection act.", text)
+        self.assertNotIn("hereby enacted", text)
+        self.assertEqual(json.loads((out / "citations.json").read_text())["etp.md#2"]["cite"], "N.Y. Emergency Tenant Protection Act § 2")
 
     def test_registry(self):
         self.assertIsInstance(registry.module("ga"), reglab.State)

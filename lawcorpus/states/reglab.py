@@ -73,6 +73,8 @@ JOINER = re.compile(r"^(?:[-–—]|(?:And )?[Pp]rovided(?:,? (?:further|however
 OPENING = re.compile(r"^\*?\s*(?:§+|Sec\.|Section|Rule)\s*([0-9][0-9A-Za-z.\-]*?)\.(?:\s+|$)(.*)$")
 NOTES_START = re.compile(r"^(History:|ANNOTATIONS$)")
 HISTORY = re.compile(r"^(Init\. Meas\.|Rev\. Stat\.|Pope's Dig|A\.S\.A\.|C\. & M\. Dig|Amended by|Added by|Repealed by|Repealed and|Redesignated|Renumbered by|Transferred by|Acts,? \d|Acts of \d|Code \d{4}|Codes,|Laws,|Laws \d{4}|T\.C\.A\.|Shannon's|As added|As amended|Formerly[: ]|\[Pre-|Ga\. L\.|Sources?:)")
+# "Emergency Tenant Protection Act 576/74" ends in its chapter and year of enactment.
+UNCONSOLIDATED_CHAPTER = re.compile(r"\s*(?:Ch\.\s*)?\d+/\d+(?:\s+\d+/\d+)*\s*$|(?<=Act)\d+/\d+$")
 GONE = re.compile(r"\[?\b(Repealed|Reserved|Expired|Transferred|Renumbered|Superseded|Omitted)\b", re.IGNORECASE)
 
 
@@ -175,6 +177,26 @@ def gone(heading, lines):
     return not lines or (len(lines) <= 2 and bool(GONE.match(lines[0])))
 
 
+def whole_law_sections(content, law_id):
+    """New York's unconsolidated laws that Justia shows as one page, cut at each "§ 4." paragraph; a law with no such paragraph stays one block."""
+    sections = []
+    for line in lines_of(content, True):
+        opening = OPENING.match(line)
+        if opening:
+            rest = opening.group(2).strip()
+            heading = re.match(r"([^.]{1,100})\.(?:\s|$)", rest)
+            sections.append([opening.group(1), heading.group(1) if heading else "", [rest[heading.end():].strip()] if heading and rest[heading.end():].strip() else ([] if heading else [rest])])
+        elif sections:
+            sections[-1][2].append(line)
+    if not sections:
+        return [(law_id, "", lines_of(content, True))]
+    # "§ 4. The emergency tenant protection act … is hereby enacted to read as follows" wraps the act's own § 1, § 2…; the wrapper is dropped so § 4 means the act's § 4.
+    first = next((i for i, section in enumerate(sections) if section[0] == "1"), 0)
+    if first <= 2:
+        sections = sections[first:]
+    return [(sid, heading, lines) for sid, heading, lines in sections if lines and not gone(heading, lines)]
+
+
 def url_parts(url):
     """"https://law.justia.com/codes/georgia/title-16/chapter-5/section-16-5-1/" → ["title-16", "chapter-5", "section-16-5-1"]."""
     return [p for p in url.split("/codes/", 1)[-1].split("/") if p][1:]
@@ -231,11 +253,13 @@ class State:
 
     def build(self, source, out):
         corpus = Corpus(out, f"us-{self.code}", f"{self.state} law", SOURCE)
-        docs = {}
+        docs, whole = {}, []
         with (Path(source) / "rows.jsonl").open(encoding="utf-8") as rows:
             for line in rows:
                 row = json.loads(line)
                 parts = row["path"].split("›")[5:]
+                if len(parts) == 1 and self.code == "ny":
+                    whole.append((parts[0], row))
                 if len(parts) < 2:
                     continue
                 containers = parts[:-1]
@@ -263,5 +287,11 @@ class State:
             title = self.doc_title(doc["containers"])
             meta = {"title": title, "edition": "2023", "source": doc["url"]}
             corpus.add(stem, title, meta, items, label=", ".join(self.labels(doc["containers"], group_name)), extent=self.state)
+        for label, row in whole:
+            law_id, _, name = one_line(label).partition(" - ")
+            name = ny.law_name(UNCONSOLIDATED_CHAPTER.sub("", name))
+            items = [Section(sid, heading, lines, ny.cite(law_id, name, sid), row["url"]) for sid, heading, lines in whole_law_sections(row["content"], law_id)]
+            title = f"New York {name}"
+            corpus.add(law_id.lower(), title, {"title": title, "edition": "2023", "source": row["url"]}, items, label=name, extent=self.state)
         note = f"{self.name}, 2023 edition as shown on law.justia.com, from RegLab's reglab/statecodes dataset (MIT); not the official code, and laws passed since 2023 are missing."
         return corpus.finish({"attribution": note, "edition": "2023"})
