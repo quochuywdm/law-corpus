@@ -17,7 +17,7 @@ SOURCE = "https://malegislature.gov/Laws/GeneralLaws (Massachusetts General Laws
 PARTS = ["I", "II", "III", "IV", "V"]
 ACCORDION = re.compile(r"accordionAjaxLoad\(\s*'?(\d+)'?\s*,\s*'?(\d+)'?\s*,\s*'([^']+)'\s*\)")
 CHAPTER_LINK = re.compile(r'href="/Laws/GeneralLaws/(Part[IVX]+)/(Title[0-9A-Za-z]+)/Chapter([0-9A-Za-z]+)"')
-LEAD = re.compile(r"^Section\s+[0-9A-Za-z.\-]+\.\s*")
+LEAD = re.compile(r"^Section\s+[0-9A-Za-z.\-]+(?:\s?\d/\d|[½¼¾])?\.\s*")
 
 
 def natural(value):
@@ -26,6 +26,15 @@ def natural(value):
 
 def get_json(url):
     return json.loads(get(url, delay=1).decode("utf-8"))
+
+
+def url_code(code):
+    """The site writes the slash of a half section as "~" (13B1/2 → Section13B1~2); a quoted slash gets a 404."""
+    return urllib.parse.quote(code.replace("/", "~"), safe="~")
+
+
+def file_name(code):
+    return code.replace("/", "~") + ".json"
 
 
 def title_map(dest):
@@ -79,11 +88,11 @@ def fetch(dest, workers=3):
             return
         # Some codes are groups like "6, 6A" or "35A to 35C"; they are quoted in the URL, and one failing section never stops the rest of the chapter.
         for section in info.get("Sections") or []:
-            target = folder / f"{section['Code']}.json"
+            target = folder / file_name(section["Code"])
             if target.exists():
                 continue
             try:
-                target.write_text(json.dumps(get_json(f"{API}/Chapters/{code}/Sections/{urllib.parse.quote(section['Code'], safe='')}/")))
+                target.write_text(json.dumps(get_json(f"{API}/Chapters/{code}/Sections/{url_code(section['Code'])}/")))
             except Exception as error:
                 print(f"chapter {code} section {section['Code']}: {error}")
 
@@ -115,7 +124,7 @@ def build(source, out):
         base = f"{SITE}/Laws/GeneralLaws/{places[code]}/Chapter{code}" if code in places else f"{SITE}/Laws/GeneralLaws/Part{part}"
         items = []
         for entry in info.get("Sections") or []:
-            file = folder / f"{entry['Code']}.json"
+            file = folder / file_name(entry["Code"])
             if not file.exists():
                 continue
             section = json.loads(file.read_text())
@@ -125,7 +134,7 @@ def build(source, out):
             if not lines:
                 continue
             sid = section["Code"]
-            url = f"{base}/Section{sid}" if code in places else base
+            url = f"{base}/Section{url_code(sid)}" if code in places else base
             items.append(Section(sid, (section.get("Name") or "").strip().rstrip("."), lines, f"Mass. Gen. Laws ch. {code}, § {sid}", url))
         if not items:
             continue

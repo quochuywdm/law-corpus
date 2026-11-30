@@ -9,10 +9,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from lawcorpus.states import ma  # noqa: E402
 
 CHAPTER = {"Code": "151B", "Name": "UNLAWFUL DISCRIMINATION BECAUSE OF RACE", "IsRepealed": False, "Part": {"Code": "I"},
-           "Sections": [{"Code": "4"}, {"Code": "4B"}, {"Code": "9"}]}
+           "Sections": [{"Code": "4"}, {"Code": "4B"}, {"Code": "4C 1/2"}, {"Code": "9"}]}
 SECTION_4 = {"Code": "4", "Name": "Unlawful practices", "IsRepealed": False,
              "Text": "Section 4. It shall be an unlawful practice:  \r\n\r\n1. For an employer to refuse to hire.  \r\n\r\n1A. It shall be unlawful\r\nto impose terms."}
 SECTION_4B = {"Code": "4B", "Name": "Repealed, 1990, 1", "IsRepealed": True, "Text": None}
+SECTION_4C_HALF = {"Code": "4C 1/2", "Name": "Half section", "IsRepealed": False, "Text": "Section 4C 1/2. A half section has its own text."}
 
 
 class Massachusetts(unittest.TestCase):
@@ -24,15 +25,25 @@ class Massachusetts(unittest.TestCase):
         (folder / "chapter.json").write_text(json.dumps(CHAPTER))
         (folder / "4.json").write_text(json.dumps(SECTION_4))
         (folder / "4B.json").write_text(json.dumps(SECTION_4B))
+        (folder / ma.file_name("4C 1/2")).write_text(json.dumps(SECTION_4C_HALF))
         (src / "titles.json").write_text(json.dumps({"151B": "PartI/TitleXXI"}))
         manifest = ma.build(src, out)
-        self.assertEqual(manifest["sections"], 1)
+        self.assertEqual(manifest["sections"], 2)
         text = (out / "ch-151B.md").read_text()
         self.assertIn("# Massachusetts General Laws Chapter 151B (Unlawful Discrimination Because of Race)", text)
         self.assertIn("## § 4 — Unlawful practices\n\nIt shall be an unlawful practice:\n1. For an employer to refuse to hire.\n1A. It shall be unlawful to impose terms.", text)
         self.assertNotIn("Section 4.", text)
         citation = json.loads((out / "citations.json").read_text())["ch-151B.md#4"]
         self.assertEqual(citation, {"cite": "Mass. Gen. Laws ch. 151B, § 4", "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B/Section4"})
+        self.assertIn("## § 4C 1/2 — Half section\n\nA half section has its own text.", text)
+        half = json.loads((out / "citations.json").read_text())["ch-151B.md#4C 1/2"]
+        self.assertEqual(half["url"], "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B/Section4C%201~2")
+
+    def test_half_section_codes(self):
+        self.assertEqual(ma.url_code("13B1/2"), "13B1~2")
+        self.assertEqual(ma.url_code("38A1/2 to 38P"), "38A1~2%20to%2038P")
+        self.assertEqual(ma.url_code("6, 6A"), "6%2C%206A")
+        self.assertEqual(ma.file_name("13B1/2"), "13B1~2.json")
 
     def test_title_regexes(self):
         page = """<a href="#titleXXI" onclick="accordionAjaxLoad('1', '21', 'XXI')">Title XXI</a>"""
