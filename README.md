@@ -15,6 +15,7 @@ Each law set is built by GitHub Actions (`.github/workflows/build.yml`, list in 
 | `vn-vbpl` | Vietnam's constitution, codes, laws, ordinances and normative National Assembly resolutions in force, consolidated texts (VBHN) where the page has them | [vbpl.vn](https://vbpl.vn) (Cơ sở dữ liệu quốc gia về văn bản pháp luật, Bộ Tư pháp), from its sitemap; `/api/` and `/Pages/` are never called, as its robots.txt asks. The site refuses GitHub's US machines (HTTP 403), so this set is built from Vietnam (`fetch.py vn-vbpl` then `build.py vn-vbpl` on the AI Judge Mac mini) and is not in the Actions schedule | Outside copyright (Luật Sở hữu trí tuệ, Điều 15) |
 | `vn-phapdien` | Vietnam's Bộ pháp điển: current legal norms from laws, decrees and circulars, codified by topic | [phapdien.moj.gov.vn](https://phapdien.moj.gov.vn) (Bộ Tư pháp). Its robots.txt shuts out crawlers, so a person downloads the zip with the site's "Tải Bộ pháp điển" button and commits it under `sources/vn-phapdien/` | Legal normative documents are outside copyright (Luật Sở hữu trí tuệ, Điều 15) |
 | `data/us-<state>` | A US state's codified statutes | The state legislature's official site (named in each branch's `manifest.json`) | Statute text is not protected by copyright (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)) |
+| `us-ga`, `us-tn`, `us-ar`, `us-ms`, `us-nm`, `us-ny`, `us-in`, `us-wv` | The 2023 edition of these states' codes, for states whose official source is a LexisNexis site, sits behind a bot check, needs a key or does not answer GitHub | [reglab/statecodes](https://huggingface.co/datasets/reglab/statecodes) (Stanford RegLab), a copy of the codes on law.justia.com; not official and never updated, so laws passed since 2023 are missing | MIT (the dataset); statute text is not protected by copyright |
 
 Attribution, as the licences require:
 - UK: Contains public sector information licensed under the Open Government Licence v3.0.
@@ -23,7 +24,7 @@ Attribution, as the licences require:
 
 Only statutes are included, not regulations or statutory instruments, except for Germany (de-federal), where federal ordinances (Verordnungen) are included too, and the US Code of Federal Regulations (us-cfr). Editorial notes and amendment footnotes are left out so the text is the law itself.
 
-States left out, and why, are listed in `lawcorpus/states/registry.py`.
+States left out or read from RegLab's copy, and why, are listed in `lawcorpus/states/registry.py`.
 
 Ohio, Oklahoma and Washington are read although their sites' robots.txt asks crawlers to stay out, Arizona without the 120 seconds between requests its robots.txt asks for, and Massachusetts from its public API although its site terms allow only fair use (since 29/11/2026). Pages are still fetched one or two at a time with a pause between them, and no bot check is ever bypassed.
 

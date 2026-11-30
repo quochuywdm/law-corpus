@@ -1,5 +1,5 @@
-# Every law set GitHub Actions builds and publishes to the "data" release, with how often: weekly sets change often, the rest monthly.
-# Left out on purpose: see lawcorpus/states/registry.py; Ohio, Oklahoma, Washington and Arizona are read although their robots.txt says no, and Massachusetts although its terms allow only fair use (since 29/11/2026); Indiana (691-byte app page instead of the zip) and West Virginia (no connection) answer neither Vietnam nor GitHub, checked again 29/11/2026; New York waits for NY_API_KEY, since www.nysenate.gov answers GitHub with 403; Colorado is built by hand on the Mac mini only and stays off this list until its C.R.S. 2-5-118 statement is sent; British Columbia, Alberta and Quebec are left out (robots.txt or licence).
+# Every law set GitHub Actions builds and publishes to the "data" release, with how often: weekly sets change often, most others monthly, and "once" sets come from a copy that never changes.
+# Left out on purpose: see lawcorpus/states/registry.py; Ohio, Oklahoma, Washington and Arizona are read although their robots.txt says no, and Massachusetts although its terms allow only fair use (since 29/11/2026); Georgia, Tennessee, Arkansas, Mississippi, New Mexico, New York, Indiana and West Virginia come from RegLab's copy of Justia's 2023 codes (lawcorpus/states/reglab.py) until an official source answers; Colorado is built by hand on the Mac mini only and stays off this list until its C.R.S. 2-5-118 statement is sent; British Columbia, Alberta and Quebec are left out (robots.txt or licence).
 us-federal weekly
 us-cfr weekly
 uk weekly
@@ -36,7 +36,6 @@ us-ne monthly
 us-nh monthly
 us-nj monthly
 us-nv monthly
-us-ny monthly
 us-oh monthly
 us-ok monthly
 us-or monthly
@@ -51,6 +50,14 @@ us-vt monthly
 us-wa monthly
 us-wi monthly
 us-wy monthly
+us-ga once
+us-tn once
+us-ar once
+us-ms once
+us-nm once
+us-ny once
+us-in once
+us-wv once
 us-de-constitution monthly
 us-fl-constitution monthly
 us-ia-constitution monthly
