@@ -44,6 +44,8 @@ class Massachusetts(unittest.TestCase):
         self.assertEqual(half["url"], "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B/Section4C%201~2")
         citations = json.loads((out / "citations.json").read_text())
         tnc = [value for key, value in citations.items() if key.endswith("#1") and "159A" in key]
+        self.assertIn("ch-159A1_2.md#1", citations)
+        self.assertEqual([p.name for p in out.rglob("*~*")], [])
         self.assertEqual(tnc, [{"cite": "Mass. Gen. Laws ch. 159A1/2, \u00a7 1", "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter159A1~2/Section1"}])
 
     def test_half_section_codes(self):

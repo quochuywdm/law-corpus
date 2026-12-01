@@ -43,6 +43,11 @@ def folder_name(code):
     return code.replace("/", "~")
 
 
+def doc_name(code):
+    """The law file uses "_" (ch-159A1_2.md): Claude Code will not Read ch-159A1~2.md, which looks like a Windows short name."""
+    return code.replace("/", "_")
+
+
 def title_map(dest):
     """Chapter → "PartI/TitleXXI", for the links to the official pages; a chapter missing here links to its Part."""
     target = dest / TITLES
@@ -147,7 +152,7 @@ def build(source, out):
         name = (info.get("Name") or "").strip()
         doc_title = f"Massachusetts General Laws Chapter {code}" + (f" ({title_case(name)})" if name else "")
         meta = {"title": doc_title, "chapter": code, "general_laws_part": part, "source": base}
-        corpus.add(f"ch-{folder_name(code)}", doc_title, meta, items, label=f"Chapter {code}", extent="Massachusetts")
+        corpus.add(f"ch-{doc_name(code)}", doc_title, meta, items, label=f"Chapter {code}", extent="Massachusetts")
     return corpus.finish({"attribution": "Massachusetts General Laws, from the General Court of the Commonwealth of Massachusetts (malegislature.gov)."})
 
 

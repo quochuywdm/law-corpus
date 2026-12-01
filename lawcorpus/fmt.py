@@ -13,6 +13,8 @@ from pathlib import Path
 MAX_LINES = 1500
 SECTION_MARK = "## § "
 SID_SEPARATOR = " — "
+# Claude Code will not Read a path that looks like a Windows short name (PROGRA~1), a stream (a:b), "..." or a name ending in a dot or space, so the runner could never cite such a file.
+UNSAFE_NAME = re.compile(r"~\d|:|\.\.\.|[ .]$")
 SPACES = re.compile(r"[ \t   ]+")
 
 
@@ -50,6 +52,8 @@ class Corpus:
 
     def add(self, stem, title, front, items, label="", extent=""):
         """Writes one Act or chapter, split into parts when long; returns how many sections it holds."""
+        if UNSAFE_NAME.search(stem):
+            raise ValueError(f"{stem}: Claude Code will not Read a file with this name")
         items = unique_sids(items)
         parts = split(items)
         paths = []

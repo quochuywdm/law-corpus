@@ -50,6 +50,13 @@ class Build(unittest.TestCase):
         for name in files:
             self.assertEqual((self.tmp / "out/t" / name).read_text().count(fmt.SECTION_MARK), 1)
 
+    def test_names_claude_code_will_not_read_are_refused(self):
+        corpus = fmt.Corpus(self.tmp / "out", "us-xx", "Example", "example")
+        for stem in ("ch-159A1~2", "a:b", "ch-1...", "ch-1."):
+            with self.assertRaises(ValueError):
+                corpus.add(stem, "Example", {}, [])
+        self.assertEqual(corpus.add("ch-159A1_2", "Example", {}, []), 0)
+
     def test_repeated_sids_get_a_suffix(self):
         items = [fmt.Section("5", "", ["a"], "c", "u"), fmt.Section("5", "", ["b"], "c", "u")]
         self.assertEqual([i.sid for i in fmt.unique_sids(items)], ["5", "5 (2)"])
