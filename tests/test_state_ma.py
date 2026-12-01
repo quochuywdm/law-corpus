@@ -26,9 +26,13 @@ class Massachusetts(unittest.TestCase):
         (folder / "4.json").write_text(json.dumps(SECTION_4))
         (folder / "4B.json").write_text(json.dumps(SECTION_4B))
         (folder / ma.file_name("4C 1/2")).write_text(json.dumps(SECTION_4C_HALF))
-        (src / "titles.json").write_text(json.dumps({"151B": "PartI/TitleXXI"}))
+        (src / ma.TITLES).write_text(json.dumps({"151B": "PartI/TitleXXI", "159A1/2": "PartI/TitleXXII"}))
+        half_chapter = src / "chapters" / ma.folder_name("159A1/2")
+        half_chapter.mkdir(parents=True)
+        (half_chapter / "chapter.json").write_text(json.dumps({"Code": "159A1/2", "Name": "TRANSPORTATION NETWORK COMPANIES", "IsRepealed": False, "Part": {"Code": "I"}, "Sections": [{"Code": "1"}]}))
+        (half_chapter / "1.json").write_text(json.dumps({"Code": "1", "Name": "Definitions", "IsRepealed": False, "Text": "Section 1. As used in this chapter."}))
         manifest = ma.build(src, out)
-        self.assertEqual(manifest["sections"], 2)
+        self.assertEqual(manifest["sections"], 3)
         text = (out / "ch-151B.md").read_text()
         self.assertIn("# Massachusetts General Laws Chapter 151B (Unlawful Discrimination Because of Race)", text)
         self.assertIn("## § 4 — Unlawful practices\n\nIt shall be an unlawful practice:\n1. For an employer to refuse to hire.\n1A. It shall be unlawful to impose terms.", text)
@@ -38,6 +42,9 @@ class Massachusetts(unittest.TestCase):
         self.assertIn("## § 4C 1/2 — Half section\n\nA half section has its own text.", text)
         half = json.loads((out / "citations.json").read_text())["ch-151B.md#4C 1/2"]
         self.assertEqual(half["url"], "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B/Section4C%201~2")
+        citations = json.loads((out / "citations.json").read_text())
+        tnc = [value for key, value in citations.items() if key.endswith("#1") and "159A" in key]
+        self.assertEqual(tnc, [{"cite": "Mass. Gen. Laws ch. 159A1/2, \u00a7 1", "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter159A1~2/Section1"}])
 
     def test_half_section_codes(self):
         self.assertEqual(ma.url_code("13B1/2"), "13B1~2")
@@ -50,6 +57,7 @@ class Massachusetts(unittest.TestCase):
         self.assertEqual(ma.ACCORDION.findall(page), [("1", "21", "XXI")])
         listing = '<ul class="generalLawsList"><li><a href="/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B">Chapter 151B</a></li></ul>'
         self.assertEqual(ma.CHAPTER_LINK.findall(listing), [("PartI", "TitleXXI", "151B")])
+        self.assertEqual(ma.CHAPTER_LINK.findall('<a href="/Laws/GeneralLaws/PartI/TitleXXII/Chapter159A1~2">'), [("PartI", "TitleXXII", "159A1~2")])
 
 
 if __name__ == "__main__":

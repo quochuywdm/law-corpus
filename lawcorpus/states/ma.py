@@ -16,7 +16,9 @@ API = SITE + "/api"
 SOURCE = "https://malegislature.gov/Laws/GeneralLaws (Massachusetts General Laws, the General Court)"
 PARTS = ["I", "II", "III", "IV", "V"]
 ACCORDION = re.compile(r"accordionAjaxLoad\(\s*'?(\d+)'?\s*,\s*'?(\d+)'?\s*,\s*'([^']+)'\s*\)")
-CHAPTER_LINK = re.compile(r'href="/Laws/GeneralLaws/(Part[IVX]+)/(Title[0-9A-Za-z]+)/Chapter([0-9A-Za-z]+)"')
+CHAPTER_LINK = re.compile(r'href="/Laws/GeneralLaws/(Part[IVX]+)/(Title[0-9A-Za-z]+)/Chapter([0-9A-Za-z~]+)"')
+# Renamed from titles.json when half chapters (Chapter159A1~2) joined the list, so a list cached before that is read again.
+TITLES = "titles2.json"
 LEAD = re.compile(r"^Section\s+[0-9A-Za-z.\-]+(?:\s?\d/\d|[½¼¾])?\.\s*")
 
 
@@ -37,9 +39,13 @@ def file_name(code):
     return code.replace("/", "~") + ".json"
 
 
+def folder_name(code):
+    return code.replace("/", "~")
+
+
 def title_map(dest):
     """Chapter → "PartI/TitleXXI", for the links to the official pages; a chapter missing here links to its Part."""
-    target = dest / "titles.json"
+    target = dest / TITLES
     if target.exists():
         return json.loads(target.read_text())
     found = {}
@@ -56,7 +62,7 @@ def title_map(dest):
                 print(f"Part {part} title {code}: {error}")
                 continue
             for part_name, title_name, chapter in CHAPTER_LINK.findall(listing):
-                found[chapter] = f"{part_name}/{title_name}"
+                found[chapter.replace("~", "/")] = f"{part_name}/{title_name}"
     print(f"Massachusetts: {len(found)} chapters placed in a Title")
     target.write_text(json.dumps(found))
     return found
@@ -73,11 +79,11 @@ def fetch(dest, workers=3):
     title_map(dest)
 
     def one_chapter(code):
-        folder = dest / "chapters" / code
+        folder = dest / "chapters" / folder_name(code)
         info_file = folder / "chapter.json"
         try:
             if not info_file.exists():
-                info = get_json(f"{API}/Chapters/{code}")
+                info = get_json(f"{API}/Chapters/{url_code(code)}")
                 folder.mkdir(parents=True, exist_ok=True)
                 info_file.write_text(json.dumps(info))
             info = json.loads(info_file.read_text())
@@ -111,7 +117,7 @@ def paragraphs(raw):
 def build(source, out):
     corpus = Corpus(out, "us-ma", "Massachusetts law", SOURCE)
     source = Path(source)
-    places = json.loads((source / "titles.json").read_text()) if (source / "titles.json").exists() else {}
+    places = json.loads((source / TITLES).read_text()) if (source / TITLES).exists() else {}
     for folder in sorted((source / "chapters").iterdir(), key=lambda p: natural(p.name)):
         info_file = folder / "chapter.json"
         if not info_file.exists():
@@ -121,7 +127,7 @@ def build(source, out):
             continue
         code = info["Code"]
         part = (info.get("Part") or {}).get("Code", "")
-        base = f"{SITE}/Laws/GeneralLaws/{places[code]}/Chapter{code}" if code in places else f"{SITE}/Laws/GeneralLaws/Part{part}"
+        base = f"{SITE}/Laws/GeneralLaws/{places[code]}/Chapter{url_code(code)}" if code in places else f"{SITE}/Laws/GeneralLaws/Part{part}"
         items = []
         for entry in info.get("Sections") or []:
             file = folder / file_name(entry["Code"])
@@ -141,7 +147,7 @@ def build(source, out):
         name = (info.get("Name") or "").strip()
         doc_title = f"Massachusetts General Laws Chapter {code}" + (f" ({title_case(name)})" if name else "")
         meta = {"title": doc_title, "chapter": code, "general_laws_part": part, "source": base}
-        corpus.add(f"ch-{code}", doc_title, meta, items, label=f"Chapter {code}", extent="Massachusetts")
+        corpus.add(f"ch-{folder_name(code)}", doc_title, meta, items, label=f"Chapter {code}", extent="Massachusetts")
     return corpus.finish({"attribution": "Massachusetts General Laws, from the General Court of the Commonwealth of Massachusetts (malegislature.gov)."})
 
 
