@@ -98,7 +98,7 @@ def fetch(dest, workers=3):
             if target.exists():
                 continue
             try:
-                target.write_text(json.dumps(get_json(f"{API}/Chapters/{code}/Sections/{url_code(section['Code'])}/")))
+                target.write_text(json.dumps(get_json(f"{API}/Chapters/{url_code(code)}/Sections/{url_code(section['Code'])}/")))
             except Exception as error:
                 print(f"chapter {code} section {section['Code']}: {error}")
 
